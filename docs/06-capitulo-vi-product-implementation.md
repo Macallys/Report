@@ -1026,6 +1026,11 @@ Los tres compromisos propuestos en el Sprint 1 se cumplieron correctamente. El b
 
 ![Team Collaboration Insights — Report](../assets/06-capitulo-vi/sprints/teamcollab-sprint2-report.png)
 
+<a id="s-6-2-3"></a>
+### 6.2.3. Sprint 3
+
+Plantilla del Sprint 3: ver [`docs/sprints/sprint-03.md`](./sprints/sprint-03.md) y la sección equivalente en `informe.md`.
+
 <a id="s-6-3"></a>
 ### 6.3. Validation Interviews
 

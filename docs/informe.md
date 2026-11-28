@@ -602,7 +602,7 @@ SafePlant
 <a id="s-collaboration-insights"></a>
 # Project Report Collaboration Insights
 
-**URL del repositorio (Project Report):** https://github.com/Macallys/Report.git
+**URL del repositorio (Project Report):** [https://github.com/Macallys/Report.git](https://github.com/Macallys/Report.git)
 
 **Entrega:** AV1
 
@@ -773,6 +773,16 @@ SafePlant
             - [6.2.2.7. Services Documentation Evidence for Sprint Review](#s-6-2-2-7)
             - [6.2.2.8. Software Deployment Evidence for Sprint Review](#s-6-2-2-8)
             - [6.2.2.9. Team Collaboration Insights during Sprint](#s-6-2-2-9)
+        - [6.2.3. Sprint 3](#s-6-2-3)
+            - [6.2.3.1. Sprint Planning 3](#s-6-2-3-1)
+            - [6.2.3.2. Aspect Leaders and Collaborators](#s-6-2-3-2)
+            - [6.2.3.3. Sprint Backlog 3](#s-6-2-3-3)
+            - [6.2.3.4. Development Evidence for Sprint Review](#s-6-2-3-4)
+            - [6.2.3.5. Testing Suite Evidence for Sprint Review](#s-6-2-3-5)
+            - [6.2.3.6. Execution Evidence for Sprint Review](#s-6-2-3-6)
+            - [6.2.3.7. Services Documentation Evidence for Sprint Review](#s-6-2-3-7)
+            - [6.2.3.8. Software Deployment Evidence for Sprint Review](#s-6-2-3-8)
+            - [6.2.3.9. Team Collaboration Insights during Sprint](#s-6-2-3-9)
     - [6.3. Validation Interviews](#s-6-3)
         - [6.3.1. Diseño de Entrevistas](#s-6-3-1)
         - [6.3.2. Registro de Entrevistas](#s-6-3-2)
@@ -1316,7 +1326,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R</a>
       <br><br>
       <b>Resumen:</b> La supervisora describe un proceso de monitoreo reactivo y manual: la planta cuenta con medidores fijos y puntuales de CO₂ y ruido que dejan "zonas ciegas" sin cobertura, y cuando se detecta una condición peligrosa, ella se entera por radio o porque alguien acude físicamente a avisarle, nunca mediante una alerta automática. Relata un incidente donde un extractor de la zona de soldadura falló y un operario llegó a marearse antes de que se activara cualquier respuesta; desde el aviso hasta resolver el problema (evacuar, buscar un medidor portátil en la oficina de mantenimiento, confirmar el nivel de CO₂ y activar el extractor de respaldo) pasaron unos 25 minutos, cuando con una alerta automática se habrían ganado al menos 15 minutos de anticipación. Tampoco existe forma de cruzar datos entre zonas, y la verificación post-incidente de que las medidas funcionaron es completamente manual: pasar lista, revisar medidores portátiles y redactar un reporte escrito, sin ningún registro automático auditable.
       <br><br>
@@ -1350,7 +1360,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
       <br><br>
       <b>Resumen:</b> El trabajo de Diego consiste de rondas de manera presencial y mediciones manuales tradicionales, lo que genera margen de error en la detección de gases y ruidos. Ante situaciones de peligro, la respuesta es lenta y se pierde tiempo crítico en traslados para accionar algún tablero físico.
       <br><br>
@@ -1384,7 +1394,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U</a>
       <br><br>
       <b>Resumen:</b> El trabajo del entrevistado depende actualmente de métodos reactivos, enfrentando una profunda frustración al depender de medidores obsoletos o de que el personal presente síntomas físicos (mareos, tos) para detectar fugas de CO₂ invisibles. Su protocolo actual ante incidentes es lento y manual, obligándolo a coordinar evacuaciones, verificar personal en el patio y ventilar abriendo puertas a la antigua, perdiendo minutos vitales.
       <br><br>
@@ -1421,7 +1431,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f</a>
       <br><br>
       <b>Resumen:</b> Fabrizio enfoca su gestión no solo en el cumplimiento normativo para evitar multas, sino en reducir los tiempos muertos por paradas de seguridad, que hoy le cuestan entre 40 minutos y 2 horas de producción cada vez que se dispara una alarma y hay que evacuar o detener una línea. Su meta a cinco años es reducir en 50% los incidentes ambientales y tener cero observaciones en auditorías de SUNAFIL por exposición a gases o ruido. Actualmente, el proceso de dar de alta un sensor nuevo es completamente manual (Excel, coordinación con mantenimiento, configuración manual de zona/umbral/destinatario de alerta), lo que ha generado sensores "huérfanos" que dejan de reportar sin que nadie lo note. A esto se suman desafíos físicos propios de una planta de fundición: degradación de señal WiFi por las estructuras metálicas del horno, sensores que se desalinean por vibración de maquinaria pesada, y puntos de medición de CO₂ cercanos a fuentes de calor que no todos los sensores comerciales soportan. Las actualizaciones normativas también se gestionan de forma manual, sensor por sensor, lo cual es lento y riesgoso si se omite alguno. Relata además un incidente donde tres sensores de la Zona B estuvieron caídos casi 6 horas sin que nadie lo detectara hasta el cambio de turno, dejando a la planta "operando a ciegas" en CO₂ durante ese periodo — al reportarlo a gerencia, no pudo responder con certeza si algo había ocurrido durante ese lapso.
       <br><br>
@@ -1454,7 +1464,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   </tr>
   <tr>
     <td colspan="2">
-      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista en Microsoft Stream</a>
+      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
       <br><br>
       <b>Resumen:</b> El problema principal que comenta es la enorme pérdida de tiempo tratando de organizar datos ambientales que se encuentran dispersos para poder generar reportes. Sufre de frustraciones y estrés por la dificultad de tener que actualizar máquina por máquina y la falta de permisos. Sus expectativas sobre una plataforma web se centran en tener un dashboard donde pueda controlar de manera general la información de los sensores IoT con las mitigaciones automáticas, permitiendo exportar reportes de manera sencilla y configurar los límites legales de forma centralizada.
     </td>
@@ -1485,7 +1495,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   </tr>
   <tr>
     <td colspan="2">
-      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe">Ver entrevista en Microsoft Stream</a>
+      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe</a>
       <br><br>
       <b>Resumen:</b> Para Nathaly, la planta debe dejar de reaccionar cuando ya hay personal expuesto: el monitoreo continuo y la automatización deben bajar el tiempo de respuesta ante CO₂ y ruido, reducir alertas críticas con ventilación preventiva y dejar evidencia para auditorías, en lugar de depender de recorridos manuales. Lo que más le quita tiempo es armar reportes a mano, alinear umbrales entre turnos, dar altas y bajas de acceso y coordinar sensores caídos; configurar equipos en papel o Excel no escala entre áreas como soldadura, compresores y calderas.
       <br><br>
@@ -1671,9 +1681,9 @@ Segmento Objetivo: Encargado de Planta:
 <a id="s-2-4"></a>
 ## 2.4. Big Picture EventStorming
 
-A partir de las entrevistas, personas y journeys del needfinding, el equipo realizó una sesión de **Big Picture EventStorming** para descubrir el lenguaje del dominio SafePlant. Se trabajó sobre un mismo [tablero digital en Miro](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821), avanzando por capas: primero eventos, luego orden temporal, hotspots, pivotes, comandos, políticas, read models, sistemas externos, agregados y, finalmente, candidatos a bounded contexts. El resultado agrupa el flujo en cuatro bloques: Accounts and Sessions, Plant Setup, Sensing and Ingest, y Risk Detection and Actuation.
+A partir de las entrevistas, personas y journeys del needfinding, el equipo realizó una sesión de **Big Picture EventStorming** para descubrir el lenguaje del dominio SafePlant. Se trabajó sobre un mismo [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821), avanzando por capas: primero eventos, luego orden temporal, hotspots, pivotes, comandos, políticas, read models, sistemas externos, agregados y, finalmente, candidatos a bounded contexts. El resultado agrupa el flujo en cuatro bloques: Accounts and Sessions, Plant Setup, Sensing and Ingest, y Risk Detection and Actuation.
 
-**Tablero Miro:** [Big Picture EventStorming — SafePlant](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821)
+**Tablero Miro:** [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821)
 
 ![Big Picture EventStorming — vista general](../assets/02-capitulo-ii/eventstorming/big-picture-eventstorming.png)
 
@@ -4631,7 +4641,7 @@ Finalmente se encerraron los bloques del tablero como los cuatro bounded context
 
 ![Design-Level EventStorming — Paso 10: Bounded Contexts](../assets/04-capitulo-iv/ddd/es-10-bounded-contexts.jpg)
 
-EventStorming completo: [ver en Miro](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ)
+EventStorming completo: [https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ)
 
 <a id="s-4-1-1-1"></a>
 #### 4.1.1.1. Candidate Context Discovery
@@ -4683,7 +4693,7 @@ Los contextos candidatos se identificaron aplicando la heurística de **un Bound
 <a id="s-4-1-1-2"></a>
 #### 4.1.1.2. Domain Message Flows Modeling
 
-Con los cuatro bounded contexts ya delimitados, el equipo modeló cómo colaboran para resolver casos de uso de SafePlant mediante **Domain Message Flow Modelling** ([ddd-crew](https://github.com/ddd-crew/domain-message-flow-modelling)). Cada diagrama es un escenario de 5 a 9 mensajes numerados (comando, evento o consulta) en formato combinado: nombre, orden y payload. MQTT y el hardware de campo son sistemas; el Edge no es un quinto contexto ni un “IoT Gateway”.
+Con los cuatro bounded contexts ya delimitados, el equipo modeló cómo colaboran para resolver casos de uso de SafePlant mediante **Domain Message Flow Modelling** ([https://github.com/ddd-crew/domain-message-flow-modelling](https://github.com/ddd-crew/domain-message-flow-modelling)). Cada diagrama es un escenario de 5 a 9 mensajes numerados (comando, evento o consulta) en formato combinado: nombre, orden y payload. MQTT y el hardware de campo son sistemas; el Edge no es un quinto contexto ni un “IoT Gateway”.
 
 **Notación.** Persona = Supervisor o Plant manager; nube = bounded context; engranaje = broker MQTT y hardware Device; recuadro = comando, evento o consulta (la consulta lleva request y response en el mismo recuadro); flecha discontinua = emisor hacia receptor.
 
@@ -4712,7 +4722,7 @@ Con los cuatro bounded contexts ya delimitados, el equipo modeló cómo colabora
 <a id="s-4-1-1-3"></a>
 #### 4.1.1.3. Bounded Context Canvases
 
-Cada contexto candidato se documentó con un **Bounded Context Canvas** ([ddd-crew](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
+Cada contexto candidato se documentó con un **Bounded Context Canvas** ([https://github.com/ddd-crew/bounded-context-canvas](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
 
 Los cuatro canvases se leen en conjunto: el límite de un contexto no se define por lo que contiene, sino por lo que se niega a decidir. Esa frontera es la que evita que la lógica de seguridad ocupacional se filtre al inventario de dispositivos o al módulo de sesiones.
 
@@ -4808,7 +4818,7 @@ Las **preguntas abiertas** de los canvases quedan registradas de forma deliberad
 
 <a id="s-4-1-2"></a>#### 4.1.1.3. Bounded Context Canvases
 
-Cada contexto candidato se documentó con un **Bounded Context Canvas** ([ddd-crew](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
+Cada contexto candidato se documentó con un **Bounded Context Canvas** ([https://github.com/ddd-crew/bounded-context-canvas](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
 
 Los cuatro canvases se leen en conjunto: el límite de un contexto no se define por lo que contiene, sino por lo que se niega a decidir. Esa frontera es la que evita que la lógica de seguridad ocupacional se filtre al inventario de dispositivos o al módulo de sesiones.
 
@@ -6917,7 +6927,7 @@ Los wireframes de las aplicaciones de SAFEPLANT definen la estructura base y la 
 
 El esquema para la plataforma web, orientado al Encargado de Planta, distribuye el contenido aprovechando el formato de escritorio. Su estructura prioriza paneles de control amplios (dashboards) para el monitoreo consolidado, tablas detalladas para la auditoría de historiales y vistas estructuradas.
 
-**Enlace para acceder al Figma:** [SAFEPLANT-Wireframes](https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=16-2&p=f&t=DtY3CbltLXacNxro-0)
+**Enlace para acceder al Figma:** [https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=16-2&p=f&t=DtY3CbltLXacNxro-0](https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=16-2&p=f&t=DtY3CbltLXacNxro-0)
 
 **Completar Registro - US11**
 
@@ -7176,22 +7186,22 @@ El prototipo web de escritorio presenta la navegación y las vistas de consulta 
 
 En ambos prototipos se busca representar los recorridos principales: ingresar al Panel de Control para revisar las condiciones de la planta; abrir una alerta para consultar el incidente y su mitigación; revisar el Historial para analizar eventos; y, para el supervisor, acceder a Umbrales o Dispositivos cuando la tarea requiera configuración o verificación. La navegación y los controles son una simulación de interacción para comunicar el comportamiento esperado de la solución.
 
-**Prototipo móvil:** [Abrir prototipo en Figma](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192).
+**Prototipo móvil:** [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192).
 
-**Explicación del prototipo móvil:** [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW).
+**Explicación del prototipo móvil:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW).
 
 ![Evidencia de la explicación del prototipo móvil](../assets/05-capitulo-v/prototipos/explicacion-prototipo-movil.png)
 
-**Prototipo web de escritorio:** [Abrir prototipo en Figma](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071).
+**Prototipo web de escritorio:** [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071).
 
-**Explicación del prototipo web:** [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QlFb91).
+**Explicación del prototipo web:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QlFb91).
 
 ![Evidencia de la explicación del prototipo web](../assets/05-capitulo-v/prototipos/explicacion-prototipo-web.png)
 
 <a id="s-5-6"></a>
 ## 5.6. IoT Device Design
 
-El nodo de campo se diseñó y probó en el simulador Wokwi, antes de cargar el firmware en un ESP32 físico. El circuito reúne en una sola placa lo que el supervisor ve en la aplicación: la lectura de gas, ruido y presencia, y la actuación del extractor, la alarma y las mamparas. El proyecto está en [Wokwi — nodo SafePlant](https://wokwi.com/projects/477285427305212929).
+El nodo de campo se diseñó y probó en el simulador Wokwi, antes de cargar el firmware en un ESP32 físico. El circuito reúne en una sola placa lo que el supervisor ve en la aplicación: la lectura de gas, ruido y presencia, y la actuación del extractor, la alarma y las mamparas. El proyecto está en [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929).
 
 El controlador es un ESP32. A él se conectan tres sensores y tres actuadores:
 
@@ -7243,11 +7253,11 @@ Para el desarrollo colaborativo del ecosistema SafePlant, el equipo utiliza las 
 
 El código fuente y la documentación del proyecto se gestionan centralizadamente utilizando **GitHub** bajo la organización `Macallys`. Actualmente, la organización alberga los siguientes repositorios principales:
 
-*   **[`Report`](https://github.com/Macallys/Report):** Repositorio central que contiene la documentación y el informe del proyecto.
-*   **[`safeplant-web-backend`](https://github.com/Macallys/safeplant-web-backend):** Contiene el código fuente del Web Monolithic Backend y la Edge Application desarrollados en ASP.NET Core.
-*   **[`safeplant-web-client`](https://github.com/Macallys/safeplant-web-client):** Contiene el código fuente de la aplicación web frontend en Angular.
-*   **[`landing-page`](https://github.com/Macallys/landing-page):** Repositorio dedicado al sitio web informativo estático.
-*   **[`App-Movil`](https://github.com/Macallys/App-Movil):** Contiene el código fuente de la aplicación móvil del Supervisor de Seguridad en Flutter.
+*   **[https://github.com/Macallys/Report](https://github.com/Macallys/Report):** Repositorio central que contiene la documentación y el informe del proyecto.
+*   **[https://github.com/Macallys/safeplant-web-backend](https://github.com/Macallys/safeplant-web-backend):** Contiene el código fuente del Web Monolithic Backend y la Edge Application desarrollados en ASP.NET Core.
+*   **[https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client):** Contiene el código fuente de la aplicación web frontend en Angular.
+*   **[https://github.com/Macallys/landing-page](https://github.com/Macallys/landing-page):** Repositorio dedicado al sitio web informativo estático.
+*   **[https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil):** Contiene el código fuente de la aplicación móvil del Supervisor de Seguridad en Flutter.
 
 **Estrategia de Ramas**
 El equipo ha adaptado su flujo de trabajo para agilizar la integración continua. Inicialmente, se implementó un enfoque basado en ramas de características específicas para segmentar el trabajo. Sin embargo, la estrategia actual se ha simplificado: los miembros del equipo ahora integran sus aportes y actualizaciones de forma directa en la rama `develop` para acelerar el ciclo de desarrollo y consolidación. 
@@ -7325,7 +7335,7 @@ Para garantizar la operación continua sin dependencia de internet, se despliega
 <a id="s-6-2"></a>
 ## 6.2. Landing Page, Services & Applications Implementation
 
-**URL de la landing page desplegada:** https://macallys.github.io/landing-page/
+**URL de la landing page desplegada:** [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/)
 
 ---
 
@@ -7485,7 +7495,7 @@ Los aspectos considerados en el Sprint 1 corresponden a los productos trabajados
 
 El objetivo principal del Sprint 1 fue entregar el primer incremento visible de SafePlant: la landing page desplegada, las vistas de la aplicación web del Encargado de Planta y la autenticación en el backend. El tablero del sprint se gestionó en Trello, donde cada work-item avanzó por los estados To-do, In-Process, To-Review y Done.
 
-**Tablero del Sprint 1:** [Sprint Backlog 1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1)
+**Tablero del Sprint 1:** [https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1)
 
 ![Tablero del Sprint 1 en Trello: To-do, In-Process, To-Review y Done](../assets/06-capitulo-vi/sprints/sprint-1-trello.png)
 
@@ -7572,7 +7582,7 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left" rowspan="2">Navigate to the operations mobile app</td>
       <td align="left">T21</td>
       <td align="left">Call-to-action hacia la aplicación móvil</td>
-      <td align="left">Incluir en la landing un acceso identificable a la aplicación móvil del Supervisor de Seguridad, distinto del acceso web. El botón App móvil apunta a https://app.safeplant.io/mobile/login. Ese dominio aún no resuelve y la aplicación móvil no está publicada en este sprint.</td>
+      <td align="left">Incluir en la landing un acceso identificable a la aplicación móvil del Supervisor de Seguridad, distinto del acceso web. El botón App móvil apunta a [https://app.safeplant.io/mobile/login](https://app.safeplant.io/mobile/login). Ese dominio aún no resuelve y la aplicación móvil no está publicada en este sprint.</td>
       <td align="left">1</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">To-Review</td>
@@ -7590,7 +7600,7 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left" rowspan="2">Navigate to the governance and metrics web application</td>
       <td align="left">T04</td>
       <td align="left">Call-to-action hacia la aplicación web</td>
-      <td align="left">Incluir en la landing un acceso identificable a la aplicación web del Encargado de Planta, distinto del acceso móvil. El botón App web apunta a https://app.safeplant.io/web/login. La aplicación publicada en este sprint está en https://safeplant-web-client.vercel.app/signIn; el dominio de la landing aún no resuelve hacia esa URL.</td>
+      <td align="left">Incluir en la landing un acceso identificable a la aplicación web del Encargado de Planta, distinto del acceso móvil. El botón App web apunta a [https://app.safeplant.io/web/login](https://app.safeplant.io/web/login). La aplicación publicada en este sprint está en [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn); el dominio de la landing aún no resuelve hacia esa URL.</td>
       <td align="left">1</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">To-Review</td>
@@ -7777,23 +7787,23 @@ Se registra el historial completo de los tres repositorios, ya que fueron creado
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Macallys/landing-page | main | [9ba1a93](https://github.com/Macallys/landing-page/commit/9ba1a93dd2923408c13ece85a9839d930a680a1e) | Initial commit | - | 2026-09-09 |
-| Macallys/landing-page | main | [ccefe6d](https://github.com/Macallys/landing-page/commit/ccefe6d1b451594ddc3d8d4898fe4059c8ceac4b) | feat: add landing page | - | 2026-09-09 |
-| Macallys/safeplant-web-client | develop | [695489b](https://github.com/Macallys/safeplant-web-client/commit/695489b12b749aa18fbeffb8f17933abc79fcb33) | initial commit | - | 2026-10-02 |
-| Macallys/safeplant-web-client | develop | [eaec417](https://github.com/Macallys/safeplant-web-client/commit/eaec417bcf9c478464338a9b9c215dec0003cecd) | chore: initial setup | - | 2026-10-02 |
-| Macallys/safeplant-web-client | develop | [5e084de](https://github.com/Macallys/safeplant-web-client/commit/5e084de9ef9c2218d0db995505b3bb7020148986) | feat: add sign up, sign in, metrics, history features and pages | - | 2026-10-04 |
-| Macallys/safeplant-web-client | main | [d1528d7](https://github.com/Macallys/safeplant-web-client/commit/d1528d733763e28654f4201f05a80a7d64a7cbb8) | feat: administracion de roles | - | 2026-10-07 |
-| Macallys/safeplant-web-backend | develop | [7d011b6](https://github.com/Macallys/safeplant-web-backend/commit/7d011b6a4271da4cfaf1fa60a2d22c1194d8ddbf) | chore: initial setup | - | 2026-10-04 |
-| Macallys/safeplant-web-backend | develop | [be399e5](https://github.com/Macallys/safeplant-web-backend/commit/be399e58592de36e84d9ab2269ec784c81393751) | chore: global error and extensions | - | 2026-10-06 |
-| Macallys/safeplant-web-backend | develop | [b2d0c6a](https://github.com/Macallys/safeplant-web-backend/commit/b2d0c6af4c7ba3438b1b175e792b5ae552264ecc) | chore: light cqrs initialization - shared kernel initialization | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [69cd193](https://github.com/Macallys/safeplant-web-backend/commit/69cd1937519e18ed3f3c8a5e42d30ea3f760232b) | feat: sign in endpoints - jwt tokens | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [36fa06f](https://github.com/Macallys/safeplant-web-backend/commit/36fa06f4ceb74c0b09701f7d2f4897a397063ec2) | chore: Swagger UI | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [5abf8c9](https://github.com/Macallys/safeplant-web-backend/commit/5abf8c973ef31ad276c8905e6aacba7be6046b86) | Add or update the Azure App Service build and deployment workflow config | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [57c278c](https://github.com/Macallys/safeplant-web-backend/commit/57c278c1d07f5526e9a1f0e4bc39d9d31373a6e3) | feat: web manager endpoints for user management | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [2c6d416](https://github.com/Macallys/safeplant-web-backend/commit/2c6d416f0c7b02dfbf126c4f32124a1340e0c192) | chore: project refactorization :c | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [1c595f8](https://github.com/Macallys/safeplant-web-backend/commit/1c595f81906741d7a14fbffc4f5478adb6172f77) | Merge branch 'main' of github.com:Macallys/safeplant-web-backend into develop wa | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [9b8aa1b](https://github.com/Macallys/safeplant-web-backend/commit/9b8aa1bd19cda70722d71097de40466161f151b2) | feat: azure workflow | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | main | [7d738d6](https://github.com/Macallys/safeplant-web-backend/commit/7d738d68e5e7b66e2b1ed12a8eccd2a0b27adab0) | fix: only cloud compilation | - | 2026-10-08 |
+| Macallys/landing-page | main | [https://github.com/Macallys/landing-page/commit/9ba1a93dd2923408c13ece85a9839d930a680a1e](https://github.com/Macallys/landing-page/commit/9ba1a93dd2923408c13ece85a9839d930a680a1e) | Initial commit | - | 2026-09-09 |
+| Macallys/landing-page | main | [https://github.com/Macallys/landing-page/commit/ccefe6d1b451594ddc3d8d4898fe4059c8ceac4b](https://github.com/Macallys/landing-page/commit/ccefe6d1b451594ddc3d8d4898fe4059c8ceac4b) | feat: add landing page | - | 2026-09-09 |
+| Macallys/safeplant-web-client | develop | [https://github.com/Macallys/safeplant-web-client/commit/695489b12b749aa18fbeffb8f17933abc79fcb33](https://github.com/Macallys/safeplant-web-client/commit/695489b12b749aa18fbeffb8f17933abc79fcb33) | initial commit | - | 2026-10-02 |
+| Macallys/safeplant-web-client | develop | [https://github.com/Macallys/safeplant-web-client/commit/eaec417bcf9c478464338a9b9c215dec0003cecd](https://github.com/Macallys/safeplant-web-client/commit/eaec417bcf9c478464338a9b9c215dec0003cecd) | chore: initial setup | - | 2026-10-02 |
+| Macallys/safeplant-web-client | develop | [https://github.com/Macallys/safeplant-web-client/commit/5e084de9ef9c2218d0db995505b3bb7020148986](https://github.com/Macallys/safeplant-web-client/commit/5e084de9ef9c2218d0db995505b3bb7020148986) | feat: add sign up, sign in, metrics, history features and pages | - | 2026-10-04 |
+| Macallys/safeplant-web-client | main | [https://github.com/Macallys/safeplant-web-client/commit/d1528d733763e28654f4201f05a80a7d64a7cbb8](https://github.com/Macallys/safeplant-web-client/commit/d1528d733763e28654f4201f05a80a7d64a7cbb8) | feat: administracion de roles | - | 2026-10-07 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/7d011b6a4271da4cfaf1fa60a2d22c1194d8ddbf](https://github.com/Macallys/safeplant-web-backend/commit/7d011b6a4271da4cfaf1fa60a2d22c1194d8ddbf) | chore: initial setup | - | 2026-10-04 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/be399e58592de36e84d9ab2269ec784c81393751](https://github.com/Macallys/safeplant-web-backend/commit/be399e58592de36e84d9ab2269ec784c81393751) | chore: global error and extensions | - | 2026-10-06 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/b2d0c6af4c7ba3438b1b175e792b5ae552264ecc](https://github.com/Macallys/safeplant-web-backend/commit/b2d0c6af4c7ba3438b1b175e792b5ae552264ecc) | chore: light cqrs initialization - shared kernel initialization | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/69cd1937519e18ed3f3c8a5e42d30ea3f760232b](https://github.com/Macallys/safeplant-web-backend/commit/69cd1937519e18ed3f3c8a5e42d30ea3f760232b) | feat: sign in endpoints - jwt tokens | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/36fa06f4ceb74c0b09701f7d2f4897a397063ec2](https://github.com/Macallys/safeplant-web-backend/commit/36fa06f4ceb74c0b09701f7d2f4897a397063ec2) | chore: Swagger UI | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/5abf8c973ef31ad276c8905e6aacba7be6046b86](https://github.com/Macallys/safeplant-web-backend/commit/5abf8c973ef31ad276c8905e6aacba7be6046b86) | Add or update the Azure App Service build and deployment workflow config | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/57c278c1d07f5526e9a1f0e4bc39d9d31373a6e3](https://github.com/Macallys/safeplant-web-backend/commit/57c278c1d07f5526e9a1f0e4bc39d9d31373a6e3) | feat: web manager endpoints for user management | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/2c6d416f0c7b02dfbf126c4f32124a1340e0c192](https://github.com/Macallys/safeplant-web-backend/commit/2c6d416f0c7b02dfbf126c4f32124a1340e0c192) | chore: project refactorization :c | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/1c595f81906741d7a14fbffc4f5478adb6172f77](https://github.com/Macallys/safeplant-web-backend/commit/1c595f81906741d7a14fbffc4f5478adb6172f77) | Merge branch 'main' of github.com:Macallys/safeplant-web-backend into develop wa | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/9b8aa1bd19cda70722d71097de40466161f151b2](https://github.com/Macallys/safeplant-web-backend/commit/9b8aa1bd19cda70722d71097de40466161f151b2) | feat: azure workflow | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | main | [https://github.com/Macallys/safeplant-web-backend/commit/7d738d68e5e7b66e2b1ed12a8eccd2a0b27adab0](https://github.com/Macallys/safeplant-web-backend/commit/7d738d68e5e7b66e2b1ed12a8eccd2a0b27adab0) | fix: only cloud compilation | - | 2026-10-08 |
 
 **Repositorio del informe (Reporte)**
 
@@ -7801,49 +7811,49 @@ Commits realizados sobre el repositorio del informe entre el 20 de septiembre y 
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Macallys/Report | develop | [f9dc3c7](https://github.com/Macallys/Report/commit/f9dc3c757e088e425bb11659906c57452685df45) | Agrega exportacion a PDF e ignora el perfil de Chrome | - | 2026-09-20 |
-| Macallys/Report | develop | [59d61ad](https://github.com/Macallys/Report/commit/59d61adcc4dd0043bb670354df43a1c739d7f2ea) | Update 6. and fix chapter 1 | Updated the text to improve clarity and precision regarding occupational health risks, regulatory compliance, and the implementation of safety systems in the industrial sector. Added references to specific regulations and statistics to support the claims made. | 2026-10-02 |
-| Macallys/Report | develop | [c76e5c9](https://github.com/Macallys/Report/commit/c76e5c9cb6f0c8bfaeeb38570c26b4ad22bff9af) | Document source code management and commit standards | Added details about source code management and commit standards. | 2026-10-04 |
-| Macallys/Report | develop | [b1350fb](https://github.com/Macallys/Report/commit/b1350fbf0d4a8c4a67494952b7ae50381fbc8ea0) | docs: add chapter 5 | - | 2026-10-04 |
-| Macallys/Report | develop | [b4cfb2b](https://github.com/Macallys/Report/commit/b4cfb2b48f2d2b2dbcc040a64912b60e68a4874f) | Merge branch 'develop' of https://github.com/Macallys/Report into develop | - | 2026-10-05 |
-| Macallys/Report | develop | [f9183da](https://github.com/Macallys/Report/commit/f9183dad1b13212934e0e720f5ab1539fb2d1c0e) | roles | - | 2026-10-07 |
-| Macallys/Report | develop | [f68236e](https://github.com/Macallys/Report/commit/f68236e0202a24c10ce1b3740e6619da83896f94) | landing page mobile web browser | - | 2026-10-07 |
-| Macallys/Report | develop | [8cc8512](https://github.com/Macallys/Report/commit/8cc8512096f93fc025498cd7f812a65cf4e4a29c) | Document software development environment configuration | - | 2026-10-07 |
-| Macallys/Report | develop | [cce8238](https://github.com/Macallys/Report/commit/cce8238ec8241232f2125d47521a774f9d440f71) | Document source code style guide and conventions | - | 2026-10-07 |
-| Macallys/Report | develop | [b4bef89](https://github.com/Macallys/Report/commit/b4bef8959ae66a446ea8814488dae55ff701869f) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [52fabcd](https://github.com/Macallys/Report/commit/52fabcd98ffa092220a9ab514407ce73178afe29) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [4dce568](https://github.com/Macallys/Report/commit/4dce5684ad738b23f654295fc2714219cf747002) | Update landing page wireframe | - | 2026-10-07 |
-| Macallys/Report | develop | [b460ffa](https://github.com/Macallys/Report/commit/b460ffabe69bb4be72316e0b67be60cbfb461329) | wireframes section with descriptions and images | - | 2026-10-07 |
-| Macallys/Report | develop | [958245f](https://github.com/Macallys/Report/commit/958245f65289766a5fb7e7aa1a44f7871a9b30fe) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [99c7424](https://github.com/Macallys/Report/commit/99c7424b1dbd0106dff6b704ef712e8634767334) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [5afe6f1](https://github.com/Macallys/Report/commit/5afe6f161516112219824fe5169980c136cd5d40) | Update wireframes in informe.md | - | 2026-10-07 |
-| Macallys/Report | develop | [b0abcdc](https://github.com/Macallys/Report/commit/b0abcdc3401d1c60b68c2f508dd23bd64a0fc175) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [7a1ea3f](https://github.com/Macallys/Report/commit/7a1ea3feac002ba8f0e9e19ac673c2385df8ed46) | Update repository name and source code style guide | - | 2026-10-07 |
-| Macallys/Report | develop | [2276b1d](https://github.com/Macallys/Report/commit/2276b1d61de0145163346766f0fb9499aa528695) | Delete assets/05-capitulo-v/applications/WF_1.png | - | 2026-10-07 |
-| Macallys/Report | develop | [521de2a](https://github.com/Macallys/Report/commit/521de2a0cf25774881e5ac8548917072b2e06381) | Delete assets/05-capitulo-v/applications/WF_2.png | - | 2026-10-07 |
-| Macallys/Report | develop | [2abb624](https://github.com/Macallys/Report/commit/2abb6243f367d1c5bfae2e5bc66a3c55215a1438) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [1a00272](https://github.com/Macallys/Report/commit/1a00272f3f318e8412462580ac08543db9402a45) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [71620b3](https://github.com/Macallys/Report/commit/71620b3e5dcd3f8ca22f88b07fb1870688de0b6f) | correciones style | - | 2026-10-07 |
-| Macallys/Report | develop | [e49b979](https://github.com/Macallys/Report/commit/e49b979b54cc8a3dd1bfcfba0c9457f66ad3ad84) | style 2 | - | 2026-10-07 |
-| Macallys/Report | develop | [93aa32d](https://github.com/Macallys/Report/commit/93aa32d80ba21087ee35ce5b6161772ffa393336) | docs: add sprint 1 | - | 2026-10-07 |
-| Macallys/Report | develop | [422a2d2](https://github.com/Macallys/Report/commit/422a2d2f180650c5f2dd5a06f5554b3fba312fb9) | Merge branch 'develop' of https://github.com/Macallys/Report into develop | - | 2026-10-07 |
-| Macallys/Report | develop | [f379e9b](https://github.com/Macallys/Report/commit/f379e9b49dbe7c2c1893d6d142416b501a9db0c8) | correcion 2 | - | 2026-10-07 |
-| Macallys/Report | develop | [676f2e1](https://github.com/Macallys/Report/commit/676f2e1fcaf644af0d9a363598f1a0006ef85d03) | Merge origin/feature/chapter-02 into develop | - | 2026-10-07 |
-| Macallys/Report | develop | [2e4dadf](https://github.com/Macallys/Report/commit/2e4dadf9dd3d88435650babb449f24c355fb819a) | correcciones de referencias | - | 2026-10-07 |
-| Macallys/Report | develop | [16e38ea](https://github.com/Macallys/Report/commit/16e38eaf750e182d96c1c76d64f35c8833e1ad9f) | anexos correccion de link | - | 2026-10-07 |
-| Macallys/Report | develop | [50ddbf8](https://github.com/Macallys/Report/commit/50ddbf8b126025c95fb17d821f32af42a1b506fa) | correcion de imagenes | - | 2026-10-08 |
-| Macallys/Report | develop | [e665320](https://github.com/Macallys/Report/commit/e6653206ef74ca32173df786aba67fdb8c9e947f) | prototipo | - | 2026-10-08 |
-| Macallys/Report | develop | [15d6858](https://github.com/Macallys/Report/commit/15d6858f5a075c267a67c7ace23bda34db2e0a37) | Add wireframes for web and mobile applications | - | 2026-10-08 |
-| Macallys/Report | develop | [fec4345](https://github.com/Macallys/Report/commit/fec434543f402892d28ac979f0a967cd2fea4708) | prototipo web | - | 2026-10-08 |
-| Macallys/Report | develop | [727bd85](https://github.com/Macallys/Report/commit/727bd8549f3f2a015de0abd332a6600af53883a3) | conclusiones | - | 2026-10-08 |
-| Macallys/Report | develop | [1401cde](https://github.com/Macallys/Report/commit/1401cdee7824a36f5c687c999106023742433aba) | add 5.4.2 and 5.4.4 | - | 2026-10-08 |
-| Macallys/Report | develop | [60139e0](https://github.com/Macallys/Report/commit/60139e00153d362f5dc04cacfca416b197d26c77) | Add files via upload | - | 2026-10-08 |
-| Macallys/Report | develop | [d92a231](https://github.com/Macallys/Report/commit/d92a231741f52d6fb27742f2425f037a3d23c5ff) | docs: unificar informe | - | 2026-10-08 |
-| Macallys/Report | develop | [805eaa5](https://github.com/Macallys/Report/commit/805eaa59b3919d2b428b6fbe364d530ec926f3af) | Merge branch 'develop' of https://github.com/Macallys/Report into develop | - | 2026-10-08 |
-| Macallys/Report | develop | [19f6407](https://github.com/Macallys/Report/commit/19f640734cf878303d475f4d2a6640f60dea862c) | conclusiones | - | 2026-10-08 |
-| Macallys/Report | develop | [9ee2820](https://github.com/Macallys/Report/commit/9ee28206343b51e38b23ea65281849bd7d63e81c) | added Cap 6. | Added detailed sections on software configuration management, development environment tools, source code management, and deployment configuration for the SafePlant project. | 2026-10-08 |
-| Macallys/Report | develop | [1ac643c](https://github.com/Macallys/Report/commit/1ac643cd9b31a2fba838d2c9acd248b08ab2c363) | Add deployment status section to informe.md | Added deployment status table for components. | 2026-10-08 |
-| Macallys/Report | develop | [cee28d7](https://github.com/Macallys/Report/commit/cee28d7538d6b436ae5cb7c1480341dd33601813) | chore: update endpoints info | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f9dc3c757e088e425bb11659906c57452685df45](https://github.com/Macallys/Report/commit/f9dc3c757e088e425bb11659906c57452685df45) | Agrega exportacion a PDF e ignora el perfil de Chrome | - | 2026-09-20 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/59d61adcc4dd0043bb670354df43a1c739d7f2ea](https://github.com/Macallys/Report/commit/59d61adcc4dd0043bb670354df43a1c739d7f2ea) | Update 6. and fix chapter 1 | Updated the text to improve clarity and precision regarding occupational health risks, regulatory compliance, and the implementation of safety systems in the industrial sector. Added references to specific regulations and statistics to support the claims made. | 2026-10-02 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/c76e5c9cb6f0c8bfaeeb38570c26b4ad22bff9af](https://github.com/Macallys/Report/commit/c76e5c9cb6f0c8bfaeeb38570c26b4ad22bff9af) | Document source code management and commit standards | Added details about source code management and commit standards. | 2026-10-04 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b1350fbf0d4a8c4a67494952b7ae50381fbc8ea0](https://github.com/Macallys/Report/commit/b1350fbf0d4a8c4a67494952b7ae50381fbc8ea0) | docs: add chapter 5 | - | 2026-10-04 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b4cfb2b48f2d2b2dbcc040a64912b60e68a4874f](https://github.com/Macallys/Report/commit/b4cfb2b48f2d2b2dbcc040a64912b60e68a4874f) | Merge branch 'develop' of [https://github.com/Macallys/Report](https://github.com/Macallys/Report) into develop | - | 2026-10-05 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f9183dad1b13212934e0e720f5ab1539fb2d1c0e](https://github.com/Macallys/Report/commit/f9183dad1b13212934e0e720f5ab1539fb2d1c0e) | roles | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f68236e0202a24c10ce1b3740e6619da83896f94](https://github.com/Macallys/Report/commit/f68236e0202a24c10ce1b3740e6619da83896f94) | landing page mobile web browser | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/8cc8512096f93fc025498cd7f812a65cf4e4a29c](https://github.com/Macallys/Report/commit/8cc8512096f93fc025498cd7f812a65cf4e4a29c) | Document software development environment configuration | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/cce8238ec8241232f2125d47521a774f9d440f71](https://github.com/Macallys/Report/commit/cce8238ec8241232f2125d47521a774f9d440f71) | Document source code style guide and conventions | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b4bef8959ae66a446ea8814488dae55ff701869f](https://github.com/Macallys/Report/commit/b4bef8959ae66a446ea8814488dae55ff701869f) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/52fabcd98ffa092220a9ab514407ce73178afe29](https://github.com/Macallys/Report/commit/52fabcd98ffa092220a9ab514407ce73178afe29) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/4dce5684ad738b23f654295fc2714219cf747002](https://github.com/Macallys/Report/commit/4dce5684ad738b23f654295fc2714219cf747002) | Update landing page wireframe | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b460ffabe69bb4be72316e0b67be60cbfb461329](https://github.com/Macallys/Report/commit/b460ffabe69bb4be72316e0b67be60cbfb461329) | wireframes section with descriptions and images | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/958245f65289766a5fb7e7aa1a44f7871a9b30fe](https://github.com/Macallys/Report/commit/958245f65289766a5fb7e7aa1a44f7871a9b30fe) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/99c7424b1dbd0106dff6b704ef712e8634767334](https://github.com/Macallys/Report/commit/99c7424b1dbd0106dff6b704ef712e8634767334) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/5afe6f161516112219824fe5169980c136cd5d40](https://github.com/Macallys/Report/commit/5afe6f161516112219824fe5169980c136cd5d40) | Update wireframes in informe.md | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b0abcdc3401d1c60b68c2f508dd23bd64a0fc175](https://github.com/Macallys/Report/commit/b0abcdc3401d1c60b68c2f508dd23bd64a0fc175) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/7a1ea3feac002ba8f0e9e19ac673c2385df8ed46](https://github.com/Macallys/Report/commit/7a1ea3feac002ba8f0e9e19ac673c2385df8ed46) | Update repository name and source code style guide | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/2276b1d61de0145163346766f0fb9499aa528695](https://github.com/Macallys/Report/commit/2276b1d61de0145163346766f0fb9499aa528695) | Delete assets/05-capitulo-v/applications/WF_1.png | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/521de2a0cf25774881e5ac8548917072b2e06381](https://github.com/Macallys/Report/commit/521de2a0cf25774881e5ac8548917072b2e06381) | Delete assets/05-capitulo-v/applications/WF_2.png | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/2abb6243f367d1c5bfae2e5bc66a3c55215a1438](https://github.com/Macallys/Report/commit/2abb6243f367d1c5bfae2e5bc66a3c55215a1438) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/1a00272f3f318e8412462580ac08543db9402a45](https://github.com/Macallys/Report/commit/1a00272f3f318e8412462580ac08543db9402a45) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/71620b3e5dcd3f8ca22f88b07fb1870688de0b6f](https://github.com/Macallys/Report/commit/71620b3e5dcd3f8ca22f88b07fb1870688de0b6f) | correciones style | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/e49b979b54cc8a3dd1bfcfba0c9457f66ad3ad84](https://github.com/Macallys/Report/commit/e49b979b54cc8a3dd1bfcfba0c9457f66ad3ad84) | style 2 | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/93aa32d80ba21087ee35ce5b6161772ffa393336](https://github.com/Macallys/Report/commit/93aa32d80ba21087ee35ce5b6161772ffa393336) | docs: add sprint 1 | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/422a2d2f180650c5f2dd5a06f5554b3fba312fb9](https://github.com/Macallys/Report/commit/422a2d2f180650c5f2dd5a06f5554b3fba312fb9) | Merge branch 'develop' of [https://github.com/Macallys/Report](https://github.com/Macallys/Report) into develop | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f379e9b49dbe7c2c1893d6d142416b501a9db0c8](https://github.com/Macallys/Report/commit/f379e9b49dbe7c2c1893d6d142416b501a9db0c8) | correcion 2 | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/676f2e1fcaf644af0d9a363598f1a0006ef85d03](https://github.com/Macallys/Report/commit/676f2e1fcaf644af0d9a363598f1a0006ef85d03) | Merge origin/feature/chapter-02 into develop | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/2e4dadf9dd3d88435650babb449f24c355fb819a](https://github.com/Macallys/Report/commit/2e4dadf9dd3d88435650babb449f24c355fb819a) | correcciones de referencias | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/16e38eaf750e182d96c1c76d64f35c8833e1ad9f](https://github.com/Macallys/Report/commit/16e38eaf750e182d96c1c76d64f35c8833e1ad9f) | anexos correccion de link | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/50ddbf8b126025c95fb17d821f32af42a1b506fa](https://github.com/Macallys/Report/commit/50ddbf8b126025c95fb17d821f32af42a1b506fa) | correcion de imagenes | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/e6653206ef74ca32173df786aba67fdb8c9e947f](https://github.com/Macallys/Report/commit/e6653206ef74ca32173df786aba67fdb8c9e947f) | prototipo | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/15d6858f5a075c267a67c7ace23bda34db2e0a37](https://github.com/Macallys/Report/commit/15d6858f5a075c267a67c7ace23bda34db2e0a37) | Add wireframes for web and mobile applications | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/fec434543f402892d28ac979f0a967cd2fea4708](https://github.com/Macallys/Report/commit/fec434543f402892d28ac979f0a967cd2fea4708) | prototipo web | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/727bd8549f3f2a015de0abd332a6600af53883a3](https://github.com/Macallys/Report/commit/727bd8549f3f2a015de0abd332a6600af53883a3) | conclusiones | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/1401cdee7824a36f5c687c999106023742433aba](https://github.com/Macallys/Report/commit/1401cdee7824a36f5c687c999106023742433aba) | add 5.4.2 and 5.4.4 | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/60139e00153d362f5dc04cacfca416b197d26c77](https://github.com/Macallys/Report/commit/60139e00153d362f5dc04cacfca416b197d26c77) | Add files via upload | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/d92a231741f52d6fb27742f2425f037a3d23c5ff](https://github.com/Macallys/Report/commit/d92a231741f52d6fb27742f2425f037a3d23c5ff) | docs: unificar informe | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/805eaa59b3919d2b428b6fbe364d530ec926f3af](https://github.com/Macallys/Report/commit/805eaa59b3919d2b428b6fbe364d530ec926f3af) | Merge branch 'develop' of [https://github.com/Macallys/Report](https://github.com/Macallys/Report) into develop | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/19f640734cf878303d475f4d2a6640f60dea862c](https://github.com/Macallys/Report/commit/19f640734cf878303d475f4d2a6640f60dea862c) | conclusiones | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/9ee28206343b51e38b23ea65281849bd7d63e81c](https://github.com/Macallys/Report/commit/9ee28206343b51e38b23ea65281849bd7d63e81c) | added Cap 6. | Added detailed sections on software configuration management, development environment tools, source code management, and deployment configuration for the SafePlant project. | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/1ac643cd9b31a2fba838d2c9acd248b08ab2c363](https://github.com/Macallys/Report/commit/1ac643cd9b31a2fba838d2c9acd248b08ab2c363) | Add deployment status section to informe.md | Added deployment status table for components. | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/cee28d7538d6b436ae5cb7c1480341dd33601813](https://github.com/Macallys/Report/commit/cee28d7538d6b436ae5cb7c1480341dd33601813) | chore: update endpoints info | - | 2026-10-08 |
 
 **Trazabilidad por User Story**
 
@@ -7885,7 +7895,7 @@ Al cierre del Sprint 1, la landing page de SafePlant está disponible públicame
 **URL de la aplicación web:** [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn)
 
 
-**URL del backend (cloud):** https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net
+**URL del backend (cloud):** [https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net](https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net)
 
 ![Execution Evidence](../assets/06-capitulo-vi/sprints/landing.png)
 
@@ -7942,7 +7952,7 @@ En el Sprint 1 se desplegaron los tres productos implementados. Las plataformas 
 | :--- | :--- | :--- | :--- | :--- |
 | Landing page | `landing-page` | GitHub Pages | [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/) | Publicación desde la rama `main` |
 | Aplicación web | `safeplant-web-client` | Vercel | [https://safeplant-web-client.vercel.app](https://safeplant-web-client.vercel.app) | Integración con GitHub, despliegue automático en cada push |
-| Backend (Cloud API) | `safeplant-web-backend` | Azure App Service (`wa-safeplant-cloudbackend-prod`) | `https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net` | Workflow de GitHub Actions (`5abf8c9`, `9b8aa1b`, `7d738d6`) |
+| Backend (Cloud API) | `safeplant-web-backend` | Azure App Service (`wa-safeplant-cloudbackend-prod`) | `[https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net`](https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net`) | Workflow de GitHub Actions (`5abf8c9`, `9b8aa1b`, `7d738d6`) |
 
 Los pasos realizados fueron los siguientes:
 
@@ -8140,7 +8150,7 @@ Los aspectos del Sprint 2 son los productos trabajados en la iteración: el back
 
 El objetivo del Sprint 2 fue completar la ruta del dato en el backend y conectar con ella las aplicaciones. El tablero se gestionó en Trello con los estados To-do, In-Process, To-Review y Done.
 
-**Tablero del Sprint 2:** https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2
+**Tablero del Sprint 2:** [https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2](https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2)
 
 ![Tablero del Sprint 2 en Trello: To-do, In-Process, To-Review y Done](../assets/06-capitulo-vi/sprints/sprint-2-trello.png)
 
@@ -8444,41 +8454,41 @@ Durante el Sprint 2 se implementaron en "safeplant-web-backend" los contextos Pl
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Macallys/safeplant-web-backend | develop | [616b0e0](https://github.com/Macallys/safeplant-web-backend/commit/616b0e0f9f4b7cdfa1ea0065389e75388e0ed751) | feat: area functionality | - | 2026-10-23 |
-| Macallys/safeplant-web-backend | develop | [698f09a](https://github.com/Macallys/safeplant-web-backend/commit/698f09adb679f72b42570e7d76fc101d1eecf3f0) | feat: threshold definition | - | 2026-10-23 |
-| Macallys/safeplant-web-backend | develop | [12e9f14](https://github.com/Macallys/safeplant-web-backend/commit/12e9f144cd8e2cab1b83044b3ccc26a23f760562) | feat: plant monitoring - dashboard | - | 2026-11-11 |
-| Macallys/safeplant-web-backend | develop | [e8ef621](https://github.com/Macallys/safeplant-web-backend/commit/e8ef62198e4046b78a9513b02871f2a82996588d) | feat: safety infrastructure and domain | - | 2026-11-11 |
-| Macallys/safeplant-web-backend | develop | [0250c31](https://github.com/Macallys/safeplant-web-backend/commit/0250c3148cd9c17147fa3e1169db1a8645e433cb) | feat: operative status | - | 2026-11-11 |
-| Macallys/safeplant-web-backend | develop | [5856652](https://github.com/Macallys/safeplant-web-backend/commit/58566526893fc238c64c980d7f4ad74c9c89cd55) | feat: logs, alerts and override | - | 2026-11-11 |
-| Macallys/safeplant-web-backend | develop | [2d2b742](https://github.com/Macallys/safeplant-web-backend/commit/2d2b7425259edc7638ce70673acc36e013aabeba) | feat: device and edge contxt | - | 2026-11-11 |
-| Macallys/safeplant-web-backend | develop | [574ea14](https://github.com/Macallys/safeplant-web-backend/commit/574ea14935f6d32ee0c00ecf2296090583ebdb4f) | chore: docker file for local testing | - | 2026-11-11 |
-| Macallys/safeplant-web-backend | develop | [b17cf98](https://github.com/Macallys/safeplant-web-backend/commit/b17cf98e1f51c0006092f2b47e907b438a0a1a04) | feat: local persistence on plant and mqtt implementation | - | 2026-11-12 |
-| Macallys/safeplant-web-backend | develop | [58b3bf4](https://github.com/Macallys/safeplant-web-backend/commit/58b3bf410b5f1240fee3a82b445614e74dbd26c1) | fix: actuators policy for presence | - | 2026-11-12 |
-| Macallys/safeplant-web-client | main | [668dacd](https://github.com/Macallys/safeplant-web-client/commit/668dacd) | chore: api integration | - | 2026-11-12 |
-| Macallys/App-Movil | main | [8ba1ba6](https://github.com/Macallys/App-Movil/commit/8ba1ba60deb4adaeaec1a0f6c112c391793d5039) | app safe primera version | - | 2026-10-29 |
-| Macallys/App-Movil | diseno/ui-movil | [44f92e7](https://github.com/Macallys/App-Movil/commit/44f92e7a8ab93aa97cb65949e92e4a4be96c0ba7) | Diseño visual de las pantallas existentes | - | 2026-11-05 |
-| Macallys/App-Movil | main | [8d352a2](https://github.com/Macallys/App-Movil/commit/8d352a223d89c6838f5dd72cda4c112ce651d3eb) | Align area setup with Cloud.Api GET /areas/{id}/setup | - | 2026-11-12 |
-| Macallys/App-Movil | main | [351ecbc](https://github.com/Macallys/App-Movil/commit/351ecbca42af9a1e0941033e4a0aa7a43187606d) | Show device secret once and keep lastSeenAt on inventory | - | 2026-11-12 |
-| Macallys/App-Movil | main | [845ebe0](https://github.com/Macallys/App-Movil/commit/845ebe077c714e92b64b6a96d3d474cddeed3d55) | Add PUT area edit flow from setup screen | - | 2026-11-12 |
-| Macallys/App-Movil | main | [aec1652](https://github.com/Macallys/App-Movil/commit/aec165230ac5177de730717158a275ab67d28d78) | Update plant setup UI for integer thresholds and device secret | - | 2026-11-12 |
-| Macallys/App-Movil | main | [0204f31](https://github.com/Macallys/App-Movil/commit/0204f31f06421693a08dba96d78cced071dec35d) | Update plant setup UI for integer thresholds and device secret | - | 2026-11-12 |
-| Macallys/App-Movil | main | [83a3b4b](https://github.com/Macallys/App-Movil/commit/83a3b4b12c5b1be3e811da1475c61c43a802dd13) | Align alerts exposures and actions with items envelope contract | - | 2026-11-12 |
-| Macallys/App-Movil | main | [afd1f26](https://github.com/Macallys/App-Movil/commit/afd1f264869fbb5f8d2776d0953d0d798b859098) | Update plant setup tests for signed Cloud.Api contract | - | 2026-11-12 |
-| Macallys/App-Movil | main | [c81a22c](https://github.com/Macallys/App-Movil/commit/c81a22c4d44835929abe3b2b3fe5729078b99aa6) | Update safety tests for telemetry alerts and override contract | - | 2026-11-12 |
-| Macallys/App-Movil | main | [2b40542](https://github.com/Macallys/App-Movil/commit/2b405424a6f337d978beb27fad4c364268fefde5) | feature: Union con el backend version 1 | - | 2026-11-12 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/616b0e0f9f4b7cdfa1ea0065389e75388e0ed751](https://github.com/Macallys/safeplant-web-backend/commit/616b0e0f9f4b7cdfa1ea0065389e75388e0ed751) | feat: area functionality | - | 2026-10-23 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/698f09adb679f72b42570e7d76fc101d1eecf3f0](https://github.com/Macallys/safeplant-web-backend/commit/698f09adb679f72b42570e7d76fc101d1eecf3f0) | feat: threshold definition | - | 2026-10-23 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/12e9f144cd8e2cab1b83044b3ccc26a23f760562](https://github.com/Macallys/safeplant-web-backend/commit/12e9f144cd8e2cab1b83044b3ccc26a23f760562) | feat: plant monitoring - dashboard | - | 2026-11-11 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/e8ef62198e4046b78a9513b02871f2a82996588d](https://github.com/Macallys/safeplant-web-backend/commit/e8ef62198e4046b78a9513b02871f2a82996588d) | feat: safety infrastructure and domain | - | 2026-11-11 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/0250c3148cd9c17147fa3e1169db1a8645e433cb](https://github.com/Macallys/safeplant-web-backend/commit/0250c3148cd9c17147fa3e1169db1a8645e433cb) | feat: operative status | - | 2026-11-11 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/58566526893fc238c64c980d7f4ad74c9c89cd55](https://github.com/Macallys/safeplant-web-backend/commit/58566526893fc238c64c980d7f4ad74c9c89cd55) | feat: logs, alerts and override | - | 2026-11-11 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/2d2b7425259edc7638ce70673acc36e013aabeba](https://github.com/Macallys/safeplant-web-backend/commit/2d2b7425259edc7638ce70673acc36e013aabeba) | feat: device and edge contxt | - | 2026-11-11 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/574ea14935f6d32ee0c00ecf2296090583ebdb4f](https://github.com/Macallys/safeplant-web-backend/commit/574ea14935f6d32ee0c00ecf2296090583ebdb4f) | chore: docker file for local testing | - | 2026-11-11 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/b17cf98e1f51c0006092f2b47e907b438a0a1a04](https://github.com/Macallys/safeplant-web-backend/commit/b17cf98e1f51c0006092f2b47e907b438a0a1a04) | feat: local persistence on plant and mqtt implementation | - | 2026-11-12 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/58b3bf410b5f1240fee3a82b445614e74dbd26c1](https://github.com/Macallys/safeplant-web-backend/commit/58b3bf410b5f1240fee3a82b445614e74dbd26c1) | fix: actuators policy for presence | - | 2026-11-12 |
+| Macallys/safeplant-web-client | main | [https://github.com/Macallys/safeplant-web-client/commit/668dacd](https://github.com/Macallys/safeplant-web-client/commit/668dacd) | chore: api integration | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/8ba1ba60deb4adaeaec1a0f6c112c391793d5039](https://github.com/Macallys/App-Movil/commit/8ba1ba60deb4adaeaec1a0f6c112c391793d5039) | app safe primera version | - | 2026-10-29 |
+| Macallys/App-Movil | diseno/ui-movil | [https://github.com/Macallys/App-Movil/commit/44f92e7a8ab93aa97cb65949e92e4a4be96c0ba7](https://github.com/Macallys/App-Movil/commit/44f92e7a8ab93aa97cb65949e92e4a4be96c0ba7) | Diseño visual de las pantallas existentes | - | 2026-11-05 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/8d352a223d89c6838f5dd72cda4c112ce651d3eb](https://github.com/Macallys/App-Movil/commit/8d352a223d89c6838f5dd72cda4c112ce651d3eb) | Align area setup with Cloud.Api GET /areas/{id}/setup | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/351ecbca42af9a1e0941033e4a0aa7a43187606d](https://github.com/Macallys/App-Movil/commit/351ecbca42af9a1e0941033e4a0aa7a43187606d) | Show device secret once and keep lastSeenAt on inventory | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/845ebe077c714e92b64b6a96d3d474cddeed3d55](https://github.com/Macallys/App-Movil/commit/845ebe077c714e92b64b6a96d3d474cddeed3d55) | Add PUT area edit flow from setup screen | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/aec165230ac5177de730717158a275ab67d28d78](https://github.com/Macallys/App-Movil/commit/aec165230ac5177de730717158a275ab67d28d78) | Update plant setup UI for integer thresholds and device secret | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/0204f31f06421693a08dba96d78cced071dec35d](https://github.com/Macallys/App-Movil/commit/0204f31f06421693a08dba96d78cced071dec35d) | Update plant setup UI for integer thresholds and device secret | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/83a3b4b12c5b1be3e811da1475c61c43a802dd13](https://github.com/Macallys/App-Movil/commit/83a3b4b12c5b1be3e811da1475c61c43a802dd13) | Align alerts exposures and actions with items envelope contract | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/afd1f264869fbb5f8d2776d0953d0d798b859098](https://github.com/Macallys/App-Movil/commit/afd1f264869fbb5f8d2776d0953d0d798b859098) | Update plant setup tests for signed Cloud.Api contract | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/c81a22c4d44835929abe3b2b3fe5729078b99aa6](https://github.com/Macallys/App-Movil/commit/c81a22c4d44835929abe3b2b3fe5729078b99aa6) | Update safety tests for telemetry alerts and override contract | - | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/2b405424a6f337d978beb27fad4c364268fefde5](https://github.com/Macallys/App-Movil/commit/2b405424a6f337d978beb27fad4c364268fefde5) | feature: Union con el backend version 1 | - | 2026-11-12 |
 
 **Repositorio del informe (Reporte)**
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Macallys/Report | develop | [65f4dfe](https://github.com/Macallys/Report/commit/65f4dfe5e6e3d542af8fe03b7376f95f289e069a) | docs: add sprint 2 skeleton | - | 2026-10-23 |
-| Macallys/Report | develop | [e090609](https://github.com/Macallys/Report/commit/e0906091213c2d0a2cc7835f354e9f2eaec62821) | Documentar avance del Sprint 2 de SafePlant | - | 2026-11-13 |
-| Macallys/Report | develop | [49a892a](https://github.com/Macallys/Report/commit/49a892ab3f9978f169bb1f20552e1f3ff03bd258) | Update Sprint 2 documentation in informe.md | - | 2026-11-13 |
-| Macallys/Report | develop | [16104c5](https://github.com/Macallys/Report/commit/16104c5349c7a3db13f410e715231a41859cff84) | Revise documentation  Sprint 2 | - | 2026-11-13 |
-| Macallys/Report | develop | [9fc76fa](https://github.com/Macallys/Report/commit/9fc76fa39d990aa094ed0ef74be030c011d4a353) | Update informe.md | - | 2026-11-13 |
-| Macallys/Report | develop | [50b7f41](https://github.com/Macallys/Report/commit/50b7f41d15bb4600a42e6af9f7945f231385e2b7) | Update commit history and documentation in informe.md | - | 2026-11-13 |
-| Macallys/Report | develop | [6beac4a](https://github.com/Macallys/Report/commit/6beac4a40f18da9e755bb2d160ac1655a1cdeff1) | Document mobile testing suite and execution evidence | - | 2026-11-13 |
-| Macallys/Report | develop | [f0c71a5](https://github.com/Macallys/Report/commit/f0c71a56f98f72193a765672fd0f2f8df7a73ce8) | Update Sprint 2 velocity and task assignments | - | 2026-11-14 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/65f4dfe5e6e3d542af8fe03b7376f95f289e069a](https://github.com/Macallys/Report/commit/65f4dfe5e6e3d542af8fe03b7376f95f289e069a) | docs: add sprint 2 skeleton | - | 2026-10-23 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/e0906091213c2d0a2cc7835f354e9f2eaec62821](https://github.com/Macallys/Report/commit/e0906091213c2d0a2cc7835f354e9f2eaec62821) | Documentar avance del Sprint 2 de SafePlant | - | 2026-11-13 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/49a892ab3f9978f169bb1f20552e1f3ff03bd258](https://github.com/Macallys/Report/commit/49a892ab3f9978f169bb1f20552e1f3ff03bd258) | Update Sprint 2 documentation in informe.md | - | 2026-11-13 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/16104c5349c7a3db13f410e715231a41859cff84](https://github.com/Macallys/Report/commit/16104c5349c7a3db13f410e715231a41859cff84) | Revise documentation  Sprint 2 | - | 2026-11-13 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/9fc76fa39d990aa094ed0ef74be030c011d4a353](https://github.com/Macallys/Report/commit/9fc76fa39d990aa094ed0ef74be030c011d4a353) | Update informe.md | - | 2026-11-13 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/50b7f41d15bb4600a42e6af9f7945f231385e2b7](https://github.com/Macallys/Report/commit/50b7f41d15bb4600a42e6af9f7945f231385e2b7) | Update commit history and documentation in informe.md | - | 2026-11-13 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/6beac4a40f18da9e755bb2d160ac1655a1cdeff1](https://github.com/Macallys/Report/commit/6beac4a40f18da9e755bb2d160ac1655a1cdeff1) | Document mobile testing suite and execution evidence | - | 2026-11-13 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f0c71a56f98f72193a765672fd0f2f8df7a73ce8](https://github.com/Macallys/Report/commit/f0c71a56f98f72193a765672fd0f2f8df7a73ce8) | Update Sprint 2 velocity and task assignments | - | 2026-11-14 |
 
 **Trazabilidad por User Story**
 
@@ -8508,7 +8518,7 @@ Durante el Sprint 2 se implementaron en "safeplant-web-backend" los contextos Pl
 <a id="s-pruebas-de-backend-realizadas"></a>
 #### Pruebas de Backend realizadas
 
-**Repository:** https://github.com/Macallys/safeplant-web-backend.git
+**Repository:** [https://github.com/Macallys/safeplant-web-backend.git](https://github.com/Macallys/safeplant-web-backend.git)
 
 Los Unit Tests del backend se implementaron en el proyecto `tests/SafePlant.UnitTests` con .NET, Visual Studio Test Explorer y FluentAssertions. Validan la lógica de Application (servicios de Identity & Access, Plant Monitoring y Safety & Actuation) y de Domain (políticas de actuadores, exposición, sesión y cuentas). Para no depender de Azure ni de TimescaleDB, los servicios de Application usan dobles de los repositorios e interfaces del dominio. La suite se ejecuta desde el Explorador de pruebas de Visual Studio o con:
 
@@ -8555,7 +8565,7 @@ La corrida completa en Visual Studio reportó 44 pruebas superadas en Applicatio
 <a id="s-pruebas-de-frontend-realizadas"></a>
 #### Pruebas de Frontend realizadas
 
-**Repository:** https://github.com/Macallys/safeplant-web-client.git
+**Repository:** [https://github.com/Macallys/safeplant-web-client.git](https://github.com/Macallys/safeplant-web-client.git)
 
 Los Unit Tests y Component Tests del frontend se implementaron con Angular (`ng test` / Vitest) sobre archivos `.spec.ts` en `src/app`. Cubren el núcleo de sesión y autenticación, el módulo de cuentas (Identity & Access en web) y el módulo de métricas (dashboard, historial y telemetría). Para no depender de Cloud.Api en Azure, las pruebas usan servicios mockeados (`accounts.mock.api` y dobles de la API de métricas). La suite se ejecuta con:
 
@@ -8622,7 +8632,7 @@ Para la aplicación móvil se implementó una suite de pruebas automatizadas que
 flutter test
 ```
 
-**Repository:** https://github.com/Macallys/App-Movil.git
+**Repository:** [https://github.com/Macallys/App-Movil.git](https://github.com/Macallys/App-Movil.git)
 
 La suite incluye 66 archivos de prueba con 296 casos: 230 pruebas unitarias y 66 pruebas de widget. Las pruebas unitarias cubren los casos de uso, los DTO, los mappers, los repositorios y los controladores; las de widget validan las páginas; y las pruebas de contrat verifican que la app interpreta las respuestas de Cloud.Api. Para no depender del backend desplegado, las pruebas usan dobles del datasource remoto. No hay archivos `.feature` en Gherkin.
 
@@ -8640,9 +8650,9 @@ La suite incluye 66 archivos de prueba con 296 casos: 230 pruebas unitarias y 66
 
 | Repository | Branch | Commit Id | Commit Message | Archivos de prueba modificados | Committed on (Date) |
 | :--- | :--- | :--- | :--- | ---: | :--- |
-| Macallys/App-Movil | main | [8ba1ba6](https://github.com/Macallys/App-Movil/commit/8ba1ba60deb4adaeaec1a0f6c112c391793d5039) | app safe primera version | 31 | 2026-10-29 |
-| Macallys/App-Movil | main | [afd1f26](https://github.com/Macallys/App-Movil/commit/afd1f264869fbb5f8d2776d0953d0d798b859098) | Update plant setup tests for signed Cloud.Api contract | 3 | 2026-11-12 |
-| Macallys/App-Movil | main | [c81a22c](https://github.com/Macallys/App-Movil/commit/c81a22c4d44835929abe3b2b3fe5729078b99aa6) | Update safety tests for telemetry alerts and override contract | 7 | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/8ba1ba60deb4adaeaec1a0f6c112c391793d5039](https://github.com/Macallys/App-Movil/commit/8ba1ba60deb4adaeaec1a0f6c112c391793d5039) | app safe primera version | 31 | 2026-10-29 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/afd1f264869fbb5f8d2776d0953d0d798b859098](https://github.com/Macallys/App-Movil/commit/afd1f264869fbb5f8d2776d0953d0d798b859098) | Update plant setup tests for signed Cloud.Api contract | 3 | 2026-11-12 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/c81a22c4d44835929abe3b2b3fe5729078b99aa6](https://github.com/Macallys/App-Movil/commit/c81a22c4d44835929abe3b2b3fe5729078b99aa6) | Update safety tests for telemetry alerts and override contract | 7 | 2026-11-12 |
 
 <a id="s-6-2-2-6"></a>
 #### 6.2.2.6. Execution Evidence for Sprint Review
@@ -8651,7 +8661,7 @@ Al cierre del Sprint 2 se verificó la ejecución de los tres productos del incr
 
 Backend: Cloud.Api desplegado y verificación con Docker Compose
 
-La evidencia principal de ejecución del backend es el servicio publicado en Azure. Cloud.Api responde en https://wa-safeplant-cloudbackend-prod.azurewebsites.net y su Swagger UI desplegado permite probar los endpoints documentados en la sección 6.2.2.7. La web en Vercel y la app móvil apuntan a esa misma API.
+La evidencia principal de ejecución del backend es el servicio publicado en Azure. Cloud.Api responde en [https://wa-safeplant-cloudbackend-prod.azurewebsites.net](https://wa-safeplant-cloudbackend-prod.azurewebsites.net) y su Swagger UI desplegado permite probar los endpoints documentados en la sección 6.2.2.7. La web en Vercel y la app móvil apuntan a esa misma API.
 
 Además, el equipo mantiene un compose.yaml para reproducir el stack completo en laboratorio: TimescaleDB, Eclipse Mosquitto, Cloud.Api y Plant.Host. Esa configuración local no sustituye al despliegue; sirve para validar MQTT, la persistencia en planta y la sincronización hacia la nube antes de publicar. Las capturas siguientes muestran ese entorno de verificación y Swagger UI de Cloud.Api con los módulos de áreas, telemetría, alertas y dispositivos.
 
@@ -8751,7 +8761,7 @@ IoT: video del prototipo físico
 
 La demostración en video del artefacto muestra el área de maqueta, los sensores, el actuador (servo / mampara), el nodo en breadboard y la conexión al entorno de desarrollo. Complementa las fotos anteriores y el diseño en Wokwi del Capítulo V.
 
-**URL del video:** [SafePlant Prototipo](https://www.youtube.com/watch?v=FqdvoVivrnM)
+**URL del video:** [https://www.youtube.com/watch?v=FqdvoVivrnM](https://www.youtube.com/watch?v=FqdvoVivrnM)
 
 ![IoT: video SafePlant Prototipo](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_prototype_video.png)
 
@@ -8763,11 +8773,11 @@ Durante el Sprint 2 se documentaron los Web Services de SafePlant mediante OpenA
 
 La documentación generada permite comprobar que los endpoints del Sprint 2 se encuentran disponibles y organizados por módulos funcionales. Entre ellos se incluyen los servicios de áreas y umbrales de CO₂ y ruido, telemetría y dashboard, estado operativo, alertas, exposiciones, acciones de actuadores, override remoto y credenciales de dispositivos. Desde Swagger UI se realizaron pruebas sobre las rutas expuestas, verificando la disponibilidad del API, el uso de autenticación mediante JWT en /api/v1, la clave de planta X-Plant-Key en /internal/v1 y la persistencia de información en la base desplegada. Los errores conservan el formato uniforme del Sprint 1.
 
-URL de Swagger UI desplegado: https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html
+URL de Swagger UI desplegado: [https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html](https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html)
 
-URL de documentación OpenAPI: https://wa-safeplant-cloudbackend-prod.azurewebsites.net/openapi/v1.json
+URL de documentación OpenAPI: [https://wa-safeplant-cloudbackend-prod.azurewebsites.net/openapi/v1.json](https://wa-safeplant-cloudbackend-prod.azurewebsites.net/openapi/v1.json)
 
-Repositorio de Web Services: https://github.com/Macallys/safeplant-web-backend
+Repositorio de Web Services: [https://github.com/Macallys/safeplant-web-backend](https://github.com/Macallys/safeplant-web-backend)
 
 Roles: S = Supervisor desde el canal móvil; M = Plant Manager desde el canal web.
 
@@ -8835,8 +8845,8 @@ El despliegue en producción del backend se hace con un workflow de GitHub Actio
 | Host de planta (Plant.Host) | `safeplant-web-backend` | Docker Compose (local) | `compose.yaml` | `docker compose up` |
 | Aplicación web | `safeplant-web-client` | Vercel | [https://safeplant-web-client.vercel.app](https://safeplant-web-client.vercel.app) | Despliegue automático en cada push |
 | Landing page | `landing-page` | GitHub Pages | [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/) | Publicación desde la rama `main` |
-| Aplicación móvil | `App-Movil` | APK Android (`SafePlant Mobile v0.1.0`) | [Release v0.1.0 — `app-release.apk`](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) | GitHub Actions (`build-apk.yml`) en push a `main` + Release |
-| Nodo IoT | Sin repositorio de firmware visible en la organización | Simulador Wokwi (sección 5.6) | [Wokwi — nodo SafePlant](https://wokwi.com/projects/477285427305212929) | Ejecución en el simulador |
+| Aplicación móvil | `App-Movil` | APK Android (`SafePlant Mobile v0.1.0`) | [https://github.com/Macallys/App-Movil/releases/tag/v0.1.0](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) | GitHub Actions (`build-apk.yml`) en push a `main` + Release |
+| Nodo IoT | Sin repositorio de firmware visible en la organización | Simulador Wokwi (sección 5.6) | [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929) | Ejecución en el simulador |
 
 ![Despliegue y entorno local del Sprint 2](../assets/06-capitulo-vi/sprints/deploy-sprint2.png)
 
@@ -8872,7 +8882,7 @@ Como resultado del workflow, se generó una release del proyecto móvil con el A
 
 La evidencia muestra la release SafePlant Mobile v0.1.0 marcada como Latest, junto con el archivo app-release.apk como asset descargable. De esta manera, el Sprint 2 incorpora una evidencia de despliegue móvil equivalente al deployment evidence del Sprint 1, pero orientada a la generación y publicación de la aplicación Android.
 
-Página de releases del APK: https://github.com/Macallys/App-Movil/releases
+Página de releases del APK: [https://github.com/Macallys/App-Movil/releases](https://github.com/Macallys/App-Movil/releases)
 
 ![GitHub Release — SafePlant Mobile v0.1.0 con app-release.apk](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-release.png)
 
@@ -8936,6 +8946,340 @@ Los tres compromisos propuestos en el Sprint 1 se cumplieron correctamente. El b
 **Repositorio Report**
 
 ![Team Collaboration Insights — Report](../assets/06-capitulo-vi/sprints/teamcollab-sprint2-report.png)
+
+<a id="s-6-2-3"></a>
+### 6.2.3. Sprint 3
+
+En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo del Sprint 3 de SafePlant. [Completar: foco del sprint — p. ej. validación en planta, hardening IoT, mejoras de usabilidad, cierre TB2.]
+
+<a id="s-6-2-3-1"></a>
+#### 6.2.3.1. Sprint Planning 3
+
+El Sprint Planning Meeting del Sprint 3 tuvo como propósito [completar]. Se partió de lo que dejó el Sprint 2: [completar pendientes / deudas técnicas / hallazgos de 6.3].
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" colspan="2">Sprint # - Sprint 3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left" colspan="2"><strong>Sprint Planning Background</strong></td>
+    </tr>
+    <tr>
+      <td align="left">Date</td>
+      <td align="left">[DD-MM-AAAA]</td>
+    </tr>
+    <tr>
+      <td align="left">Time</td>
+      <td align="left">[HH:MM]</td>
+    </tr>
+    <tr>
+      <td align="left">Location</td>
+      <td align="left">[Presencial / virtual — canal]</td>
+    </tr>
+    <tr>
+      <td align="left">Prepared By</td>
+      <td align="left">[Apellido, Nombre]</td>
+    </tr>
+    <tr>
+      <td align="left">Attendees (to planning meeting)</td>
+      <td align="left">Solano Armas, Angelo Héctor / Gordillo Ramos, Santiago Alonso / Baldeon Vivar, Santiago Armando / Iglesias Pérez, Sergio Sebastián / Sanchez Gonzales, Gabriel</td>
+    </tr>
+    <tr>
+      <td align="left">Sprint 2 Review Summary</td>
+      <td align="left">[Resumen de lo entregado en Sprint 2: backend, web, móvil, IoT, despliegues y pruebas.]</td>
+    </tr>
+    <tr>
+      <td align="left">Sprint 2 Retrospective Summary</td>
+      <td align="left">[Qué mejorar: flujo Git, pruebas, evidencias, validación con usuarios, etc.]</td>
+    </tr>
+    <tr>
+      <td align="left" colspan="2"><strong>Sprint Goal &amp; User Stories</strong></td>
+    </tr>
+    <tr>
+      <td align="left">Sprint 3 Goal</td>
+      <td align="left">
+        <strong>Our focus is on</strong> [completar].<br><br>
+        <strong>We believe it delivers</strong> [completar] <strong>to</strong> [Supervisores de Seguridad / Encargados de Planta].<br><br>
+        <strong>This will be confirmed when</strong> [criterio de aceptación medible].
+      </td>
+    </tr>
+    <tr>
+      <td align="left">Sprint 3 Velocity</td>
+      <td align="left">[N]</td>
+    </tr>
+    <tr>
+      <td align="left">Sum of Story Points</td>
+      <td align="left">[N] Story Points</td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="s-6-2-3-2"></a>
+#### 6.2.3.2. Aspect Leaders and Collaborators
+
+Los aspectos del Sprint 3 son los productos trabajados en la iteración. Cada aspecto tiene un líder (L) y colaboradores (C). Completar las celdas según la asignación real.
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Team Member (Last Name, First Name)</th>
+      <th align="left">GitHub Username</th>
+      <th align="left">Backend</th>
+      <th align="left">Web Integration</th>
+      <th align="left">Mobile App (Flutter)</th>
+      <th align="left">IoT Device</th>
+      <th align="left">Deployment</th>
+      <th align="left">Report</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Angelo5214</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+    </tr>
+    <tr>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">SantiIHC</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+    </tr>
+    <tr>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Santibal11</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+    </tr>
+    <tr>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">[GitHub]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+    </tr>
+    <tr>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">[GitHub]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+      <td align="left">[L/C/-]</td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="s-6-2-3-3"></a>
+#### 6.2.3.3. Sprint Backlog 3
+
+El objetivo del Sprint 3 fue [completar]. El tablero se gestionó en Trello con los estados To-do, In-Process, To-Review y Done.
+
+**Tablero del Sprint 3:** [https://trello.com/...](https://trello.com/...)
+
+![Tablero del Sprint 3 en Trello: To-do, In-Process, To-Review y Done](../assets/06-capitulo-vi/sprints/sprint-3-trello.png)
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Sprint #</th>
+      <th align="left" colspan="7">Sprint 3</th>
+    </tr>
+    <tr>
+      <th align="left" colspan="2">User Story</th>
+      <th align="left" colspan="6">Work-Item / Task</th>
+    </tr>
+    <tr>
+      <th align="left">Story Id</th>
+      <th align="left">Story Title</th>
+      <th align="left">Task Id</th>
+      <th align="left">Task Title</th>
+      <th align="left">Task Description</th>
+      <th align="left">Estimation (Hours)</th>
+      <th align="left">Assigned To</th>
+      <th align="left">Status (To-do / In-Process / To-Review / Done)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">[USxx]</td>
+      <td align="left">[Título]</td>
+      <td align="left">[Txx]</td>
+      <td align="left">[Título de tarea]</td>
+      <td align="left">[Descripción]</td>
+      <td align="left">[h]</td>
+      <td align="left">[Integrante]</td>
+      <td align="left">[To-do / In-Process / To-Review / Done]</td>
+    </tr>
+    <tr>
+      <td align="left">[USxx]</td>
+      <td align="left">[Título]</td>
+      <td align="left">[Txx]</td>
+      <td align="left">[Título de tarea]</td>
+      <td align="left">[Descripción]</td>
+      <td align="left">[h]</td>
+      <td align="left">[Integrante]</td>
+      <td align="left">[To-do / In-Process / To-Review / Done]</td>
+    </tr>
+  </tbody>
+</table>
+
+<a id="s-6-2-3-4"></a>
+#### 6.2.3.4. Development Evidence for Sprint Review
+
+Durante el Sprint 3 se [completar: qué se implementó o mejoró en cada repositorio]. Las siguientes tablas registran los commits relevantes de la organización Macallys.
+
+**Repositorio `safeplant-web-backend`**
+
+| Repo | Branch | Commit | Message | Co-authored-by | Date |
+| --- | --- | --- | --- | --- | --- |
+| Macallys/safeplant-web-backend | [branch] | [sha](https://github.com/Macallys/safeplant-web-backend/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+
+**Repositorio `safeplant-web-client`**
+
+| Repo | Branch | Commit | Message | Co-authored-by | Date |
+| --- | --- | --- | --- | --- | --- |
+| Macallys/safeplant-web-client | [branch] | [sha](https://github.com/Macallys/safeplant-web-client/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+
+**Repositorio `App-Movil`**
+
+| Repo | Branch | Commit | Message | Co-authored-by | Date |
+| --- | --- | --- | --- | --- | --- |
+| Macallys/App-Movil | [branch] | [sha](https://github.com/Macallys/App-Movil/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+
+**Repositorio `Report`**
+
+| Repo | Branch | Commit | Message | Co-authored-by | Date |
+| --- | --- | --- | --- | --- | --- |
+| Macallys/Report | [branch] | [sha](https://github.com/Macallys/Report/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+
+![Development Evidence — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-development.png)
+
+<a id="s-6-2-3-5"></a>
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review
+
+En el Sprint 3 se [completar: suites ejecutadas y conteos verificables].
+
+**Pruebas de Backend realizadas**
+
+[Completar: comando, cantidad de casos, captura.]
+
+![Testing Backend — Sprint 3](../assets/06-capitulo-vi/sprints/testing_sprint3_backend.png)
+
+**Pruebas de Frontend realizadas**
+
+[Completar: comando, cantidad de casos, captura.]
+
+![Testing Frontend — Sprint 3](../assets/06-capitulo-vi/sprints/testing_sprint3_frontend.png)
+
+**Pruebas de Mobile realizadas**
+
+[Completar: comando, cantidad de casos, captura.]
+
+![Testing Mobile — Sprint 3](../assets/06-capitulo-vi/sprints/testing_sprint3_mobile.png)
+
+<a id="s-6-2-3-6"></a>
+#### 6.2.3.6. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 3 se verificó la ejecución de [completar productos / flujos].
+
+Backend: [descripción + captura]
+
+Web: [descripción + captura]
+
+Mobile: [descripción + captura]
+
+IoT: [descripción + captura]
+
+![Execution Evidence — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-execution.png)
+
+<a id="s-6-2-3-7"></a>
+#### 6.2.3.7. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 3 se [completar: OpenAPI/Swagger, endpoints nuevos o actualizados].
+
+**URL Swagger / OpenAPI:** [https://...](https://...)
+
+![Services Documentation — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-services-docs.png)
+
+<a id="s-6-2-3-8"></a>
+#### 6.2.3.8. Software Deployment Evidence for Sprint Review
+
+En el Sprint 3 se desplegaron / actualizaron los siguientes componentes:
+
+| Componente | Plataforma | URL / artefacto | Estado |
+| --- | --- | --- | --- |
+| Backend Cloud.Api | Azure App Service | [https://...](https://...) | [completar] |
+| Aplicación web | Vercel | [https://...](https://...) | [completar] |
+| Landing page | GitHub Pages | [https://...](https://...) | [completar] |
+| Aplicación móvil | GitHub Releases (APK) | [https://...](https://...) | [completar] |
+| Entorno local | Docker Compose | [compose / captura] | [completar] |
+
+![Deployment Evidence — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-deployment.png)
+
+<a id="s-6-2-3-9"></a>
+#### 6.2.3.9. Team Collaboration Insights during Sprint
+
+La colaboración del Sprint 3 se midió sobre los repositorios de la organización con commits desde [AAAA-MM-DD]. Cada integrante asumió un frente de producto y un bloque del informe.
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Alumno</th>
+      <th align="left">Actividad</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">[Completar actividad y secciones del informe 6.2.3.x]</td>
+    </tr>
+    <tr>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">[Completar]</td>
+    </tr>
+    <tr>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">[Completar]</td>
+    </tr>
+    <tr>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">[Completar]</td>
+    </tr>
+    <tr>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">[Completar]</td>
+    </tr>
+  </tbody>
+</table>
+
+Las cifras de commits son reproducibles con `git shortlog -sn --since="AAAA-MM-DD" --all`.
+
+| Integrante | `Report` | `landing-page` | `safeplant-web-client` | `safeplant-web-backend` | `App-Movil` | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Integrante] | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **0** | **0** | **0** | **0** | **0** | **0** |
+
+![Team Collaboration Insights — Sprint 3](../assets/06-capitulo-vi/sprints/teamcollab-sprint3.png)
 
 <a id="s-6-3"></a>
 ## 6.3. Validation Interviews
@@ -9006,19 +9350,19 @@ Se contemplaron tres participantes por cada segmento, con perfiles diferenciados
 
 Cuenta con 6 años de experiencia en el sector manufacturero. Durante la simulación, presentó una percepción positiva de la aplicación móvil, destacando que la información de CO₂ y ruido resulta sencilla de consultar y comprender. Consideró que las alertas facilitan la identificación de condiciones que requieren atención y que la centralización de las mediciones representa una ventaja frente al uso de registros manuales. Como oportunidad de mejora, propuso incorporar reportes de incidentes y un historial de alertas para facilitar el seguimiento de situaciones anteriores.
 
-[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
+[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 2: Andrea Vilcapaza – Prevencionista de Riesgos**
 
 Cuenta con 4 años de experiencia en el sector minero. Durante la simulación, valoró la posibilidad de consultar las condiciones ambientales por zonas y recibir alertas cuando se presentan situaciones de riesgo. Consideró que la aplicación puede facilitar las actividades de supervisión, aunque señaló la importancia de mostrar información adicional en las alertas, como la ubicación exacta del evento y recomendaciones de actuación. También sugirió mejorar la diferenciación visual de las alertas según el nivel de riesgo.
 
-[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
+[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 3: Roberto Salazar – Supervisor HSE**
 
 Cuenta con 12 años de experiencia en el sector de producción industrial. Durante la simulación, destacó la utilidad de disponer de indicadores ambientales y alertas desde un dispositivo móvil, especialmente para realizar supervisiones sin depender de registros físicos. Consideró que la organización de las pantallas facilita la navegación y permite acceder a la información necesaria. Como mejora, propuso incorporar reportes históricos, filtros por zonas y notificaciones más detalladas para facilitar la toma de decisiones durante una emergencia.
 
-[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
+[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistas a Encargados de Planta**
 
@@ -9026,19 +9370,19 @@ Cuenta con 12 años de experiencia en el sector de producción industrial. Duran
 
 Cuenta con 5 años de experiencia en la fabricación de productos plásticos. Durante la simulación, destacó que el panel de administración presenta una navegación sencilla y permite consultar los valores de CO₂ y ruido de manera organizada. Consideró que los registros históricos son útiles para identificar cambios en las condiciones ambientales y que centralizar esta información facilitaría la preparación de reportes. Como mejora, sugirió incorporar la descarga de información en formatos Excel o PDF y permitir comparaciones entre diferentes periodos.
 
-[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
+[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 5: Ariana Curipaco – Encargada de Operaciones**
 
 Cuenta con 5 años de experiencia en una planta de procesamiento minero. Durante la simulación, valoró la organización del panel web y la posibilidad de consultar las mediciones ambientales por zonas. Consideró que la configuración de los límites de CO₂ y ruido resulta comprensible, aunque recomendó mostrar claramente los valores establecidos y solicitar una confirmación antes de guardar modificaciones. También destacó la utilidad de incorporar filtros por fechas y zonas para facilitar la revisión de los registros históricos.
 
-[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
+[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 6: Roberto Salazar – Gerente de Operaciones**
 
 Cuenta con 15 años de experiencia en el sector industrial. Durante la simulación, destacó que el panel permite centralizar información importante para supervisar las condiciones ambientales de la planta. Consideró que los registros históricos pueden facilitar las evaluaciones internas y la preparación de auditorías. Como oportunidades de mejora, propuso incorporar indicadores generales por zona, reportes personalizados y diferentes niveles de acceso para los responsables de la administración del sistema.
 
-[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
+[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
 
 **Síntesis de las entrevistas**
 
@@ -9132,7 +9476,7 @@ De esta manera, ambos métodos permitirán establecer oportunidades de mejora pa
 
 El Video About-the-Product presenta SafePlant: el problema de exposición en planta, la propuesta IoT (sensores, actuadores y borde), y los canales del Supervisor (móvil) y del Encargado de Planta (web), cerrando con la marca SAFEPLANT y el lema «Plantas más inteligentes, equipos más seguros.»
 
-**URL del video:** [SafePlant_Video_About_The_Product.mp4](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing)
+**URL del video:** [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing)
 
 ![Video About-the-Product — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-product.png)
 
@@ -9195,7 +9539,7 @@ El Video About-the-Product presenta SafePlant: el problema de exposición en pla
 
 El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al Sprint 2 de SafePlant (móvil, web, backend e IoT).
 
-**URL del video:** [SafePlant About the Team](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
+**URL del video:** [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
 
 ![Video About-the-Team — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-team.png)
 
@@ -9209,27 +9553,27 @@ Las referencias se agrupan según su uso en el informe. El primer bloque sustent
 <a id="s-normativa-y-salud-ocupacional"></a>
 ## Normativa y salud ocupacional
 
-Congreso de la República del Perú. (2011). *Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. Diario Oficial El Peruano. https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243390-29783
+Congreso de la República del Perú. (2011). *Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. Diario Oficial El Peruano. [https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243390-29783](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243390-29783)
 
-Ministerio de Trabajo y Promoción del Empleo. (2012). *Decreto Supremo N.° 005-2012-TR, Reglamento de la Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. https://www.gob.pe/institucion/presidencia/normas-legales/462577-005-2012-tr
+Ministerio de Trabajo y Promoción del Empleo. (2012). *Decreto Supremo N.° 005-2012-TR, Reglamento de la Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. [https://www.gob.pe/institucion/presidencia/normas-legales/462577-005-2012-tr](https://www.gob.pe/institucion/presidencia/normas-legales/462577-005-2012-tr)
 
 Ministerio de Trabajo y Promoción del Empleo. (2008). *Resolución Ministerial N.° 375-2008-TR, Norma Básica de Ergonomía y de Procedimiento de Evaluación de Riesgo Disergonómico*. Establece el límite de exposición ocupacional a ruido de 85 dB(A) para una jornada de ocho horas, con la tabla de duración permitida según nivel sonoro.
 
-Ministerio de Salud. (2005). *Decreto Supremo N.° 015-2005-SA, Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. https://www.gob.pe/institucion/minsa/normas-legales/252380-015-2005-sa
+Ministerio de Salud. (2005). *Decreto Supremo N.° 015-2005-SA, Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. [https://www.gob.pe/institucion/minsa/normas-legales/252380-015-2005-sa](https://www.gob.pe/institucion/minsa/normas-legales/252380-015-2005-sa)
 
-Ministerio de Salud. (2024). *Resolución Ministerial N.° 733-2024-MINSA. Anexos I, II y III del Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. https://www.gob.pe/institucion/minsa/normas-legales/6130172-733-2024-minsa
+Ministerio de Salud. (2024). *Resolución Ministerial N.° 733-2024-MINSA. Anexos I, II y III del Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. [https://www.gob.pe/institucion/minsa/normas-legales/6130172-733-2024-minsa](https://www.gob.pe/institucion/minsa/normas-legales/6130172-733-2024-minsa)
 
-Organización Internacional de Normalización. (2018). *ISO 45001:2018. Occupational health and safety management systems — Requirements with guidance for use*. https://www.iso.org/standard/63787.html
+Organización Internacional de Normalización. (2018). *ISO 45001:2018. Occupational health and safety management systems — Requirements with guidance for use*. [https://www.iso.org/standard/63787.html](https://www.iso.org/standard/63787.html)
 
-National Institute for Occupational Safety and Health. (1998). *Criteria for a recommended standard: Occupational noise exposure — Revised criteria 1998* (DHHS/NIOSH Publication No. 98-126). U.S. Department of Health and Human Services. https://www.cdc.gov/niosh/docs/98-126/
+National Institute for Occupational Safety and Health. (1998). *Criteria for a recommended standard: Occupational noise exposure — Revised criteria 1998* (DHHS/NIOSH Publication No. 98-126). U.S. Department of Health and Human Services. [https://www.cdc.gov/niosh/docs/98-126/](https://www.cdc.gov/niosh/docs/98-126/)
 
-National Institute for Occupational Safety and Health. (s. f.). *NIOSH pocket guide to chemical hazards: Carbon dioxide*. Centers for Disease Control and Prevention. https://www.cdc.gov/niosh/npg/npgd0103.html
+National Institute for Occupational Safety and Health. (s. f.). *NIOSH pocket guide to chemical hazards: Carbon dioxide*. Centers for Disease Control and Prevention. [https://www.cdc.gov/niosh/npg/npgd0103.html](https://www.cdc.gov/niosh/npg/npgd0103.html)
 
-Occupational Safety and Health Administration. (s. f.). *Carbon dioxide*. U.S. Department of Labor. https://www.osha.gov/chemicaldata/183
+Occupational Safety and Health Administration. (s. f.). *Carbon dioxide*. U.S. Department of Labor. [https://www.osha.gov/chemicaldata/183](https://www.osha.gov/chemicaldata/183)
 
-World Health Organization & International Labour Organization. (2021). *WHO/ILO joint estimates of the work-related burden of disease and injury, 2000–2016: Global monitoring report*. https://www.who.int/publications/i/item/9789240034945
+World Health Organization & International Labour Organization. (2021). *WHO/ILO joint estimates of the work-related burden of disease and injury, 2000–2016: Global monitoring report*. [https://www.who.int/publications/i/item/9789240034945](https://www.who.int/publications/i/item/9789240034945)
 
-American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2022). *ANSI/ASHRAE Standard 62.1-2022. Ventilation and acceptable indoor air quality*. https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2
+American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2022). *ANSI/ASHRAE Standard 62.1-2022. Ventilation and acceptable indoor air quality*. [https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2](https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2)
 
 <a id="s-descubrimiento-y-diseno-del-dominio"></a>
 ## Descubrimiento y diseño del dominio
@@ -9238,46 +9582,46 @@ Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of sof
 
 Vernon, V. (2013). *Implementing domain-driven design*. Addison-Wesley.
 
-Brandolini, A. (2021). *Introducing EventStorming: An act of deliberate collective learning*. Leanpub. https://leanpub.com/introducing_eventstorming
+Brandolini, A. (2021). *Introducing EventStorming: An act of deliberate collective learning*. Leanpub. [https://leanpub.com/introducing_eventstorming](https://leanpub.com/introducing_eventstorming)
 
-DDD Crew. (s. f.). *Bounded Context Canvas* [Repositorio de GitHub]. https://github.com/ddd-crew/bounded-context-canvas
+DDD Crew. (s. f.). *Bounded Context Canvas* [Repositorio de GitHub]. [https://github.com/ddd-crew/bounded-context-canvas](https://github.com/ddd-crew/bounded-context-canvas)
 
-DDD Crew. (s. f.). *Domain Message Flow Modelling* [Repositorio de GitHub]. https://github.com/ddd-crew/domain-message-flow-modelling
+DDD Crew. (s. f.). *Domain Message Flow Modelling* [Repositorio de GitHub]. [https://github.com/ddd-crew/domain-message-flow-modelling](https://github.com/ddd-crew/domain-message-flow-modelling)
 
-DDD Crew. (s. f.). *Context Mapping* [Repositorio de GitHub]. https://github.com/ddd-crew/context-mapping
+DDD Crew. (s. f.). *Context Mapping* [Repositorio de GitHub]. [https://github.com/ddd-crew/context-mapping](https://github.com/ddd-crew/context-mapping)
 
-Brown, S. (s. f.). *The C4 model for visualising software architecture*. https://c4model.com
+Brown, S. (s. f.). *The C4 model for visualising software architecture*. [https://c4model.com](https://c4model.com)
 
 Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O'Reilly Media.
 
 Cohn, M. (2004). *User stories applied: For agile software development*. Addison-Wesley.
 
-Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum — The rules of the game*. https://scrumguides.org
+Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum — The rules of the game*. [https://scrumguides.org](https://scrumguides.org)
 
-Organización Internacional de Normalización. (2023). *ISO/IEC 25010:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model*. https://www.iso.org/standard/78176.html
+Organización Internacional de Normalización. (2023). *ISO/IEC 25010:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model*. [https://www.iso.org/standard/78176.html](https://www.iso.org/standard/78176.html)
 
 <a id="s-tecnologias-y-estandares-iot"></a>
 ## Tecnologías y estándares IoT
 
-OASIS. (2019). *MQTT Version 5.0* (OASIS Standard, aprobado el 7 de marzo de 2019). https://www.oasis-open.org/standard/mqtt-v5-0-os/
+OASIS. (2019). *MQTT Version 5.0* (OASIS Standard, aprobado el 7 de marzo de 2019). [https://www.oasis-open.org/standard/mqtt-v5-0-os/](https://www.oasis-open.org/standard/mqtt-v5-0-os/)
 
-Eclipse Foundation. (s. f.). *Eclipse Mosquitto: An open source MQTT broker*. https://mosquitto.org
+Eclipse Foundation. (s. f.). *Eclipse Mosquitto: An open source MQTT broker*. [https://mosquitto.org](https://mosquitto.org)
 
-Espressif Systems. (s. f.). *ESP32 series: Datasheet y technical reference manual*. https://www.espressif.com/en/support/documents/technical-documents
+Espressif Systems. (s. f.). *ESP32 series: Datasheet y technical reference manual*. [https://www.espressif.com/en/support/documents/technical-documents](https://www.espressif.com/en/support/documents/technical-documents)
 
-SQLite Consortium. (s. f.). *Appropriate uses for SQLite*. https://www.sqlite.org/whentouse.html
+SQLite Consortium. (s. f.). *Appropriate uses for SQLite*. [https://www.sqlite.org/whentouse.html](https://www.sqlite.org/whentouse.html)
 
-PostgreSQL Global Development Group. (s. f.). *PostgreSQL documentation*. https://www.postgresql.org/docs/
+PostgreSQL Global Development Group. (s. f.). *PostgreSQL documentation*. [https://www.postgresql.org/docs/](https://www.postgresql.org/docs/)
 
-Microsoft. (s. f.). *ASP.NET Core documentation*. https://learn.microsoft.com/aspnet/core/
+Microsoft. (s. f.). *ASP.NET Core documentation*. [https://learn.microsoft.com/aspnet/core/](https://learn.microsoft.com/aspnet/core/)
 
-Google. (s. f.). *Flutter documentation*. https://docs.flutter.dev
+Google. (s. f.). *Flutter documentation*. [https://docs.flutter.dev](https://docs.flutter.dev)
 
-Google. (s. f.). *Angular documentation*. https://angular.dev
+Google. (s. f.). *Angular documentation*. [https://angular.dev](https://angular.dev)
 
-Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge computing: Vision and challenges. *IEEE Internet of Things Journal, 3*(5), 637–646. https://doi.org/10.1109/JIOT.2016.2579198
+Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge computing: Vision and challenges. *IEEE Internet of Things Journal, 3*(5), 637–646. [https://doi.org/10.1109/JIOT.2016.2579198](https://doi.org/10.1109/JIOT.2016.2579198)
 
-Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *Computer Networks, 54*(15), 2787–2805. https://doi.org/10.1016/j.comnet.2010.05.010
+Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *Computer Networks, 54*(15), 2787–2805. [https://doi.org/10.1016/j.comnet.2010.05.010](https://doi.org/10.1016/j.comnet.2010.05.010)
 
 ---
 
@@ -9289,8 +9633,8 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 
 | Entrega | Descripción | URL (Stream / Clipchamp) |
 | --- | --- | --- |
-| AV1 | Exposición Avance 1 — Needfinding, requirements elicitation y especificación de requisitos | [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQAjuLFwBixfSq4ABtQD3ySMAdVYZjDwhU2YdhwwqU0x59A?e=HRUQ6H) |
-| TB1 | Exposición Trabajo Parcial — Diseño estratégico y táctico DDD, arquitectura de la solución | [Ver video en SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQBwrdHlhPNvSZi9QIEwr8OyAY-xF7_MldIeSK57MVKRTAw?e=puS5V3) |
+| AV1 | Exposición Avance 1 — Needfinding, requirements elicitation y especificación de requisitos | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQAjuLFwBixfSq4ABtQD3ySMAdVYZjDwhU2YdhwwqU0x59A?e=HRUQ6H](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQAjuLFwBixfSq4ABtQD3ySMAdVYZjDwhU2YdhwwqU0x59A?e=HRUQ6H) |
+| TB1 | Exposición Trabajo Parcial — Diseño estratégico y táctico DDD, arquitectura de la solución | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQBwrdHlhPNvSZi9QIEwr8OyAY-xF7_MldIeSK57MVKRTAw?e=puS5V3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQBwrdHlhPNvSZi9QIEwr8OyAY-xF7_MldIeSK57MVKRTAw?e=puS5V3) |
 | AV2 | Exposición Avance 2 — Implementación de landing page, aplicaciones y dispositivo IoT | |
 | TB2 | Exposición Trabajo Final — Validación, despliegue y flujo IoT completo | |
 
@@ -9299,33 +9643,33 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 
 | Video | Descripción | URL |
 | --- | --- | --- |
-| Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web | [Google Drive](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
-| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2) | [Google Drive](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
-| SafePlant Prototipo | Demostración del artefacto IoT físico (área de maqueta, sensores, actuador y nodo) | [YouTube](https://www.youtube.com/watch?v=FqdvoVivrnM) |
-| Explicación del prototipo móvil (Figma) | Recorrido del prototipo del Supervisor | [SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW) |
-| Explicación del prototipo web (Figma) | Recorrido del prototipo del Encargado de Planta | [SharePoint](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&e=QlFb91) |
+| Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web | [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
+| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2) | [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
+| SafePlant Prototipo | Demostración del artefacto IoT físico (área de maqueta, sensores, actuador y nodo) | [https://www.youtube.com/watch?v=FqdvoVivrnM](https://www.youtube.com/watch?v=FqdvoVivrnM) |
+| Explicación del prototipo móvil (Figma) | Recorrido del prototipo del Supervisor | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW) |
+| Explicación del prototipo web (Figma) | Recorrido del prototipo del Encargado de Planta | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&e=QlFb91) |
 
 <a id="s-anexo-repositorios"></a>
 ## Repositorios y artefactos
 
 | Artefacto | URL / ubicación |
 | --- | --- |
-| Repositorio del informe (Project Report) | https://github.com/Macallys/Report |
-| Landing page (código) | https://github.com/Macallys/landing-page |
-| Landing page desplegada | https://macallys.github.io/landing-page/ |
-| Backend Cloud.Api / Plant.Host | https://github.com/Macallys/safeplant-web-backend |
-| Backend desplegado (Azure App Service) | https://wa-safeplant-cloudbackend-prod.azurewebsites.net |
-| Swagger UI / OpenAPI | https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html |
-| Aplicación web (código) | https://github.com/Macallys/safeplant-web-client |
-| Aplicación web desplegada (Vercel) | https://safeplant-web-client.vercel.app/signIn |
-| Aplicación móvil (código) | https://github.com/Macallys/App-Movil |
-| APK / Release móvil (v0.1.0) | https://github.com/Macallys/App-Movil/releases |
-| Big Picture EventStorming (Miro) | https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821 |
-| Design-Level EventStorming (Miro) | https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ |
-| Wireframes y prototipos (Figma) | https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT |
-| Nodo IoT en Wokwi | https://wokwi.com/projects/477285427305212929 |
-| Tablero Sprint Backlog 1 (Trello) | https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1 |
-| Tablero Sprint Backlog 2 (Trello) | https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2 |
+| Repositorio del informe (Project Report) | [https://github.com/Macallys/Report](https://github.com/Macallys/Report) |
+| Landing page (código) | [https://github.com/Macallys/landing-page](https://github.com/Macallys/landing-page) |
+| Landing page desplegada | [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/) |
+| Backend Cloud.Api / Plant.Host | [https://github.com/Macallys/safeplant-web-backend](https://github.com/Macallys/safeplant-web-backend) |
+| Backend desplegado (Azure App Service) | [https://wa-safeplant-cloudbackend-prod.azurewebsites.net](https://wa-safeplant-cloudbackend-prod.azurewebsites.net) |
+| Swagger UI / OpenAPI | [https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html](https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html) |
+| Aplicación web (código) | [https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client) |
+| Aplicación web desplegada (Vercel) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
+| Aplicación móvil (código) | [https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil) |
+| APK / Release móvil (v0.1.0) | [https://github.com/Macallys/App-Movil/releases](https://github.com/Macallys/App-Movil/releases) |
+| Big Picture EventStorming (Miro) | [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821) |
+| Design-Level EventStorming (Miro) | [https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ) |
+| Wireframes y prototipos (Figma) | [https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT](https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT) |
+| Nodo IoT en Wokwi | [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929) |
+| Tablero Sprint Backlog 1 (Trello) | [https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1) |
+| Tablero Sprint Backlog 2 (Trello) | [https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2](https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2) |
 | Diagramas C4 (Structurizr DSL) | [`docs/diagrams/c4.dsl`](./diagrams/c4.dsl) |
 | Bounded Context Canvas (fichas por contexto) | [`docs/bounded-contexts/`](./bounded-contexts/README.md) |
 
@@ -9334,9 +9678,9 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 
 | Segmento | Entrevista | Entrevistado | URL (Microsoft Stream) |
 | --- | --- | --- | --- |
-| Supervisor de Seguridad | Entrevista 1 | Anyeli Vilcapaza | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R |
-| Supervisor de Seguridad | Entrevista 2 | Diego Ruiz del Solar | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
-| Supervisor de Seguridad | Entrevista 3 | Mark Alex Esquivel Cabrera | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U |
-| Encargado de Planta | Entrevista 1 | Fabrizio Buselleu | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f |
-| Encargado de Planta | Entrevista 2 | Carlos Mendoza | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
-| Encargado de Planta | Entrevista 3 | Nathaly Solano Armas | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe |
+| Supervisor de Seguridad | Entrevista 1 | Anyeli Vilcapaza | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R) |
+| Supervisor de Seguridad | Entrevista 2 | Diego Ruiz del Solar | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Supervisor de Seguridad | Entrevista 3 | Mark Alex Esquivel Cabrera | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U) |
+| Encargado de Planta | Entrevista 1 | Fabrizio Buselleu | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f) |
+| Encargado de Planta | Entrevista 2 | Carlos Mendoza | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Encargado de Planta | Entrevista 3 | Nathaly Solano Armas | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe) |
