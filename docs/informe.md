@@ -626,181 +626,186 @@ SafePlant
 
 <!-- TOC:start -->
 
-- [Student Outcome](#s-student-outcome)
-- [Capítulo I: Introducción](#s-cap-i)
-    - [1.1. Startup Profile](#s-1-1)
-        - [1.1.1. Descripción de la Startup](#s-1-1-1)
-        - [1.1.2. Perfiles de integrantes del equipo](#s-1-1-2)
-    - [1.2. Solution Profile](#s-1-2)
-        - [1.2.1. Antecedentes y problemática](#s-1-2-1)
-        - [1.2.2. Lean UX Process](#s-1-2-2)
-            - [1.2.2.1. Lean UX Problem Statements](#s-1-2-2-1)
-            - [1.2.2.2. Lean UX Assumptions](#s-1-2-2-2)
-            - [1.2.2.3. Lean UX Hypothesis Statements](#s-1-2-2-3)
-            - [1.2.2.4. Lean UX Canvas](#s-1-2-2-4)
-    - [1.3. Segmentos objetivo](#s-1-3)
-        - [1.3.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#s-1-3-1)
-        - [1.3.2. Segmento objetivo 2: Encargado de Planta (App Web)](#s-1-3-2)
-- [Capítulo II: Requirements Elicitation & Analysis](#s-cap-ii)
-    - [2.1. Competidores](#s-2-1)
-        - [2.1.1. Análisis competitivo](#s-2-1-1)
-    - [2.2. Entrevistas](#s-2-2)
-        - [2.2.1. Diseño de entrevistas](#s-2-2-1)
-        - [2.2.2. Registro de entrevistas](#s-2-2-2)
-            - [2.2.2.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#s-2-2-2-1)
-                - [2.2.2.1.1. Entrevista 1](#s-2-2-2-1-1)
-                - [2.2.2.1.2. Entrevista 2](#s-2-2-2-1-2)
-                - [2.2.2.1.3. Entrevista 3](#s-2-2-2-1-3)
-            - [2.2.2.2. Segmento objetivo 2: Encargado de Planta (App Web)](#s-2-2-2-2)
-                - [2.2.2.2.1. Entrevista 1](#s-2-2-2-2-1)
-                - [2.2.2.2.2. Entrevista 2](#s-2-2-2-2-2)
-                - [2.2.2.2.3. Entrevista 3](#s-2-2-2-2-3)
-        - [2.2.3. Análisis de entrevistas](#s-2-2-3)
-            - [2.2.3.1. Hallazgos del segmento Supervisor de Seguridad](#s-2-2-3-1)
-            - [2.2.3.2. Hallazgos del segmento Encargado de Planta](#s-2-2-3-2)
-            - [2.2.3.3. Patrones transversales y divergencias de rol](#s-2-2-3-3)
-            - [2.2.3.4. Contrastación con las hipótesis Lean UX](#s-2-2-3-4)
-            - [2.2.3.5. Insights que alimentan el needfinding y el EventStorming](#s-2-2-3-5)
-    - [2.3. Needfinding](#s-2-3)
-        - [2.3.1. User Personas](#s-2-3-1)
-        - [2.3.2. User Task Matrix](#s-2-3-2)
-        - [2.3.3. User Journey Mapping](#s-2-3-3)
-        - [2.3.4. Empathy Mapping](#s-2-3-4)
-    - [2.4. Big Picture EventStorming](#s-2-4)
-    - [2.5. Ubiquitous Language](#s-2-5)
-- [Capítulo III: Requirements Specification](#s-cap-iii)
-    - [3.1. User Stories and Technical Stories](#s-3-1)
-    - [3.2. Impact Mapping](#s-3-2)
-    - [3.3. Product Backlog](#s-3-3)
-- [Capítulo IV: Solution Software Design](#s-cap-iv)
-    - [4.1. Strategic-Level Domain-Driven Design](#s-4-1)
-        - [4.1.1. Design-Level EventStorming](#s-4-1-1)
-            - [4.1.1.1. Candidate Context Discovery](#s-4-1-1-1)
-            - [4.1.1.2. Domain Message Flows Modeling](#s-4-1-1-2)
-            - [4.1.1.3. Bounded Context Canvases](#s-4-1-1-3)
-        - [4.1.2. Context Mapping](#s-4-1-2)
-        - [4.1.3. Software Architecture](#s-4-1-3)
-            - [4.1.3.1. Software Architecture System Landscape Diagram](#s-4-1-3-1)
-            - [4.1.3.2. Software Architecture Context Level Diagrams](#s-4-1-3-2)
-            - [4.1.3.3. Software Architecture Container Level Diagrams](#s-4-1-3-3)
-            - [4.1.3.4. Software Architecture Deployment Diagrams](#s-4-1-3-4)
-    - [4.2. Tactical-Level Domain-Driven Design](#s-4-2)
-        - [4.2.1. Bounded Context: Plant Monitoring](#s-4-2-1)
-            - [4.2.1.1. Domain Layer](#s-4-2-1-1)
-            - [4.2.1.2. Interface Layer](#s-4-2-1-2)
-            - [4.2.1.3. Application Layer](#s-4-2-1-3)
-            - [4.2.1.4. Infrastructure Layer](#s-4-2-1-4)
-            - [4.2.1.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-1-5)
-            - [4.2.1.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-1-6)
-                - [4.2.1.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-1-6-1)
-                - [4.2.1.6.2. Bounded Context Database Design Diagram](#s-4-2-1-6-2)
-        - [4.2.2. Bounded Context: Safety & Actuation](#s-4-2-2)
-            - [4.2.2.1. Domain Layer](#s-4-2-2-1)
-            - [4.2.2.2. Interface Layer](#s-4-2-2-2)
-            - [4.2.2.3. Application Layer](#s-4-2-2-3)
-            - [4.2.2.4. Infrastructure Layer](#s-4-2-2-4)
-            - [4.2.2.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-2-5)
-            - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-2-6)
-                - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-2-6-1)
-                - [4.2.2.6.2. Bounded Context Database Design Diagram](#s-4-2-2-6-2)
-        - [4.2.3. Bounded Context: Device & Edge Management](#s-4-2-3)
-            - [4.2.3.1. Domain Layer](#s-4-2-3-1)
-            - [4.2.3.2. Interface Layer](#s-4-2-3-2)
-            - [4.2.3.3. Application Layer](#s-4-2-3-3)
-            - [4.2.3.4. Infrastructure Layer](#s-4-2-3-4)
-            - [4.2.3.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-3-5)
-            - [4.2.3.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-3-6)
-                - [4.2.3.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-3-6-1)
-                - [4.2.3.6.2. Bounded Context Database Design Diagram](#s-4-2-3-6-2)
-        - [4.2.4. Bounded Context: Identity & Access](#s-4-2-4)
-            - [4.2.4.1. Domain Layer](#s-4-2-4-1)
-            - [4.2.4.2. Interface Layer](#s-4-2-4-2)
-            - [4.2.4.3. Application Layer](#s-4-2-4-3)
-            - [4.2.4.4. Infrastructure Layer](#s-4-2-4-4)
-            - [4.2.4.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-4-5)
-            - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-4-6)
-                - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-4-6-1)
-                - [4.2.4.6.2. Bounded Context Database Design Diagram](#s-4-2-4-6-2)
-- [Capítulo V: Solution UI/UX Design](#s-cap-v)
-    - [5.1. Style Guidelines](#s-5-1)
-        - [5.1.1. General Style Guidelines](#s-5-1-1)
-        - [5.1.2. Web, Mobile and IoT Style Guidelines](#s-5-1-2)
-    - [5.2. Information Architecture](#s-5-2)
-        - [5.2.1. Organization Systems](#s-5-2-1)
-        - [5.2.2. Labeling Systems](#s-5-2-2)
-        - [5.2.3. SEO Tags and Meta Tags](#s-5-2-3)
-        - [5.2.4. Searching Systems](#s-5-2-4)
-        - [5.2.5. Navigation Systems](#s-5-2-5)
-    - [5.3. Landing Page UI Design](#s-5-3)
-        - [5.3.1. Landing Page Wireframe](#s-5-3-1)
-        - [5.3.2. Landing Page Mock-up](#s-5-3-2)
-    - [5.4. Applications UX/UI Design](#s-5-4)
-        - [5.4.1. Applications Wireframes](#s-5-4-1)
-        - [5.4.2. Applications Wireflow Diagrams](#s-5-4-2)
-        - [5.4.3. Applications Mock-ups](#s-5-4-3)
-        - [5.4.4. Applications User Flow Diagrams](#s-5-4-4)
-    - [5.5. Applications Prototyping](#s-5-5)
-        - [5.5.1. Criterios de diseño y decisiones de interacción](#s-5-5-1)
-        - [5.5.2. Prototipos web de escritorio y móvil](#s-5-5-2)
-    - [5.6. IoT Device Design](#s-5-6)
-- [Capítulo VI: Product Implementation, Validation & Deployment](#s-cap-vi)
-    - [6.1. Software Configuration Management](#s-6-1)
-        - [6.1.1. Software Development Environment Configuration](#s-6-1-1)
-        - [6.1.2. Source Code Management](#s-6-1-2)
-        - [6.1.3. Source Code Style Guide & Conventions](#s-6-1-3)
-        - [6.1.4. Software Deployment Configuration](#s-6-1-4)
-    - [6.2. Landing Page, Services & Applications Implementation](#s-6-2)
-        - [6.2.1. Sprint 1](#s-6-2-1)
-            - [6.2.1.1. Sprint Planning 1](#s-6-2-1-1)
-            - [6.2.1.2. Aspect Leaders and Collaborators](#s-6-2-1-2)
-            - [6.2.1.3. Sprint Backlog 1](#s-6-2-1-3)
-            - [6.2.1.4. Development Evidence for Sprint Review](#s-6-2-1-4)
-            - [6.2.1.5. Testing Suite Evidence for Sprint Review](#s-6-2-1-5)
-            - [6.2.1.6. Execution Evidence for Sprint Review](#s-6-2-1-6)
-            - [6.2.1.7. Services Documentation Evidence for Sprint Review](#s-6-2-1-7)
-            - [6.2.1.8. Software Deployment Evidence for Sprint Review](#s-6-2-1-8)
-            - [6.2.1.9. Team Collaboration Insights during Sprint](#s-6-2-1-9)
-        - [6.2.2. Sprint 2](#s-6-2-2)
-            - [6.2.2.1. Sprint Planning 2](#s-6-2-2-1)
-            - [6.2.2.2. Aspect Leaders and Collaborators](#s-6-2-2-2)
-            - [6.2.2.3. Sprint Backlog 2](#s-6-2-2-3)
-            - [6.2.2.4. Development Evidence for Sprint Review](#s-6-2-2-4)
-            - [6.2.2.5. Testing Suite Evidence for Sprint Review](#s-6-2-2-5)
-            - [Pruebas de Backend realizadas](#s-pruebas-de-backend-realizadas)
-            - [Pruebas de Frontend realizadas](#s-pruebas-de-frontend-realizadas)
-            - [Pruebas de Mobile realizadas](#s-pruebas-de-mobile-realizadas)
-            - [6.2.2.6. Execution Evidence for Sprint Review](#s-6-2-2-6)
-            - [6.2.2.7. Services Documentation Evidence for Sprint Review](#s-6-2-2-7)
-            - [6.2.2.8. Software Deployment Evidence for Sprint Review](#s-6-2-2-8)
-            - [6.2.2.9. Team Collaboration Insights during Sprint](#s-6-2-2-9)
-        - [6.2.3. Sprint 3](#s-6-2-3)
-            - [6.2.3.1. Sprint Planning 3](#s-6-2-3-1)
-            - [6.2.3.2. Aspect Leaders and Collaborators](#s-6-2-3-2)
-            - [6.2.3.3. Sprint Backlog 3](#s-6-2-3-3)
-            - [6.2.3.4. Development Evidence for Sprint Review](#s-6-2-3-4)
-            - [6.2.3.5. Testing Suite Evidence for Sprint Review](#s-6-2-3-5)
-            - [6.2.3.6. Execution Evidence for Sprint Review](#s-6-2-3-6)
-            - [6.2.3.7. Services Documentation Evidence for Sprint Review](#s-6-2-3-7)
-            - [6.2.3.8. Software Deployment Evidence for Sprint Review](#s-6-2-3-8)
-            - [6.2.3.9. Team Collaboration Insights during Sprint](#s-6-2-3-9)
-    - [6.3. Validation Interviews](#s-6-3)
-        - [6.3.1. Diseño de Entrevistas](#s-6-3-1)
-        - [6.3.2. Registro de Entrevistas](#s-6-3-2)
-        - [6.3.3. Evaluaciones según heurísticas](#s-6-3-3)
-    - [6.4. Video About-the-Product](#s-6-4)
-- [Conclusiones](#s-conclusiones)
-        - [Conclusiones](#s-conclusiones-conclusiones)
-        - [Recomendaciones](#s-recomendaciones)
-    - [Video About-the-Team](#s-about-the-team)
-- [Bibliografía](#s-bibliografia)
-    - [Normativa y salud ocupacional](#s-normativa-y-salud-ocupacional)
-    - [Descubrimiento y diseño del dominio](#s-descubrimiento-y-diseno-del-dominio)
-    - [Tecnologías y estándares IoT](#s-tecnologias-y-estandares-iot)
-- [Anexos](#s-anexos)
-    - [Videos de Exposiciones](#s-anexo-videos-exposiciones)
-    - [Videos de producto](#s-videos-de-producto)
-    - [Repositorios y artefactos](#s-anexo-repositorios)
-    - [Entrevistas](#s-anexo-entrevistas)
+- [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
+- [Project Report Collaboration Insights](#project-report-collaboration-insights)
+- [Contenido](#contenido)
+  - [Tabla de contenidos](#tabla-de-contenidos)
+- [Student Outcome](#student-outcome)
+- [Capítulo I: Introducción](#capítulo-i-introducción)
+  - [1.1. Startup Profile](#11-startup-profile)
+    - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
+    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
+  - [1.2. Solution Profile](#12-solution-profile)
+    - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
+    - [1.2.2. Lean UX Process](#122-lean-ux-process)
+      - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
+      - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
+      - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
+      - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
+  - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
+    - [1.3.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#131-segmento-objetivo-1-supervisor-de-seguridad-app-móvil)
+    - [1.3.2. Segmento objetivo 2: Encargado de Planta (App Web)](#132-segmento-objetivo-2-encargado-de-planta-app-web)
+- [Capítulo II: Requirements Elicitation \& Analysis](#capítulo-ii-requirements-elicitation--analysis)
+  - [2.1. Competidores](#21-competidores)
+    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
+  - [2.2. Entrevistas](#22-entrevistas)
+    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
+    - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
+      - [2.2.2.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#2221-segmento-objetivo-1-supervisor-de-seguridad-app-móvil)
+        - [2.2.2.1.1. Entrevista 1](#22211-entrevista-1)
+        - [2.2.2.1.2. Entrevista 2](#22212-entrevista-2)
+        - [2.2.2.1.3. Entrevista 3](#22213-entrevista-3)
+      - [2.2.2.2. Segmento objetivo 2: Encargado de Planta (App Web)](#2222-segmento-objetivo-2-encargado-de-planta-app-web)
+        - [2.2.2.2.1. Entrevista 1](#22221-entrevista-1)
+        - [2.2.2.2.2. Entrevista 2](#22222-entrevista-2)
+        - [2.2.2.2.3. Entrevista 3](#22223-entrevista-3)
+    - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
+      - [2.2.3.1. Hallazgos del segmento Supervisor de Seguridad](#2231-hallazgos-del-segmento-supervisor-de-seguridad)
+      - [2.2.3.2. Hallazgos del segmento Encargado de Planta](#2232-hallazgos-del-segmento-encargado-de-planta)
+      - [2.2.3.3. Patrones transversales y divergencias de rol](#2233-patrones-transversales-y-divergencias-de-rol)
+      - [2.2.3.4. Contrastación con las hipótesis Lean UX](#2234-contrastación-con-las-hipótesis-lean-ux)
+      - [2.2.3.5. Insights que alimentan el needfinding y el EventStorming](#2235-insights-que-alimentan-el-needfinding-y-el-eventstorming)
+  - [2.3. Needfinding](#23-needfinding)
+    - [2.3.1. User Personas](#231-user-personas)
+    - [2.3.2. User Task Matrix](#232-user-task-matrix)
+    - [2.3.3. User Journey Mapping](#233-user-journey-mapping)
+    - [2.3.4. Empathy Mapping](#234-empathy-mapping)
+  - [2.4. Big Picture EventStorming](#24-big-picture-eventstorming)
+  - [2.5. Ubiquitous Language](#25-ubiquitous-language)
+- [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
+  - [3.1. User Stories and Technical Stories](#31-user-stories-and-technical-stories)
+  - [3.2. Impact Mapping](#32-impact-mapping)
+  - [3.3. Product Backlog](#33-product-backlog)
+- [Capítulo IV: Solution Software Design](#capítulo-iv-solution-software-design)
+  - [4.1. Strategic-Level Domain-Driven Design](#41-strategic-level-domain-driven-design)
+    - [4.1.1. Design-Level EventStorming](#411-design-level-eventstorming)
+      - [4.1.1.1. Candidate Context Discovery](#4111-candidate-context-discovery)
+      - [4.1.1.2. Domain Message Flows Modeling](#4112-domain-message-flows-modeling)
+      - [4.1.1.3. Bounded Context Canvases](#4113-bounded-context-canvases)
+    - [4.1.2. Context Mapping](#412-context-mapping)
+    - [4.1.3. Software Architecture](#413-software-architecture)
+      - [4.1.3.1. Software Architecture System Landscape Diagram](#4131-software-architecture-system-landscape-diagram)
+      - [4.1.3.2. Software Architecture Context Level Diagrams](#4132-software-architecture-context-level-diagrams)
+      - [4.1.3.3. Software Architecture Container Level Diagrams](#4133-software-architecture-container-level-diagrams)
+      - [4.1.3.4. Software Architecture Deployment Diagrams](#4134-software-architecture-deployment-diagrams)
+  - [4.2. Tactical-Level Domain-Driven Design](#42-tactical-level-domain-driven-design)
+    - [4.2.1. Bounded Context: Plant Monitoring](#421-bounded-context-plant-monitoring)
+      - [4.2.1.1. Domain Layer](#4211-domain-layer)
+      - [4.2.1.2. Interface Layer](#4212-interface-layer)
+      - [4.2.1.3. Application Layer](#4213-application-layer)
+      - [4.2.1.4. Infrastructure Layer](#4214-infrastructure-layer)
+      - [4.2.1.5. Bounded Context Software Architecture Component Level Diagrams](#4215-bounded-context-software-architecture-component-level-diagrams)
+      - [4.2.1.6. Bounded Context Software Architecture Code Level Diagrams](#4216-bounded-context-software-architecture-code-level-diagrams)
+        - [4.2.1.6.1. Bounded Context Domain Layer Class Diagrams](#42161-bounded-context-domain-layer-class-diagrams)
+        - [4.2.1.6.2. Bounded Context Database Design Diagram](#42162-bounded-context-database-design-diagram)
+    - [4.2.2. Bounded Context: Safety \& Actuation](#422-bounded-context-safety--actuation)
+      - [4.2.2.1. Domain Layer](#4221-domain-layer)
+      - [4.2.2.2. Interface Layer](#4222-interface-layer)
+      - [4.2.2.3. Application Layer](#4223-application-layer)
+      - [4.2.2.4. Infrastructure Layer](#4224-infrastructure-layer)
+      - [4.2.2.5. Bounded Context Software Architecture Component Level Diagrams](#4225-bounded-context-software-architecture-component-level-diagrams)
+      - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#4226-bounded-context-software-architecture-code-level-diagrams)
+        - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#42261-bounded-context-domain-layer-class-diagrams)
+        - [4.2.2.6.2. Bounded Context Database Design Diagram](#42262-bounded-context-database-design-diagram)
+    - [4.2.3. Bounded Context: Device \& Edge Management](#423-bounded-context-device--edge-management)
+      - [4.2.3.1. Domain Layer](#4231-domain-layer)
+      - [4.2.3.2. Interface Layer](#4232-interface-layer)
+      - [4.2.3.3. Application Layer](#4233-application-layer)
+      - [4.2.3.4. Infrastructure Layer](#4234-infrastructure-layer)
+      - [4.2.3.5. Bounded Context Software Architecture Component Level Diagrams](#4235-bounded-context-software-architecture-component-level-diagrams)
+      - [4.2.3.6. Bounded Context Software Architecture Code Level Diagrams](#4236-bounded-context-software-architecture-code-level-diagrams)
+        - [4.2.3.6.1. Bounded Context Domain Layer Class Diagrams](#42361-bounded-context-domain-layer-class-diagrams)
+        - [4.2.3.6.2. Bounded Context Database Design Diagram](#42362-bounded-context-database-design-diagram)
+    - [4.2.4. Bounded Context: Identity \& Access](#424-bounded-context-identity--access)
+      - [4.2.4.1. Domain Layer](#4241-domain-layer)
+      - [4.2.4.2. Interface Layer](#4242-interface-layer)
+      - [4.2.4.3. Application Layer](#4243-application-layer)
+      - [4.2.4.4. Infrastructure Layer](#4244-infrastructure-layer)
+      - [4.2.4.5. Bounded Context Software Architecture Component Level Diagrams](#4245-bounded-context-software-architecture-component-level-diagrams)
+      - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#4246-bounded-context-software-architecture-code-level-diagrams)
+        - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#42461-bounded-context-domain-layer-class-diagrams)
+        - [4.2.4.6.2. Bounded Context Database Design Diagram](#42462-bounded-context-database-design-diagram)
+- [Capítulo V: Solution UI/UX Design](#capítulo-v-solution-uiux-design)
+  - [5.1. Style Guidelines](#51-style-guidelines)
+    - [5.1.1. General Style Guidelines](#511-general-style-guidelines)
+    - [5.1.2. Web, Mobile and IoT Style Guidelines](#512-web-mobile-and-iot-style-guidelines)
+  - [5.2. Information Architecture](#52-information-architecture)
+    - [5.2.1. Organization Systems](#521-organization-systems)
+    - [5.2.2. Labeling Systems](#522-labeling-systems)
+    - [5.2.3. SEO Tags and Meta Tags](#523-seo-tags-and-meta-tags)
+    - [5.2.4. Searching Systems](#524-searching-systems)
+    - [5.2.5. Navigation Systems](#525-navigation-systems)
+  - [5.3. Landing Page UI Design](#53-landing-page-ui-design)
+    - [5.3.1. Landing Page Wireframe](#531-landing-page-wireframe)
+    - [5.3.2. Landing Page Mock-up](#532-landing-page-mock-up)
+  - [5.4. Applications UX/UI Design](#54-applications-uxui-design)
+    - [5.4.1. Applications Wireframes](#541-applications-wireframes)
+    - [5.4.2. Applications Wireflow Diagrams](#542-applications-wireflow-diagrams)
+    - [5.4.3. Applications Mock-ups](#543-applications-mock-ups)
+    - [5.4.4. Applications User Flow Diagrams](#544-applications-user-flow-diagrams)
+  - [5.5. Applications Prototyping](#55-applications-prototyping)
+    - [5.5.1. Criterios de diseño y decisiones de interacción](#551-criterios-de-diseño-y-decisiones-de-interacción)
+    - [5.5.2. Prototipos web de escritorio y móvil](#552-prototipos-web-de-escritorio-y-móvil)
+  - [5.6. IoT Device Design](#56-iot-device-design)
+- [Capítulo VI: Product Implementation, Validation \& Deployment](#capítulo-vi-product-implementation-validation--deployment)
+  - [6.1. Software Configuration Management](#61-software-configuration-management)
+    - [6.1.1. Software Development Environment Configuration](#611-software-development-environment-configuration)
+    - [6.1.2. Source Code Management](#612-source-code-management)
+    - [6.1.3. Source Code Style Guide \& Conventions](#613-source-code-style-guide--conventions)
+    - [6.1.4. Software Deployment Configuration](#614-software-deployment-configuration)
+  - [6.2. Landing Page, Services \& Applications Implementation](#62-landing-page-services--applications-implementation)
+    - [6.2.1. Sprint 1](#621-sprint-1)
+      - [6.2.1.1. Sprint Planning 1](#6211-sprint-planning-1)
+      - [6.2.1.2. Aspect Leaders and Collaborators](#6212-aspect-leaders-and-collaborators)
+      - [6.2.1.3. Sprint Backlog 1](#6213-sprint-backlog-1)
+      - [6.2.1.4. Development Evidence for Sprint Review](#6214-development-evidence-for-sprint-review)
+      - [6.2.1.5. Testing Suite Evidence for Sprint Review](#6215-testing-suite-evidence-for-sprint-review)
+      - [6.2.1.6. Execution Evidence for Sprint Review](#6216-execution-evidence-for-sprint-review)
+      - [6.2.1.7. Services Documentation Evidence for Sprint Review](#6217-services-documentation-evidence-for-sprint-review)
+      - [6.2.1.8. Software Deployment Evidence for Sprint Review](#6218-software-deployment-evidence-for-sprint-review)
+      - [6.2.1.9. Team Collaboration Insights during Sprint](#6219-team-collaboration-insights-during-sprint)
+    - [6.2.2. Sprint 2](#622-sprint-2)
+      - [6.2.2.1. Sprint Planning 2](#6221-sprint-planning-2)
+      - [6.2.2.2. Aspect Leaders and Collaborators](#6222-aspect-leaders-and-collaborators)
+      - [6.2.2.3. Sprint Backlog 2](#6223-sprint-backlog-2)
+      - [6.2.2.4. Development Evidence for Sprint Review](#6224-development-evidence-for-sprint-review)
+      - [6.2.2.5. Testing Suite Evidence for Sprint Review](#6225-testing-suite-evidence-for-sprint-review)
+      - [Pruebas de Backend realizadas](#pruebas-de-backend-realizadas)
+      - [Pruebas de Frontend realizadas](#pruebas-de-frontend-realizadas)
+      - [Pruebas de Mobile realizadas](#pruebas-de-mobile-realizadas)
+      - [6.2.2.6. Execution Evidence for Sprint Review](#6226-execution-evidence-for-sprint-review)
+      - [6.2.2.7. Services Documentation Evidence for Sprint Review](#6227-services-documentation-evidence-for-sprint-review)
+      - [6.2.2.8. Software Deployment Evidence for Sprint Review](#6228-software-deployment-evidence-for-sprint-review)
+      - [6.2.2.9. Team Collaboration Insights during Sprint](#6229-team-collaboration-insights-during-sprint)
+    - [6.2.3. Sprint 3](#623-sprint-3)
+      - [6.2.3.1. Sprint Planning 3](#6231-sprint-planning-3)
+      - [6.2.3.2. Aspect Leaders and Collaborators](#6232-aspect-leaders-and-collaborators)
+      - [6.2.3.3. Sprint Backlog 3](#6233-sprint-backlog-3)
+      - [6.2.3.4. Development Evidence for Sprint Review](#6234-development-evidence-for-sprint-review)
+      - [6.2.3.5. Testing Suite Evidence for Sprint Review](#6235-testing-suite-evidence-for-sprint-review)
+      - [6.2.3.6. Execution Evidence for Sprint Review](#6236-execution-evidence-for-sprint-review)
+      - [6.2.3.7. Services Documentation Evidence for Sprint Review](#6237-services-documentation-evidence-for-sprint-review)
+      - [6.2.3.8. Software Deployment Evidence for Sprint Review](#6238-software-deployment-evidence-for-sprint-review)
+      - [6.2.3.9. Team Collaboration Insights during Sprint](#6239-team-collaboration-insights-during-sprint)
+  - [6.3. Validation Interviews](#63-validation-interviews)
+    - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
+    - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
+    - [6.3.3. Evaluaciones según heurísticas](#633-evaluaciones-según-heurísticas)
+  - [6.4. Video About-the-Product](#64-video-about-the-product)
+- [Conclusiones](#conclusiones)
+  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+    - [Conclusiones](#conclusiones-1)
+    - [Recomendaciones](#recomendaciones)
+  - [Video About-the-Team](#video-about-the-team)
+- [Bibliografía](#bibliografía)
+  - [Normativa y salud ocupacional](#normativa-y-salud-ocupacional)
+  - [Descubrimiento y diseño del dominio](#descubrimiento-y-diseño-del-dominio)
+  - [Tecnologías y estándares IoT](#tecnologías-y-estándares-iot)
+- [Anexos](#anexos)
+  - [Videos de Exposiciones](#videos-de-exposiciones)
+  - [Videos de producto](#videos-de-producto)
+  - [Repositorios y artefactos](#repositorios-y-artefactos)
+  - [Entrevistas](#entrevistas)
 
 <!-- TOC:end -->
 
@@ -8950,12 +8955,12 @@ Los tres compromisos propuestos en el Sprint 1 se cumplieron correctamente. El b
 <a id="s-6-2-3"></a>
 ### 6.2.3. Sprint 3
 
-En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo del Sprint 3 de SafePlant. [Completar: foco del sprint — p. ej. validación en planta, hardening IoT, mejoras de usabilidad, cierre TB2.]
+En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo del Sprint 3 de SafePlant. El sprint se centró en completar el monitoreo en tiempo real de CO₂, ruido y presencia en la app móvil, la actuación automática del extractor, la sirena y las mamparas desde el nodo ESP32. También se reforzaron la seguridad y la observabilidad de la API, se completó la landing con el equipo y el formulario de contacto, y se cerraron los elementos que quedaron en To-Review en los sprints anteriores.
 
 <a id="s-6-2-3-1"></a>
 #### 6.2.3.1. Sprint Planning 3
 
-El Sprint Planning Meeting del Sprint 3 tuvo como propósito [completar]. Se partió de lo que dejó el Sprint 2: [completar pendientes / deudas técnicas / hallazgos de 6.3].
+El Sprint Planning Meeting del Sprint 3 tuvo como propósito llevar SafePlant a la operación completa en planta: monitoreo en tiempo real desde la app móvil, actuación automática desde el nodo ESP32 y una comunicación segura y resiliente entre la planta y la nube. Se partió de lo que dejó el Sprint 2.
 
 <table>
   <thead>
@@ -8969,19 +8974,19 @@ El Sprint Planning Meeting del Sprint 3 tuvo como propósito [completar]. Se par
     </tr>
     <tr>
       <td align="left">Date</td>
-      <td align="left">[DD-MM-AAAA]</td>
+      <td align="left">20-11-2026</td>
     </tr>
     <tr>
       <td align="left">Time</td>
-      <td align="left">[HH:MM]</td>
+      <td align="left">22:00</td>
     </tr>
     <tr>
       <td align="left">Location</td>
-      <td align="left">[Presencial / virtual — canal]</td>
+      <td align="left">Reunión virtual vía Discord</td>
     </tr>
     <tr>
       <td align="left">Prepared By</td>
-      <td align="left">[Apellido, Nombre]</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
     </tr>
     <tr>
       <td align="left">Attendees (to planning meeting)</td>
@@ -8989,11 +8994,11 @@ El Sprint Planning Meeting del Sprint 3 tuvo como propósito [completar]. Se par
     </tr>
     <tr>
       <td align="left">Sprint 2 Review Summary</td>
-      <td align="left">[Resumen de lo entregado en Sprint 2: backend, web, móvil, IoT, despliegues y pruebas.]</td>
+      <td align="left">Se entregó el backend con los cuatro bounded contexts (Identity &amp; Access, Plant Monitoring, Safety &amp; Actuation y Device &amp; Edge Management), con recepción de telemetría por MQTT y persistencia local en planta, desplegado en Azure App Service. También se entregaron la aplicación web integrada con Cloud.Api y la app móvil del Supervisor publicada como APK <code>v0.1.0</code>.
     </tr>
     <tr>
       <td align="left">Sprint 2 Retrospective Summary</td>
-      <td align="left">[Qué mejorar: flujo Git, pruebas, evidencias, validación con usuarios, etc.]</td>
+      <td align="left">Se cumplieron los compromisos del Sprint 1: ramas <code>feature/*</code>, revisión por Pull Request y commits propios de todos los integrantes. También se acordó versionar el firmware del ESP32 en un repositorio de la organización e integrar las ramas antes del cierre del sprint para no arrastrar trabajo en To-Review.</td>
     </tr>
     <tr>
       <td align="left" colspan="2"><strong>Sprint Goal &amp; User Stories</strong></td>
@@ -9001,18 +9006,18 @@ El Sprint Planning Meeting del Sprint 3 tuvo como propósito [completar]. Se par
     <tr>
       <td align="left">Sprint 3 Goal</td>
       <td align="left">
-        <strong>Our focus is on</strong> [completar].<br><br>
-        <strong>We believe it delivers</strong> [completar] <strong>to</strong> [Supervisores de Seguridad / Encargados de Planta].<br><br>
-        <strong>This will be confirmed when</strong> [criterio de aceptación medible].
+        <strong>Our focus is on</strong> completar el monitoreo en tiempo real de CO₂, ruido y presencia en la app móvil, la actuación automática del extractor, la sirena y las mamparas desde el nodo ESP32, y la operación resiliente y segura entre la planta y la nube.<br><br>
+        <strong>We believe it delivers</strong> un sistema completo que detecta la exposición del personal, actúa en planta sin depender de internet y mantiene informados a los responsables <strong>to</strong> los Supervisores de Seguridad, los Encargados de Planta y los operarios expuestos.<br><br>
+        <strong>This will be confirmed when</strong> una exposición simulada a CO₂ o ruido con presencia active el actuador correspondiente con un p95 menor a 2 segundos y la alerta llegue a la app móvil. Además, las lecturas registradas durante un corte de conexión deben llegar a la nube sin pérdidas ni duplicados al restablecerse el enlace, y el override remoto debe responder correctamente cuando la planta acepta la orden.
       </td>
     </tr>
     <tr>
       <td align="left">Sprint 3 Velocity</td>
-      <td align="left">[N]</td>
+      <td align="left">138</td>
     </tr>
     <tr>
       <td align="left">Sum of Story Points</td>
-      <td align="left">[N] Story Points</td>
+      <td align="left">138 Story Points</td>
     </tr>
   </tbody>
 </table>
@@ -9020,7 +9025,7 @@ El Sprint Planning Meeting del Sprint 3 tuvo como propósito [completar]. Se par
 <a id="s-6-2-3-2"></a>
 #### 6.2.3.2. Aspect Leaders and Collaborators
 
-Los aspectos del Sprint 3 son los productos trabajados en la iteración. Cada aspecto tiene un líder (L) y colaboradores (C). Completar las celdas según la asignación real.
+Los aspectos del Sprint 3 son los productos trabajados en la iteración: el backend, la aplicación web, la aplicación móvil, el dispositivo IoT, el despliegue y la documentación en el informe. Cada aspecto tiene un líder (L) y colaboradores (C).
 
 <table>
   <thead>
@@ -9039,52 +9044,52 @@ Los aspectos del Sprint 3 son los productos trabajados en la iteración. Cada as
     <tr>
       <td align="left">Solano Armas, Angelo Héctor</td>
       <td align="left">Angelo5214</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">L</td>
+      <td align="left">C</td>
+      <td align="left">L</td>
+      <td align="left">C</td>
     </tr>
     <tr>
       <td align="left">Gordillo Ramos, Santiago Alonso</td>
       <td align="left">SantiIHC</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">L</td>
     </tr>
     <tr>
       <td align="left">Baldeon Vivar, Santiago Armando</td>
       <td align="left">Santibal11</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">L</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
     </tr>
     <tr>
       <td align="left">Iglesias Pérez, Sergio Sebastián</td>
-      <td align="left">[GitHub]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
+      <td align="left">ghostrider101218</td>
+      <td align="left">L</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
+      <td align="left">L</td>
+      <td align="left">C</td>
     </tr>
     <tr>
       <td align="left">Sanchez Gonzales, Gabriel</td>
-      <td align="left">[GitHub]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
-      <td align="left">[L/C/-]</td>
+      <td align="left">yigabriel</td>
+      <td align="left">C</td>
+      <td align="left">L</td>
+      <td align="left">C</td>
+      <td align="left">L</td>
+      <td align="left">C</td>
+      <td align="left">C</td>
     </tr>
   </tbody>
 </table>
@@ -9092,11 +9097,13 @@ Los aspectos del Sprint 3 son los productos trabajados en la iteración. Cada as
 <a id="s-6-2-3-3"></a>
 #### 6.2.3.3. Sprint Backlog 3
 
-El objetivo del Sprint 3 fue [completar]. El tablero se gestionó en Trello con los estados To-do, In-Process, To-Review y Done.
+El objetivo del Sprint 3 fue completar las historias pendientes del Product Backlog y cerrar las que quedaron en To-Review en los sprints anteriores (US06, US09, US32 y TS10). El tablero se gestionó en Trello con los estados To-do, In-Process, To-Review y Done.
 
 **Tablero del Sprint 3:** [https://trello.com/...](https://trello.com/...)
 
 ![Tablero del Sprint 3 en Trello: To-do, In-Process, To-Review y Done](../assets/06-capitulo-vi/sprints/sprint-3-trello.png)
+
+Las user stories asignadas suman 138 story points: 17 corresponden a historias que quedaron en To-Review (US06, US09, US32 y TS10), 52 a user stories nuevas y 69 a historias técnicas. La siguiente tabla detalla los work-items de cada historia, con un mínimo de dos por historia, y las tareas complementarias de diseño, despliegue y documentación.
 
 <table>
   <thead>
@@ -9121,24 +9128,654 @@ El objetivo del Sprint 3 fue [completar]. El tablero se gestionó en Trello con 
   </thead>
   <tbody>
     <tr>
-      <td align="left">[USxx]</td>
-      <td align="left">[Título]</td>
-      <td align="left">[Txx]</td>
-      <td align="left">[Título de tarea]</td>
-      <td align="left">[Descripción]</td>
-      <td align="left">[h]</td>
-      <td align="left">[Integrante]</td>
-      <td align="left">[To-do / In-Process / To-Review / Done]</td>
+      <td align="left" rowspan="2">US06</td>
+      <td align="left" rowspan="2">Navigate to the operations mobile app</td>
+      <td align="left">T58</td>
+      <td align="left">Destino del acceso a la app móvil</td>
+      <td align="left">Reemplazar el destino del botón App móvil, que apuntaba a un dominio que no resolvía, por la página de releases de <code>App-Movil</code> con el APK vigente.</td>
+      <td align="left">1</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
     </tr>
     <tr>
-      <td align="left">[USxx]</td>
-      <td align="left">[Título]</td>
-      <td align="left">[Txx]</td>
-      <td align="left">[Título de tarea]</td>
-      <td align="left">[Descripción]</td>
-      <td align="left">[h]</td>
-      <td align="left">[Integrante]</td>
-      <td align="left">[To-do / In-Process / To-Review / Done]</td>
+      <td align="left">T59</td>
+      <td align="left">Verificación del acceso móvil en la landing</td>
+      <td align="left">Comprobar en la landing publicada en GitHub Pages el botón App móvil de la navbar, del menú colapsable y del pie de página, en escritorio y en un teléfono Android.</td>
+      <td align="left">1</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US09</td>
+      <td align="left" rowspan="2">Navigate to the governance and metrics web application</td>
+      <td align="left">T60</td>
+      <td align="left">Destino del acceso a la aplicación web</td>
+      <td align="left">Apuntar el botón App web de la landing a <code>https://safeplant-web-client.vercel.app/signIn</code>, la aplicación web publicada en Vercel.</td>
+      <td align="left">1</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T61</td>
+      <td align="left">Verificación del recorrido landing → aplicación web</td>
+      <td align="left">Probar la navegación desde la landing hasta Sign In y la redirección al dashboard después de iniciar sesión como Plant Manager.</td>
+      <td align="left">1</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US03</td>
+      <td align="left" rowspan="2">View the development team</td>
+      <td align="left">T62</td>
+      <td align="left">Sección del equipo en la landing</td>
+      <td align="left">Maquetar la sección del equipo con una tarjeta por integrante (foto, nombre y rol en el proyecto), adaptada a móvil y escritorio.</td>
+      <td align="left">3</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T63</td>
+      <td align="left">Fotografías y reseñas del equipo</td>
+      <td align="left">Reunir las fotografías y las reseñas de los cinco integrantes y optimizar las imágenes en formato WebP para no afectar la carga de la página.</td>
+      <td align="left">1</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US04</td>
+      <td align="left" rowspan="2">Submit contact form</td>
+      <td align="left">T64</td>
+      <td align="left">Formulario de contacto</td>
+      <td align="left">Implementar el formulario con nombre, correo, empresa y mensaje, con validación de campos obligatorios y formato de correo en el cliente.</td>
+      <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T65</td>
+      <td align="left">Envío del formulario</td>
+      <td align="left">Conectar el formulario con un servicio externo de formularios (la landing es estática en GitHub Pages) y mostrar los mensajes de envío exitoso y de error.</td>
+      <td align="left">2</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US15</td>
+      <td align="left" rowspan="2">Real-time CO₂ monitoring by area</td>
+      <td align="left">T66</td>
+      <td align="left">Monitoreo de CO₂ por área (Flutter)</td>
+      <td align="left">Implementar la pantalla con la concentración actual en ppm, el umbral configurado y el estado del área, actualizada cada 5 segundos desde <code>/api/v1/areas/{areaId}/telemetry/latest</code>.</td>
+      <td align="left">6</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T67</td>
+      <td align="left">Tendencia de CO₂ de los últimos 30 minutos (Flutter)</td>
+      <td align="left">Agregar un gráfico de línea con la evolución del CO₂ del área, construido a partir de <code>/api/v1/areas/{areaId}/history</code>.</td>
+      <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US16</td>
+      <td align="left" rowspan="2">Real-time noise monitoring by area</td>
+      <td align="left">T68</td>
+      <td align="left">Monitoreo de ruido por área (Flutter)</td>
+      <td align="left">Implementar la vista del nivel de ruido en dB frente a su umbral, reutilizando el componente de lectura de la pantalla de CO₂.</td>
+      <td align="left">4</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T69</td>
+      <td align="left">Tendencia de ruido de los últimos 30 minutos (Flutter)</td>
+      <td align="left">Reutilizar el gráfico de tendencia para mostrar la evolución del ruido del área a partir del historial.</td>
+      <td align="left">2</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US17</td>
+      <td align="left" rowspan="2">Personnel presence monitoring by area</td>
+      <td align="left">T70</td>
+      <td align="left">Presencia en la última telemetría (backend)</td>
+      <td align="left">Incluir en <code>/api/v1/areas/{areaId}/telemetry/latest</code> el último estado del sensor PIR del área y la hora de la última detección.</td>
+      <td align="left">3</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T71</td>
+      <td align="left">Indicador de presencia (Flutter)</td>
+      <td align="left">Mostrar en el detalle del área si hay personal presente y desde qué hora, con un indicador visible junto a las lecturas ambientales.</td>
+      <td align="left">3</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US19</td>
+      <td align="left" rowspan="2">View environmental status by industrial areas</td>
+      <td align="left">T72</td>
+      <td align="left">Clasificación del estado ambiental (backend)</td>
+      <td align="left">Calcular para cada área el estado Normal, Precaución (desde el 80 % del umbral) o Crítico, y exponerlo en <code>/api/v1/areas/operational-status</code>.</td>
+      <td align="left">4</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T73</td>
+      <td align="left">Listado de áreas por estado (Flutter)</td>
+      <td align="left">Mostrar las áreas como tarjetas con color según su estado ambiental, ordenadas de la más crítica a la más estable.</td>
+      <td align="left">4</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US24</td>
+      <td align="left" rowspan="2">Correlate personnel presence with CO₂ levels</td>
+      <td align="left">T74</td>
+      <td align="left">Alerta correlacionada de presencia y CO₂</td>
+      <td align="left">Generar la alerta de exposición solo cuando coinciden presencia de personal y exceso de CO₂, incluyendo ambos valores en el detalle de la alerta.</td>
+      <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T75</td>
+      <td align="left">Detalle de la alerta correlacionada (Flutter)</td>
+      <td align="left">Mostrar en el detalle de la alerta la concentración de CO₂ y el estado de presencia que la originaron, con la hora de cada lectura.</td>
+      <td align="left">2</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US25</td>
+      <td align="left" rowspan="2">Classify exposure severity by area</td>
+      <td align="left">T76</td>
+      <td align="left">Severidad de exposición en el dominio</td>
+      <td align="left">Extender la política de exposición de Safety &amp; Actuation para clasificar la severidad (baja, media o alta) según la presencia y el porcentaje de exceso sobre el umbral.</td>
+      <td align="left">5</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T77</td>
+      <td align="left">Severidad por área en la app (Flutter)</td>
+      <td align="left">Mostrar la severidad de exposición en el panel de seguridad y en el detalle del área, con el valor que la originó.</td>
+      <td align="left">4</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US29</td>
+      <td align="left" rowspan="2">Automatic air extractor activation for CO₂</td>
+      <td align="left">T78</td>
+      <td align="left">Firmware ESP32: control del extractor</td>
+      <td align="left">Suscribir el nodo a <code>safeplant/v1/actuators/extractor</code>, conmutar el relé del extractor y publicar el estado aplicado. El código se versiona en un repositorio de firmware de la organización.</td>
+      <td align="left">5</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T79</td>
+      <td align="left">Regla de encendido y apagado del extractor</td>
+      <td align="left">Implementar en Plant.Host el encendido al superar el umbral de CO₂ y el apagado al bajar del 90 % del umbral, para evitar que el relé conmute en exceso.</td>
+      <td align="left">4</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US30</td>
+      <td align="left" rowspan="2">Preventive siren activation for hazardous exposure</td>
+      <td align="left">T80</td>
+      <td align="left">Firmware ESP32: sirena del área</td>
+      <td align="left">Activar y apagar la sirena del área al recibir el comando en <code>safeplant/v1/actuators/siren</code>, con un patrón de sonido distinto para CO₂ y para ruido.</td>
+      <td align="left">3</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T81</td>
+      <td align="left">Regla de activación de la sirena</td>
+      <td align="left">Implementar en Plant.Host la activación de la sirena ante exposición a CO₂ o ruido con presencia, y su apagado cuando el área se normaliza.</td>
+      <td align="left">2</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US31</td>
+      <td align="left" rowspan="2">Deploy acoustic barriers for noise exposure</td>
+      <td align="left">T82</td>
+      <td align="left">Firmware ESP32: servomotores de las mamparas</td>
+      <td align="left">Desplegar y retraer las mamparas acústicas con los servomotores al recibir <code>Deployed</code> o <code>Retracted</code> en <code>safeplant/v1/actuators/barrier</code>.</td>
+      <td align="left">5</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T83</td>
+      <td align="left">Regla de despliegue de mamparas</td>
+      <td align="left">Implementar en Plant.Host el despliegue cuando hay ruido excesivo con presencia y la retracción cuando el área vuelve a su nivel normal, con sus pruebas unitarias.</td>
+      <td align="left">3</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US32</td>
+      <td align="left" rowspan="2">Remote manual actuator override in emergency</td>
+      <td align="left">T84</td>
+      <td align="left">Estado del actuador tras el override (Flutter)</td>
+      <td align="left">Refrescar el estado del actuador en la pantalla de override al recibir la respuesta e informar al supervisor si la orden se aplicó.</td>
+      <td align="left">2</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T85</td>
+      <td align="left">Prueba del override desde el APK</td>
+      <td align="left">Probar el override del extractor, la sirena y las mamparas desde el APK contra Cloud.Api en Azure, con la planta levantada en Docker Compose.</td>
+      <td align="left">2</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US34</td>
+      <td align="left" rowspan="2">Physical alarm notification to the exposed operator</td>
+      <td align="left">T86</td>
+      <td align="left">Firmware ESP32: buzzer del operador</td>
+      <td align="left">Activar el buzzer ubicado junto al puesto del operador cuando se recibe una alerta de exposición del área, con un patrón intermitente propio.</td>
+      <td align="left">2</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T87</td>
+      <td align="left">Prueba de la alarma en Wokwi</td>
+      <td align="left">Simular en el circuito de Wokwi exposiciones a CO₂ y a ruido con presencia, y verificar que la sirena y el buzzer se activan y se apagan al normalizarse el área.</td>
+      <td align="left">3</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US35</td>
+      <td align="left" rowspan="2">Update system configuration parameters</td>
+      <td align="left">T88</td>
+      <td align="left">Configuración aplicada en la app (Flutter)</td>
+      <td align="left">Mostrar en la vista de configuración del área la fecha de la última actualización y si la planta ya aplicó los nuevos parámetros.</td>
+      <td align="left">3</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T89</td>
+      <td align="left">Confirmación de cambios de configuración (Flutter)</td>
+      <td align="left">Mostrar un resumen de los parámetros modificados antes de guardarlos y los errores devueltos por Cloud.Api si el cambio es rechazado.</td>
+      <td align="left">2</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US36</td>
+      <td align="left" rowspan="2">Mobile app and web application compatibility</td>
+      <td align="left">T90</td>
+      <td align="left">Compatibilidad de la aplicación web</td>
+      <td align="left">Probar la aplicación web en Chrome, Edge, Firefox y Safari en sus versiones actuales y corregir los estilos que se rompen.</td>
+      <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T91</td>
+      <td align="left">Compatibilidad de la app móvil</td>
+      <td align="left">Probar el APK en emuladores Android 11 a 15 y la app en el simulador de iOS, y ajustar los layouts en pantallas pequeñas.</td>
+      <td align="left">4</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS02</td>
+      <td align="left" rowspan="2">Secure authentication and TLS channel for devices and sessions</td>
+      <td align="left">T92</td>
+      <td align="left">Credenciales por dispositivo en el broker</td>
+      <td align="left">Configurar Mosquitto con usuario y contraseña por dispositivo y una ACL que limita cada nodo a sus propios tópicos.</td>
+      <td align="left">4</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T93</td>
+      <td align="left">TLS en el broker y HTTPS en la API</td>
+      <td align="left">Habilitar el listener TLS del broker (puerto 8883) y forzar HTTPS con redirección y HSTS en Cloud.Api.</td>
+      <td align="left">4</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS04</td>
+      <td align="left" rowspan="2">Asynchronous synchronization of local data to the cloud</td>
+      <td align="left">T94</td>
+      <td align="left">Cola de sincronización en SQLite</td>
+      <td align="left">Marcar en SQLite las lecturas y eventos pendientes de envío y enviarlos a la nube cuando vuelve la conexión, en el orden en que se registraron.</td>
+      <td align="left">6</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T95</td>
+      <td align="left">Prueba de corte de conexión</td>
+      <td align="left">Con Docker Compose, detener Cloud.Api, generar lecturas en planta, volver a levantarlo y verificar que todas llegan a la nube sin pérdidas ni duplicados.</td>
+      <td align="left">3</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS05</td>
+      <td align="left" rowspan="2">OTA remote update distribution service</td>
+      <td align="left">T96</td>
+      <td align="left">Publicación de firmware en la nube</td>
+      <td align="left">Implementar la carga de un binario de firmware con su versión y hash SHA-256, y la consulta de la última versión disponible por tipo de dispositivo.</td>
+      <td align="left">5</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T97</td>
+      <td align="left">Actualización OTA en el ESP32</td>
+      <td align="left">Descargar la nueva versión desde el nodo, verificar el hash antes de instalarla y reiniciar con el firmware actualizado.</td>
+      <td align="left">5</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS10</td>
+      <td align="left" rowspan="2">API endpoint for remote actuator override</td>
+      <td align="left">T98</td>
+      <td align="left">Corrección de la respuesta del override</td>
+      <td align="left">Corregir el manejo de la respuesta de <code>/internal/v1/overrides</code> para que el endpoint devuelva <code>202</code> cuando la planta acepta la orden y <code>503</code> solo cuando no responde.</td>
+      <td align="left">3</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T99</td>
+      <td align="left">Pruebas del override aceptado</td>
+      <td align="left">Agregar a <code>OverrideServiceTests</code> el caso de orden aceptada por la planta y el de planta sin respuesta, verificando el código devuelto en cada uno.</td>
+      <td align="left">2</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS11</td>
+      <td align="left" rowspan="2">Telemetry JSON schema validation</td>
+      <td align="left">T100</td>
+      <td align="left">Validación del esquema en Cloud.Api</td>
+      <td align="left">Validar los campos obligatorios, tipos y rangos de cada lectura en la ingestión y rechazar con <code>400</code> las que no cumplen.</td>
+      <td align="left">2</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T101</td>
+      <td align="left">Validación del esquema en Plant.Host</td>
+      <td align="left">Descartar en el worker MQTT los mensajes con formato inválido antes de guardarlos en SQLite y registrar el motivo en el log.</td>
+      <td align="left">2</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS12</td>
+      <td align="left" rowspan="2">Idempotency for telemetry ingestion</td>
+      <td align="left">T102</td>
+      <td align="left">Ingestión idempotente</td>
+      <td align="left">Evitar lecturas duplicadas por reintentos con una clave única por dispositivo y <code>recordedAt</code>; una lectura repetida responde sin volver a insertarse.</td>
+      <td align="left">4</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T103</td>
+      <td align="left">Pruebas de lecturas duplicadas</td>
+      <td align="left">Escribir pruebas que envían la misma lectura dos veces y verifican que solo se guarda una.</td>
+      <td align="left">2</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS13</td>
+      <td align="left" rowspan="2">Rate limiting on ingestion endpoints</td>
+      <td align="left">T104</td>
+      <td align="left">Límite de solicitudes en la ingestión</td>
+      <td align="left">Configurar el rate limiter de ASP.NET Core por clave de planta en los endpoints de ingestión, respondiendo <code>429</code> al superar el límite.</td>
+      <td align="left">3</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T105</td>
+      <td align="left">Prueba de ráfagas de solicitudes</td>
+      <td align="left">Enviar ráfagas de lecturas con un script y verificar que la API responde <code>429</code> al superar el límite y vuelve a aceptar al terminar la ventana.</td>
+      <td align="left">2</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS14</td>
+      <td align="left" rowspan="2">API and Gateway health checks</td>
+      <td align="left">T106</td>
+      <td align="left">Health checks de la API y de la planta</td>
+      <td align="left">Exponer <code>/health</code> en Cloud.Api (base de datos) y en Plant.Host (broker MQTT y SQLite).</td>
+      <td align="left">3</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T107</td>
+      <td align="left">Health check antes de sincronizar</td>
+      <td align="left">Hacer que Plant.Host consulte <code>/health</code> de Cloud.Api antes de reanudar el envío de la cola local.</td>
+      <td align="left">2</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS15</td>
+      <td align="left" rowspan="2">Retry queue with exponential backoff</td>
+      <td align="left">T108</td>
+      <td align="left">Reintentos con backoff exponencial</td>
+      <td align="left">Reintentar los envíos fallidos con esperas crecientes (1 s, 2 s, 4 s… hasta 5 minutos) y variación aleatoria para no saturar la API al reconectar.</td>
+      <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T109</td>
+      <td align="left">Pruebas de los reintentos</td>
+      <td align="left">Escribir pruebas unitarias que verifican la secuencia de esperas, el tope de 5 minutos y que un envío exitoso detiene los reintentos.</td>
+      <td align="left">2</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS16</td>
+      <td align="left" rowspan="2">Circuit breaker toward the cloud API</td>
+      <td align="left">T110</td>
+      <td align="left">Circuit breaker hacia Cloud.Api</td>
+      <td align="left">Abrir el circuito después de 5 fallos seguidos durante 60 segundos y, mientras está abierto, guardar los envíos en la cola local en lugar de llamar a la API.</td>
+      <td align="left">3</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T111</td>
+      <td align="left">Pruebas del circuit breaker</td>
+      <td align="left">Escribir pruebas unitarias de los estados cerrado, abierto y semiabierto, y del paso de los envíos a la cola local.</td>
+      <td align="left">2</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS17</td>
+      <td align="left" rowspan="2">Threshold and configuration sync to the Gateway</td>
+      <td align="left">T112</td>
+      <td align="left">Configuración vigente para la planta</td>
+      <td align="left">Exponer en Cloud.Api la configuración vigente de áreas y umbrales para Plant.Host, protegida con la cabecera <code>X-Plant-Key</code>.</td>
+      <td align="left">3</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T113</td>
+      <td align="left">Sincronización periódica en Plant.Host</td>
+      <td align="left">Consultar la configuración cada minuto, guardarla en SQLite y aplicarla al motor de reglas local sin reiniciar el servicio.</td>
+      <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS18</td>
+      <td align="left" rowspan="2">API request auditing</td>
+      <td align="left">T114</td>
+      <td align="left">Auditoría de solicitudes autenticadas</td>
+      <td align="left">Registrar en una tabla de auditoría el usuario, la ruta, el método, el código de respuesta y la hora de cada solicitud autenticada.</td>
+      <td align="left">4</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T115</td>
+      <td align="left">Consulta de la auditoría</td>
+      <td align="left">Implementar un endpoint de consulta de la auditoría, restringido al Plant Manager, con filtros por usuario y rango de fechas.</td>
+      <td align="left">3</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS19</td>
+      <td align="left" rowspan="2">ESP32 heartbeat and disconnect detection</td>
+      <td align="left">T116</td>
+      <td align="left">Heartbeat del ESP32</td>
+      <td align="left">Publicar desde el nodo un heartbeat cada 30 segundos en el tópico del dispositivo.</td>
+      <td align="left">2</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T117</td>
+      <td align="left">Detección de desconexión en Plant.Host</td>
+      <td align="left">Marcar como no disponible el dispositivo que pasa 90 segundos sin reportar y reflejarlo en el inventario de dispositivos.</td>
+      <td align="left">3</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS22</td>
+      <td align="left" rowspan="2">Batch telemetry ingestion</td>
+      <td align="left">T118</td>
+      <td align="left">Ingestión de telemetría por lotes</td>
+      <td align="left">Implementar <code>POST /internal/v1/telemetry/batch</code>, que recibe hasta 500 lecturas por solicitud y responde cuáles fueron aceptadas.</td>
+      <td align="left">4</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T119</td>
+      <td align="left">Envío por lotes desde Plant.Host</td>
+      <td align="left">Agrupar las lecturas pendientes de la cola local en lotes de hasta 500 al sincronizar después de un corte.</td>
+      <td align="left">2</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS24</td>
+      <td align="left" rowspan="2">Near real-time alert stream to mobile clients</td>
+      <td align="left">T120</td>
+      <td align="left">Canal de alertas en tiempo real</td>
+      <td align="left">Publicar las alertas nuevas mediante un hub de SignalR autenticado con el JWT del supervisor.</td>
+      <td align="left">4</td>
+      <td align="left">Iglesias Pérez, Sergio Sebastián</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T121</td>
+      <td align="left">Suscripción a alertas en la app (Flutter)</td>
+      <td align="left">Conectar la pantalla de alertas al hub y volver a la consulta periódica cuando la conexión en tiempo real no está disponible.</td>
+      <td align="left">4</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS26</td>
+      <td align="left" rowspan="2">Local response-time SLA for actuator commands</td>
+      <td align="left">T122</td>
+      <td align="left">Medición del tiempo de respuesta local</td>
+      <td align="left">Registrar en Plant.Host el tiempo entre la lectura que origina la alerta y el comando aplicado por el actuador.</td>
+      <td align="left">3</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T123</td>
+      <td align="left">Prueba del p95 de actuación</td>
+      <td align="left">Ejecutar 200 eventos de exposición en Wokwi y Docker Compose, calcular el p95 y comprobar que queda por debajo de 2 segundos.</td>
+      <td align="left">2</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">TS27</td>
+      <td align="left" rowspan="2">Availability target and controlled degradation of API and channels</td>
+      <td align="left">T124</td>
+      <td align="left">Monitoreo de disponibilidad de la API</td>
+      <td align="left">Configurar en Azure una prueba de disponibilidad cada 5 minutos sobre <code>/health</code> y una alerta cuando falla.</td>
+      <td align="left">3</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T125</td>
+      <td align="left">Degradación controlada en las aplicaciones</td>
+      <td align="left">Mostrar en la app móvil y en la web un aviso de conexión perdida junto con los últimos datos recibidos, en lugar de una pantalla de error.</td>
+      <td align="left">4</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">—</td>
+      <td align="left">Diseño visual de la app móvil</td>
+      <td align="left">T126</td>
+      <td align="left">Integración de la rama de diseño</td>
+      <td align="left">Integrar la rama <code>diseno/ui-movil</code> a <code>main</code> mediante Pull Request, resolver conflictos y actualizar las pruebas de widgets afectadas.</td>
+      <td align="left">3</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">—</td>
+      <td align="left">Despliegue del Sprint 3</td>
+      <td align="left">T127</td>
+      <td align="left">Publicación de las versiones finales</td>
+      <td align="left">Publicar el APK <code>v0.2.0</code> en GitHub Releases y verificar los despliegues de Cloud.Api en Azure, la aplicación web en Vercel y la landing en GitHub Pages.</td>
+      <td align="left">2</td>
+      <td align="left">Solano Armas, Angelo Héctor</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">—</td>
+      <td align="left" rowspan="2">Documentación del informe</td>
+      <td align="left">T128</td>
+      <td align="left">Sprint 3 en el informe</td>
+      <td align="left">Documentar el Sprint 3: planning, backlog, evidencias de desarrollo, pruebas, ejecución, servicios, despliegue y colaboración.</td>
+      <td align="left">5</td>
+      <td align="left">Gordillo Ramos, Santiago Alonso</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T129</td>
+      <td align="left">Cierre del informe final</td>
+      <td align="left">Actualizar conclusiones, bibliografía y anexos con los resultados del Sprint 3.</td>
+      <td align="left">4</td>
+      <td align="left">Baldeon Vivar, Santiago Armando</td>
+      <td align="left">Done</td>
     </tr>
   </tbody>
 </table>
@@ -9200,17 +9837,128 @@ En el Sprint 3 se [completar: suites ejecutadas y conteos verificables].
 <a id="s-6-2-3-6"></a>
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
-Al cierre del Sprint 3 se verificó la ejecución de [completar productos / flujos].
+Al cierre del Sprint 3 se verificó la ejecución de los cuatro productos desplegados de SafePlant (landing page, backend, aplicación web y aplicación móvil) y del artefacto IoT de laboratorio. La landing page en GitHub Pages ya enlaza directamente con las aplicaciones. La aplicación móvil del Supervisor se publica como APK (SafePlant Mobile v0.1.0). El backend Cloud.Api corre en Azure App Service (wa-safeplant-cloudbackend-prod). La aplicación web del Encargado de Planta está en Vercel y consume esa API con sesión autenticada. El recorrido del dato queda así: el nodo físico publica la lectura por MQTT, Plant.Host la recibe y la guarda en la planta, la nube la sincroniza y la web o el móvil la muestran en telemetría, alertas e historial.
 
-Backend: [descripción + captura]
+Landing page: accesos a las aplicaciones
 
-Web: [descripción + captura]
+La landing page publicada en GitHub Pages presenta el propósito de SafePlant, el monitoreo en tiempo real, la respuesta automática, los beneficios y la arquitectura técnica. En este sprint se corrigieron sus accesos a las aplicaciones, que antes apuntaban a un dominio que no resolvía. El botón App móvil descarga el APK SafePlant Mobile v0.1.0 publicado en GitHub Releases. Los botones App web y Conocer el sistema llevan al inicio de sesión de la aplicación web en Vercel. Los accesos aparecen en la navbar de escritorio, en el menú colapsable para móvil y en la sección final de la página.
 
-Mobile: [descripción + captura]
+**URL de la landing page:** [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/)
 
-IoT: [descripción + captura]
+![Landing page: navbar con los accesos App móvil y App web](../assets/06-capitulo-vi/sprints/landing.png)
 
-![Execution Evidence — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-execution.png)
+| Acceso | Ubicación en la landing | Destino |
+| :--- | :--- | :--- |
+| App móvil | Navbar (escritorio y menú móvil) | [https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk) |
+| App web | Navbar (escritorio y menú móvil) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
+
+
+Backend: 
+
+La evidencia principal de ejecución del backend es el servicio publicado en Azure. Cloud.Api responde en [https://wa-safeplant-cloudbackend-prod.azurewebsites.net](https://wa-safeplant-cloudbackend-prod.azurewebsites.net) y su Swagger UI desplegado permite probar los endpoints documentados en la sección 6.2.3.7. La web en Vercel y la app móvil apuntan a esa misma API.
+
+Además, el equipo mantiene un compose.yaml para reproducir el stack completo en laboratorio: TimescaleDB, Eclipse Mosquitto, Cloud.Api y Plant.Host. Esa configuración local no sustituye al despliegue; sirve para validar MQTT, la persistencia en planta y la sincronización hacia la nube antes de publicar. Las capturas siguientes muestran ese entorno de verificación y Swagger UI de Cloud.Api con los módulos de áreas, telemetría, alertas y dispositivos.
+
+![Backend: servicios levantados con Docker Compose](../assets/06-capitulo-vi/sprints/execution_sprint2_compose.png)
+
+![Backend: documentación Swagger UI de Cloud.Api](../assets/06-capitulo-vi/sprints/execution_sprint2_swagger.png)
+
+Web: aplicación del Encargado de Planta integrada con la API
+
+La aplicación web consume Cloud.Api mediante autenticación JWT. Desde Vercel se verifican tres vistas del Encargado de Planta: telemetría ambiental en el Panel de Control, el registro de alertas con historial de telemetría, y el Control de Usuarios para la gobernanza de cuentas y roles.
+
+Web: telemetría ambiental (Panel de Control)
+
+![Web: telemetría ambiental — Panel de Control](../assets/06-capitulo-vi/sprints/execution_sprint2_web_dashboard.png)
+
+Web: Alertas e historial de telemetría
+
+![Web: Alertas e historial de telemetría](../assets/06-capitulo-vi/sprints/execution_sprint2_web_alerts.png)
+
+Web: Control de Usuarios
+
+![Web: Control de Usuarios — Gobernanza de Cuentas](../assets/06-capitulo-vi/sprints/execution_sprint2_web_users.png)
+
+Mobile: aplicación del Supervisor de Seguridad
+
+La aplicación móvil arranca en una pantalla de inicio que restaura la sesión guardada. Desde el inicio de sesión el supervisor accede a dos módulos: Seguridad, con el panel de áreas, y Configuración de planta.
+
+Mobile: inicio de sesión
+
+![Mobile: inicio de sesión](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_signin.jpeg)
+
+Mobile: recuperación y restablecimiento de credenciales
+
+![Mobile: recuperación y restablecimiento de credenciales](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_recovery.jpeg)
+
+Mobile: panel de seguridad con el estado operativo de las áreas
+
+![Mobile: panel de seguridad con el estado operativo de las áreas](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_home.jpeg)
+
+Mobile: detalle del área con su última telemetría
+
+![Mobile: detalle del área con su última telemetría](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_area_detail.jpeg)
+
+Mobile: alertas activas
+
+![Mobile: alertas activas](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_alerts.jpeg)
+
+Mobile: historial corto de exposiciones
+
+![Mobile: historial corto de exposiciones](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_exposures.jpeg)
+
+Mobile: override manual de actuadores
+
+![Mobile: override manual de actuadores](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_override.jpeg)
+
+Mobile: configuración de planta y alta de áreas
+
+![Mobile: configuración de planta y alta de áreas](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_setup.jpeg)
+
+Mobile: configuración de umbrales
+
+![Mobile: configuración de umbrales](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_thresholds.jpeg)
+
+Mobile: registro e inventario de dispositivos
+
+![Mobile: registro e inventario de dispositivos](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_devices.jpeg)
+
+IoT: artefacto físico de área industrial
+
+Además de Wokwi, el equipo construyó un artefacto físico de laboratorio que representa un área industrial monitoreada. El modelo incluye tanques y tuberías de maqueta, sensor de presencia PIR, sensor de gas (CO₂), actuador tipo servo (mampara o barrera), cableado hacia el nodo y breadboard con ESP32, LED y buzzer (sirena). Ese hardware es la punta de campo del recorrido MQTT → Plant.Host → Cloud.Api → web/móvil documentado arriba.
+
+IoT: vista general del área con tanques y sensores
+
+![IoT: vista general del área con tanques y sensores](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_artifact_area.jpg)
+
+IoT: detalle de sensores PIR, gas y actuador servo
+
+![IoT: detalle de sensores PIR, gas y actuador servo](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_artifact_sensors.jpg)
+
+IoT: ensamblaje del área monitoreada
+
+![IoT: ensamblaje del área monitoreada](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_artifact_assembly.jpg)
+
+IoT: vista de conjunto del artefacto en mesa de trabajo
+
+![IoT: vista de conjunto del artefacto en mesa de trabajo](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_artifact_overview.jpg)
+
+IoT: cableado del panel hacia el nodo
+
+![IoT: cableado del panel hacia el nodo](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_artifact_wiring.jpg)
+
+IoT: nodo ESP32 en breadboard con LED y buzzer
+
+![IoT: nodo ESP32 en breadboard con LED y buzzer](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_artifact_node.jpg)
+
+IoT: video del prototipo físico
+
+La demostración en video del artefacto muestra el área de maqueta, los sensores, el actuador (servo / mampara), el nodo en breadboard y la conexión al entorno de desarrollo. Complementa las fotos anteriores y el diseño en Wokwi del Capítulo V.
+
+**URL del video:** [https://www.youtube.com/watch?v=FqdvoVivrnM](https://www.youtube.com/watch?v=FqdvoVivrnM)
+
+![IoT: video SafePlant Prototipo](../assets/06-capitulo-vi/sprints/execution_sprint2_iot_prototype_video.png)
+
 
 <a id="s-6-2-3-7"></a>
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
