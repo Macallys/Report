@@ -1331,7 +1331,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?e=SBHV8R">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?e=SBHV8R</a>
       <br><br>
       <b>Resumen:</b> La supervisora describe un proceso de monitoreo reactivo y manual: la planta cuenta con medidores fijos y puntuales de CO₂ y ruido que dejan "zonas ciegas" sin cobertura, y cuando se detecta una condición peligrosa, ella se entera por radio o porque alguien acude físicamente a avisarle, nunca mediante una alerta automática. Relata un incidente donde un extractor de la zona de soldadura falló y un operario llegó a marearse antes de que se activara cualquier respuesta; desde el aviso hasta resolver el problema (evacuar, buscar un medidor portátil en la oficina de mantenimiento, confirmar el nivel de CO₂ y activar el extractor de respaldo) pasaron unos 25 minutos, cuando con una alerta automática se habrían ganado al menos 15 minutos de anticipación. Tampoco existe forma de cruzar datos entre zonas, y la verificación post-incidente de que las medidas funcionaron es completamente manual: pasar lista, revisar medidores portátiles y redactar un reporte escrito, sin ningún registro automático auditable.
       <br><br>
@@ -1365,7 +1365,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL</a>
       <br><br>
       <b>Resumen:</b> El trabajo de Diego consiste de rondas de manera presencial y mediciones manuales tradicionales, lo que genera margen de error en la detección de gases y ruidos. Ante situaciones de peligro, la respuesta es lenta y se pierde tiempo crítico en traslados para accionar algún tablero físico.
       <br><br>
@@ -1399,7 +1399,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?e=h7Xg4U">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?e=h7Xg4U</a>
       <br><br>
       <b>Resumen:</b> El trabajo del entrevistado depende actualmente de métodos reactivos, enfrentando una profunda frustración al depender de medidores obsoletos o de que el personal presente síntomas físicos (mareos, tos) para detectar fugas de CO₂ invisibles. Su protocolo actual ante incidentes es lento y manual, obligándolo a coordinar evacuaciones, verificar personal en el patio y ventilar abriendo puertas a la antigua, perdiendo minutos vitales.
       <br><br>
@@ -1436,7 +1436,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?e=9b1b0f">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?e=9b1b0f</a>
       <br><br>
       <b>Resumen:</b> Fabrizio enfoca su gestión no solo en el cumplimiento normativo para evitar multas, sino en reducir los tiempos muertos por paradas de seguridad, que hoy le cuestan entre 40 minutos y 2 horas de producción cada vez que se dispara una alarma y hay que evacuar o detener una línea. Su meta a cinco años es reducir en 50% los incidentes ambientales y tener cero observaciones en auditorías de SUNAFIL por exposición a gases o ruido. Actualmente, el proceso de dar de alta un sensor nuevo es completamente manual (Excel, coordinación con mantenimiento, configuración manual de zona/umbral/destinatario de alerta), lo que ha generado sensores "huérfanos" que dejan de reportar sin que nadie lo note. A esto se suman desafíos físicos propios de una planta de fundición: degradación de señal WiFi por las estructuras metálicas del horno, sensores que se desalinean por vibración de maquinaria pesada, y puntos de medición de CO₂ cercanos a fuentes de calor que no todos los sensores comerciales soportan. Las actualizaciones normativas también se gestionan de forma manual, sensor por sensor, lo cual es lento y riesgoso si se omite alguno. Relata además un incidente donde tres sensores de la Zona B estuvieron caídos casi 6 horas sin que nadie lo detectara hasta el cambio de turno, dejando a la planta "operando a ciegas" en CO₂ durante ese periodo — al reportarlo a gerencia, no pudo responder con certeza si algo había ocurrido durante ese lapso.
       <br><br>
@@ -1469,7 +1469,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   </tr>
   <tr>
     <td colspan="2">
-      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
+      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT</a>
       <br><br>
       <b>Resumen:</b> El problema principal que comenta es la enorme pérdida de tiempo tratando de organizar datos ambientales que se encuentran dispersos para poder generar reportes. Sufre de frustraciones y estrés por la dificultad de tener que actualizar máquina por máquina y la falta de permisos. Sus expectativas sobre una plataforma web se centran en tener un dashboard donde pueda controlar de manera general la información de los sensores IoT con las mitigaciones automáticas, permitiendo exportar reportes de manera sencilla y configurar los límites legales de forma centralizada.
     </td>
@@ -1500,7 +1500,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   </tr>
   <tr>
     <td colspan="2">
-      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe</a>
+      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?e=frhwHe">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?e=frhwHe</a>
       <br><br>
       <b>Resumen:</b> Para Nathaly, la planta debe dejar de reaccionar cuando ya hay personal expuesto: el monitoreo continuo y la automatización deben bajar el tiempo de respuesta ante CO₂ y ruido, reducir alertas críticas con ventilación preventiva y dejar evidencia para auditorías, en lugar de depender de recorridos manuales. Lo que más le quita tiempo es armar reportes a mano, alinear umbrales entre turnos, dar altas y bajas de acceso y coordinar sensores caídos; configurar equipos en papel o Excel no escala entre áreas como soldadura, compresores y calderas.
       <br><br>
@@ -7193,13 +7193,13 @@ En ambos prototipos se busca representar los recorridos principales: ingresar al
 
 **Prototipo móvil:** [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192).
 
-**Explicación del prototipo móvil:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW).
+**Explicación del prototipo móvil:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW).
 
 ![Evidencia de la explicación del prototipo móvil](../assets/05-capitulo-v/prototipos/explicacion-prototipo-movil.png)
 
 **Prototipo web de escritorio:** [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071).
 
-**Explicación del prototipo web:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QlFb91).
+**Explicación del prototipo web:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91).
 
 ![Evidencia de la explicación del prototipo web](../assets/05-capitulo-v/prototipos/explicacion-prototipo-web.png)
 
@@ -9312,7 +9312,7 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left" rowspan="2">Automatic air extractor activation for CO₂</td>
       <td align="left">T78</td>
       <td align="left">Firmware ESP32: control del extractor</td>
-      <td align="left">Suscribir el nodo a <code>safeplant/v1/actuators/extractor</code>, conmutar el relé del extractor y publicar el estado aplicado. El código se versiona en un repositorio de firmware de la organización.</td>
+      <td align="left">Leer el sensor MQ-2 y encender el relé del extractor cuando la concentración estimada alcanza el umbral de CO₂ del área. El umbral llega desde la app por el puente USB (<code>@THR</code>) y se guarda en la memoria flash. El código se versiona en el repositorio <code>embedded-application</code> de la organización.</td>
       <td align="left">5</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">Done</td>
@@ -9329,8 +9329,8 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left" rowspan="2">US30</td>
       <td align="left" rowspan="2">Preventive siren activation for hazardous exposure</td>
       <td align="left">T80</td>
-      <td align="left">Firmware ESP32: sirena del área</td>
-      <td align="left">Activar y apagar la sirena del área al recibir el comando en <code>safeplant/v1/actuators/siren</code>, con un patrón de sonido distinto para CO₂ y para ruido.</td>
+      <td align="left">Firmware ESP32: alarma del área</td>
+      <td align="left">Activar la alarma (buzzer a 1 kHz) ante exceso de CO₂ o de ruido con personal detectado por el PIR y apagarla al normalizarse el área. Aceptar la orden manual <code>@CMD Siren On|Off</code> que reenvía el puente.</td>
       <td align="left">3</td>
       <td align="left">Baldeon Vivar, Santiago Armando</td>
       <td align="left">Done</td>
@@ -9348,7 +9348,7 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left" rowspan="2">Deploy acoustic barriers for noise exposure</td>
       <td align="left">T82</td>
       <td align="left">Firmware ESP32: servomotores de las mamparas</td>
-      <td align="left">Desplegar y retraer las mamparas acústicas con los servomotores al recibir <code>Deployed</code> o <code>Retracted</code> en <code>safeplant/v1/actuators/barrier</code>.</td>
+      <td align="left">Mover el servomotor de las mamparas: cerrarlas (90°) ante exceso sin personal y mantenerlas abiertas (0°) cuando hay personal. Aceptar la orden manual <code>@CMD Barrier Deployed|Retracted</code> que reenvía el puente.</td>
       <td align="left">5</td>
       <td align="left">Solano Armas, Angelo Héctor</td>
       <td align="left">Done</td>
@@ -9383,8 +9383,8 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left" rowspan="2">US34</td>
       <td align="left" rowspan="2">Physical alarm notification to the exposed operator</td>
       <td align="left">T86</td>
-      <td align="left">Firmware ESP32: buzzer del operador</td>
-      <td align="left">Activar el buzzer ubicado junto al puesto del operador cuando se recibe una alerta de exposición del área, con un patrón intermitente propio.</td>
+      <td align="left">Firmware ESP32: alarma de evacuación</td>
+      <td align="left">Cuando el exceso de CO₂ o de ruido ocurre con personal presente, encender la alarma física y abrir las mamparas para que el operador evacúe el área. Sin personal, la alarma queda apagada.</td>
       <td align="left">2</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">Done</td>
@@ -9653,8 +9653,8 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left" rowspan="2">TS19</td>
       <td align="left" rowspan="2">ESP32 heartbeat and disconnect detection</td>
       <td align="left">T116</td>
-      <td align="left">Heartbeat del ESP32</td>
-      <td align="left">Publicar desde el nodo un heartbeat cada 30 segundos en el tópico del dispositivo.</td>
+      <td align="left">Enlace de vida entre el puente y el ESP32</td>
+      <td align="left">Enviar <code>@PING</code> desde el puente y responder <code>@PONG</code> en el nodo. Si el puente deja de comunicarse por 60 segundos, el ESP32 suelta los overrides y vuelve a la lógica automática con los últimos umbrales guardados.</td>
       <td align="left">2</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">Done</td>
@@ -9783,31 +9783,45 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
 <a id="s-6-2-3-4"></a>
 #### 6.2.3.4. Development Evidence for Sprint Review
 
-Durante el Sprint 3 se [completar: qué se implementó o mejoró en cada repositorio]. Las siguientes tablas registran los commits relevantes de la organización Macallys.
+Durante el Sprint 3 se versionó el firmware del nodo ESP32 en el nuevo repositorio "embedded-application", junto con el puente USB ⇄ MQTT que lo conecta con Plant.Host y la nube, los scripts de arranque y el registro de pruebas. En "safeplant-web-backend" se agregaron las pruebas unitarias de dominio y de aplicación, entre ellas las del override, y los diagramas de clases de los cuatro bounded contexts. En "safeplant-web-client" se enrutó la API a través de Vercel, en "App-Movil" se automatizó la compilación y publicación del APK, y en "landing-page" se corrigieron los accesos a las aplicaciones.
 
-**Repositorio `safeplant-web-backend`**
+**Repositorios de producto**
 
-| Repo | Branch | Commit | Message | Co-authored-by | Date |
-| --- | --- | --- | --- | --- | --- |
-| Macallys/safeplant-web-backend | [branch] | [sha](https://github.com/Macallys/safeplant-web-backend/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Macallys/embedded-application | main | [https://github.com/Macallys/embedded-application/commit/266ab765a88e8b0629bc9d04c11c1cdd16e6a3d6](https://github.com/Macallys/embedded-application/commit/266ab765a88e8b0629bc9d04c11c1cdd16e6a3d6) | feat: add embedded app run | - | 2026-11-29 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/6f3b5f193c84036b5601f9ec5199f9e87fdf9a75](https://github.com/Macallys/safeplant-web-backend/commit/6f3b5f193c84036b5601f9ec5199f9e87fdf9a75) | feacture: test | - | 2026-11-14 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/1e5a6b0b4421cc35348f10964e0da8d6333aef9a](https://github.com/Macallys/safeplant-web-backend/commit/1e5a6b0b4421cc35348f10964e0da8d6333aef9a) | chore: class siagrams | - | 2026-11-14 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/3721503a8e63128a0c2d6f5e2dc8a1d10dbf13fd](https://github.com/Macallys/safeplant-web-backend/commit/3721503a8e63128a0c2d6f5e2dc8a1d10dbf13fd) | Merge branch 'develop' of github.com:Macallys/safeplant-web-backend into develop | - | 2026-11-14 |
+| Macallys/safeplant-web-client | main | [https://github.com/Macallys/safeplant-web-client/commit/026178abb556d020949a6f9caeb809e2a4156261](https://github.com/Macallys/safeplant-web-client/commit/026178abb556d020949a6f9caeb809e2a4156261) | Route SafePlant web API requests to Azure | - | 2026-11-14 |
+| Macallys/safeplant-web-client | main | [https://github.com/Macallys/safeplant-web-client/commit/993cac103ea6b840918a73beeb02faee1a44f60c](https://github.com/Macallys/safeplant-web-client/commit/993cac103ea6b840918a73beeb02faee1a44f60c) | Keep API requests out of the SPA fallback | - | 2026-11-14 |
+| Macallys/App-Movil | main | [https://github.com/Macallys/App-Movil/commit/10b9f6a77fd383b4663e85be1babac7066082d28](https://github.com/Macallys/App-Movil/commit/10b9f6a77fd383b4663e85be1babac7066082d28) | Add Android APK build and release workflow | - | 2026-11-14 |
+| Macallys/landing-page | main | [https://github.com/Macallys/landing-page/commit/c9332796dbb9c8dbe018afb30c25e7bddb1118da](https://github.com/Macallys/landing-page/commit/c9332796dbb9c8dbe018afb30c25e7bddb1118da) | Add files via upload | - | 2026-11-14 |
+| Macallys/landing-page | main | [https://github.com/Macallys/landing-page/commit/815789010d49877749747ce4e1bbd434c4aa8080](https://github.com/Macallys/landing-page/commit/815789010d49877749747ce4e1bbd434c4aa8080) | Add files via upload | - | 2026-11-14 |
 
-**Repositorio `safeplant-web-client`**
+**Repositorio del informe (Reporte)**
 
-| Repo | Branch | Commit | Message | Co-authored-by | Date |
-| --- | --- | --- | --- | --- | --- |
-| Macallys/safeplant-web-client | [branch] | [sha](https://github.com/Macallys/safeplant-web-client/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/c67a43188f3e113c909577adc34cb206c8ba68b8](https://github.com/Macallys/Report/commit/c67a43188f3e113c909577adc34cb206c8ba68b8) | docs : Sprint 2 | - | 2026-11-27 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/0757a32089710d30b6979f60ae86279f9334adcc](https://github.com/Macallys/Report/commit/0757a32089710d30b6979f60ae86279f9334adcc) | docs: Implement code changes to enhance functionality and improve performance | - | 2026-11-29 |
 
-**Repositorio `App-Movil`**
 
-| Repo | Branch | Commit | Message | Co-authored-by | Date |
-| --- | --- | --- | --- | --- | --- |
-| Macallys/App-Movil | [branch] | [sha](https://github.com/Macallys/App-Movil/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+**Trazabilidad por User Story**
 
-**Repositorio `Report`**
-
-| Repo | Branch | Commit | Message | Co-authored-by | Date |
-| --- | --- | --- | --- | --- | --- |
-| Macallys/Report | [branch] | [sha](https://github.com/Macallys/Report/commit/sha) | [mensaje] | - | [AAAA-MM-DD] |
+| User Story | Tarea | Commits | Estado |
+| :--- | :--- | :--- | :---: |
+| US06 Navigate to the operations mobile app | T58, T59 | `c933279`, `8157890` | Done |
+| US09 Navigate to the governance and metrics web application | T60, T61 | `c933279`, `8157890` | Done |
+| US29 Automatic air extractor activation for CO₂ | T78 | `266ab76` | Done |
+| US30 Preventive siren activation for hazardous exposure | T80 | `266ab76` | Done |
+| US31 Deploy acoustic barriers for noise exposure | T82 | `266ab76` | Done |
+| US34 Physical alarm notification to the exposed operator | T86 | `266ab76` | Done |
+| TS10 API endpoint for remote actuator override | T98, T99 | `6f3b5f1` | Done |
+| TS17 Threshold and configuration sync to the Gateway | T112, T113 | `3721503`, `266ab76` | Done |
+| TS19 ESP32 heartbeat and disconnect detection | T116 | `266ab76` | Done |
+| — Despliegue del Sprint 3 | T127 | `10b9f6a`, `026178a`, `993cac1` | Done |
+| — Documentación del informe | T128 | `1e5a6b0`, `c67a431`, `0757a32` | Done |
 
 ![Development Evidence — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-development.png)
 
@@ -9885,43 +9899,43 @@ La aplicación móvil arranca en una pantalla de inicio que restaura la sesión 
 
 Mobile: inicio de sesión
 
-![Mobile: inicio de sesión](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_signin.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_signin.jpeg" alt="Mobile: inicio de sesión" width="320"></p>
 
 Mobile: recuperación y restablecimiento de credenciales
 
-![Mobile: recuperación y restablecimiento de credenciales](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_recovery.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_recovery.jpeg" alt="Mobile: recuperación y restablecimiento de credenciales" width="320"></p>
 
 Mobile: panel de seguridad con el estado operativo de las áreas
 
-![Mobile: panel de seguridad con el estado operativo de las áreas](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_home.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_home.jpeg" alt="Mobile: panel de seguridad con el estado operativo de las áreas" width="320"></p>
 
 Mobile: detalle del área con su última telemetría
 
-![Mobile: detalle del área con su última telemetría](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_area_detail.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_area_detail.jpeg" alt="Mobile: detalle del área con su última telemetría" width="320"></p>
 
 Mobile: alertas activas
 
-![Mobile: alertas activas](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_alerts.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_alerts.jpeg" alt="Mobile: alertas activas" width="320"></p>
 
 Mobile: historial corto de exposiciones
 
-![Mobile: historial corto de exposiciones](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_exposures.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_exposures.jpeg" alt="Mobile: historial corto de exposiciones" width="320"></p>
 
 Mobile: override manual de actuadores
 
-![Mobile: override manual de actuadores](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_override.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_override.jpeg" alt="Mobile: override manual de actuadores" width="320"></p>
 
 Mobile: configuración de planta y alta de áreas
 
-![Mobile: configuración de planta y alta de áreas](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_setup.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_setup.jpeg" alt="Mobile: configuración de planta y alta de áreas" width="320"></p>
 
 Mobile: configuración de umbrales
 
-![Mobile: configuración de umbrales](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_thresholds.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_thresholds.jpeg" alt="Mobile: configuración de umbrales" width="320"></p>
 
 Mobile: registro e inventario de dispositivos
 
-![Mobile: registro e inventario de dispositivos](../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_devices.jpeg)
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_devices.jpeg" alt="Mobile: registro e inventario de dispositivos" width="320"></p>
 
 IoT: artefacto físico de área industrial
 
@@ -9963,31 +9977,152 @@ La demostración en video del artefacto muestra el área de maqueta, los sensore
 <a id="s-6-2-3-7"></a>
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
-Durante el Sprint 3 se [completar: OpenAPI/Swagger, endpoints nuevos o actualizados].
+Durante el Sprint 3 se mantuvo la documentación de los Web Services de SafePlant mediante OpenAPI y Swagger UI. Esta documentación permite visualizar los endpoints de los bounded contexts Plant Monitoring, Safety and Actuation y Device and Edge Management, incluyendo sus métodos HTTP, rutas, parámetros, cuerpos de solicitud, códigos de respuesta y ejemplos de ejecución. Los servicios se validaron nuevamente en el entorno desplegado: el backend Cloud.Api se encuentra alojado en Azure App Service (wa-safeplant-cloudbackend-prod) y utiliza TimescaleDB sobre PostgreSQL para el registro en la nube, además del entorno local con Docker Compose (TimescaleDB, Eclipse Mosquitto, Cloud.Api y Plant.Host).
 
-**URL Swagger / OpenAPI:** [https://...](https://...)
+La documentación generada permite comprobar que los endpoints de SafePlant se encuentran disponibles y organizados por módulos funcionales. Entre ellos se incluyen los servicios de áreas y umbrales de CO₂ y ruido, telemetría y dashboard, estado operativo, alertas, exposiciones, acciones de actuadores, override remoto y credenciales de dispositivos. Al cierre del sprint, desde Swagger UI se realizaron pruebas sobre las rutas expuestas, verificando la disponibilidad del API, el uso de autenticación mediante JWT en /api/v1, la clave de planta X-Plant-Key en /internal/v1 y la persistencia de información en la base desplegada. Los errores conservan el formato uniforme del Sprint 1.
 
-![Services Documentation — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-services-docs.png)
+URL de Swagger UI desplegado: [https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html](https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html)
+
+URL de documentación OpenAPI: [https://wa-safeplant-cloudbackend-prod.azurewebsites.net/openapi/v1.json](https://wa-safeplant-cloudbackend-prod.azurewebsites.net/openapi/v1.json)
+
+Repositorio de Web Services: [https://github.com/Macallys/safeplant-web-backend](https://github.com/Macallys/safeplant-web-backend)
+
+Roles: S = Supervisor desde el canal móvil; M = Plant Manager desde el canal web.
+
+| Endpoint | Verbo HTTP | Sintaxis de llamada | Parámetros | Response | Commit |
+| :--- | :---: | :--- | :--- | :--- | :---: |
+| Create area (S) | POST | `/api/v1/areas` | Header `Authorization`; Body JSON: `name`, `location` | `201 Created` con `id`, `name`, `location`. `422` `invalid_area`; `409` `area_name_duplicate`. | `616b0e0` |
+| Update area (S) | PUT | `/api/v1/areas/{areaId}` | Header `Authorization`; path `areaId`; Body JSON: `name`, `location` | `200 OK` con `id`, `name`, `location`. `404` `area_not_found`; `422` `invalid_area`; `409` `area_name_duplicate`. | `616b0e0` |
+| Set thresholds (S, M) | PUT | `/api/v1/areas/{areaId}/thresholds` | Header `Authorization`; path `areaId`; Body JSON: `co2LimitPpm` (entero, 1 a 50 000), `noiseLimitDb` (entero, 1 a 140) | `200 OK` con `areaId`, `co2LimitPpm`, `noiseLimitDb`. `404` `area_not_found`; `422` `co2_limit_out_of_range` o `noise_limit_out_of_range`. | `698f09a` |
+| Associate device to area (S) | POST | `/api/v1/areas/{areaId}/devices` | Header `Authorization`; path `areaId`; Body JSON: `deviceId`, `kind` | `201 Created` con `id`, `areaId`, `deviceId`, `kind`. `404` `area_not_found`; `422` `invalid_device`. | `2d2b742` |
+| Area setup | GET | `/api/v1/areas/{areaId}/setup` | Header `Authorization`; path `areaId` | `200 OK` con `id`, `name`, `location`, `co2LimitPpm`, `noiseLimitDb` y `devices`. `404` `area_not_found`. | `2d2b742` |
+| Latest telemetry by area (S) | GET | `/api/v1/areas/{areaId}/telemetry/latest` | Header `Authorization`; path `areaId` | `200 OK` con `areaId` y las últimas lecturas `carbonDioxide`, `noise` y `presence`. `404` `area_not_found`. | `12e9f14` |
+| Metrics dashboard (M) | GET | `/api/v1/metrics/dashboard` | Header `Authorization` | `200 OK` con `items`: por área, `areaId`, `name`, `co2Ppm`, `noiseDb`, `presenceState`, `severity`, `alertActive`, `highlighted`, `co2LimitPpm`, `noiseLimitDb`. | `12e9f14` |
+| Area history (M) | GET | `/api/v1/areas/{areaId}/history` | Header `Authorization`; path `areaId`; query `from`, `to` (fechas ISO 8601) | `200 OK` con `carbonDioxideReadings`, `noiseReadings`, `presenceChanges`, `alerts` y `actions`. `422` `invalid_period` si `from` no es anterior a `to` o el rango supera 31 días; `404` `area_not_found`. | `12e9f14` |
+| Operational status (S, M) | GET | `/api/v1/areas/operational-status` | Header `Authorization` | `200 OK` con `items`: `areaId`, `name`, `co2Ppm`, `noiseDb`, `presenceState`, `severity`, `alertActive`, `highlighted` y `actuators`. | `0250c31` |
+| Operational status by area (S, M) | GET | `/api/v1/areas/{areaId}/operational-status` | Header `Authorization`; path `areaId` | `200 OK` con el estado del área. `404` `area_not_found`. | `0250c31` |
+| Active alerts (S, M) | GET | `/api/v1/alerts/active` | Header `Authorization` | `200 OK` con `items`: `id`, `areaId`, `raisedAt`, `withdrawnAt`. | `5856652` |
+| Area exposures (S, M) | GET | `/api/v1/areas/{areaId}/exposures` | Header `Authorization`; path `areaId` | `200 OK` con `items` de alerta. `404` `area_not_found`. | `5856652` |
+| Actuator actions (S, M) | GET | `/api/v1/areas/{areaId}/actuator-actions` | Header `Authorization`; path `areaId` | `200 OK` con `items`: `id`, `areaId`, `type`, `succeeded`, `recordedAt`. `404` `area_not_found`. | `5856652` |
+| Actuator override (S) | POST | `/api/v1/areas/{areaId}/actuators/override` | Header `Authorization`; path `areaId`; Body JSON: `actuatorType` y `runState` (`Extractor` o `Siren` con `On` u `Off`; `Barrier` con `Deployed` o `Retracted`) | `400` `invalid_action`; `404` `area_not_found`; `503` `edge_unreachable` si la planta no acepta la orden. Defecto: el endpoint devuelve `503` también cuando la planta responde `204`. | `5856652`, `b17cf98` |
+| Issue device credential (S) | POST | `/api/v1/devices` | Header `Authorization`; Body JSON: `deviceId`, `areaId`, `kind` | `201 Created` con `deviceId`, `issuedAt`, `expiresAt`, `secret` (se entrega una sola vez). `409` `device_already_exists`; `422` `invalid_device`. | `2d2b742` |
+| List devices (S) | GET | `/api/v1/devices` | Header `Authorization` | `200 OK` con `items`: `deviceId`, `areaId`, `kind`, `issuedAt`, `expiresAt`, `revokedAt`, `lastSeenAt`. | `2d2b742` |
+| Revoke device (S) | POST | `/api/v1/devices/{deviceId}/revoke` | Header `Authorization`; path `deviceId` | `200 OK` con `deviceId` y `revokedAt`. `404` `device_not_found`. | `2d2b742` |
+| Ingest telemetry (interno) | POST | `/internal/v1/telemetry` | Header `X-Plant-Key`; Body JSON: `deviceId`, `secret`, `measure` (`carbonDioxide`, `noise` o `presence`), `ppm`, `db`, `state`, `recordedAt` | `204 No Content`. `422` `invalid_reading`; `403` `credential_revoked` o `credential_expired`. | `2d2b742`, `b17cf98` |
+| Plant sheet (interno) | GET | `/internal/v1/plant-sheet` | Header `X-Plant-Key` | `200 OK` con áreas, umbrales, dispositivos y credenciales que la planta replica. | `2d2b742` |
+| Safety sync (interno) | PUT | `/internal/v1/safety` | Header `X-Plant-Key` | `204 No Content` cuando la planta sincroniza sus registros de seguridad. `422` `invalid_safety`. | `e8ef621`, `b17cf98` |
+| Plant override (interno, `Plant.Host`) | POST | `/internal/v1/overrides` | Header `X-Plant-Key`; Body JSON: `areaId`, `actuatorType`, `runState` | `204 No Content` cuando la planta acepta la orden. | `b17cf98` |
+
+
+Documentación OpenAPI de los servicios de SafePlant:
+
+![Documentación OpenAPI (Swagger) de Cloud.Api — contextos de SafePlant](../assets/06-capitulo-vi/sprints/sprint-2-services-docs.png)
+
+![Documentación OpenAPI (Swagger) de Cloud.Api — áreas, telemetría, alertas y dispositivos](../assets/06-capitulo-vi/sprints/sprint-2-services-docs-2.png)
+
 
 <a id="s-6-2-3-8"></a>
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
-En el Sprint 3 se desplegaron / actualizaron los siguientes componentes:
+El despliegue en producción del backend se hace con un workflow de GitHub Actions que se dispara con cada push a main. La aplicación web App Service wa-safeplant-cloudbackend-prod corre en Azure (East US) sobre el plan asp-safeplant-lab-eus. En el entorno local, Docker Compose levanta los cuatro servicios del flujo completo. La aplicación móvil se construye y publica con el workflow build-apk.yml de App-Movil: en cada push a main se ejecutan las pruebas Flutter, se genera el APK release apuntando a Cloud.Api y se publica el release SafePlant Mobile v0.1.0 con el artefacto app-release.apk. En este sprint se ajustó además la configuración de Vercel de la aplicación web para enrutar sus llamadas a Cloud.Api, y la landing page en GitHub Pages se actualizó para enlazar a las aplicaciones publicadas.
 
-| Componente | Plataforma | URL / artefacto | Estado |
-| --- | --- | --- | --- |
-| Backend Cloud.Api | Azure App Service | [https://...](https://...) | [completar] |
-| Aplicación web | Vercel | [https://...](https://...) | [completar] |
-| Landing page | GitHub Pages | [https://...](https://...) | [completar] |
-| Aplicación móvil | GitHub Releases (APK) | [https://...](https://...) | [completar] |
-| Entorno local | Docker Compose | [compose / captura] | [completar] |
+| Producto | Repositorio | Plataforma | URL / ubicación | Mecanismo |
+| :--- | :--- | :--- | :--- | :--- |
+| Backend (Cloud API) | `safeplant-web-backend` | Azure App Service (`wa-safeplant-cloudbackend-prod`) | [https://wa-safeplant-cloudbackend-prod.azurewebsites.net](https://wa-safeplant-cloudbackend-prod.azurewebsites.net) | Workflow de GitHub Actions en cada push a `main` |
+| Host de planta (Plant.Host) | `safeplant-web-backend` | Docker Compose (local) | `compose.yaml` | `docker compose up` |
+| Aplicación web | `safeplant-web-client` | Vercel | [https://safeplant-web-client.vercel.app](https://safeplant-web-client.vercel.app) | Despliegue automático en cada push |
+| Landing page | `landing-page` | GitHub Pages | [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/) | Publicación desde la rama `main` |
+| Aplicación móvil | `App-Movil` | APK Android (`SafePlant Mobile v0.1.0`) | [https://github.com/Macallys/App-Movil/releases/tag/v0.1.0](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) | GitHub Actions (`build-apk.yml`) en push a `main` + Release |
+| Nodo IoT (ESP32 físico) y puente USB ⇄ MQTT | `embedded-application` | ESP32 Dev Module conectado por USB a la laptop de planta + Docker Compose local (Mosquitto y Plant.Host hacia Cloud.Api en Azure) | [https://github.com/Macallys/embedded-application](https://github.com/Macallys/embedded-application) | Carga de `SafePlant_real.ino` con Arduino IDE y arranque con `iniciar.ps1` |
+| Nodo IoT (simulación) | — | Simulador Wokwi (sección 5.6) | [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929) | Ejecución en el simulador |
 
-![Deployment Evidence — Sprint 3](../assets/06-capitulo-vi/sprints/sprint-3-deployment.png)
+![Despliegue y entorno local de SafePlant](../assets/06-capitulo-vi/sprints/deploy-sprint2.png)
+
+Configuración del workflow de build y release del APK
+
+Para automatizar el despliegue móvil, se configuró el workflow Build and Release APK dentro del repositorio App-Movil de la organización Macallys. Este flujo se ejecuta ante cambios en la rama main o de forma manual mediante workflow_dispatch. La configuración prepara el entorno con Java 17 y Flutter 3.47.5, instala dependencias con flutter pub get, ejecuta la suite de pruebas, genera el APK en modo release con dart-define API_BASE_URL apuntando a Cloud.Api en Azure y publica el artefacto en GitHub Releases.
+
+La imagen evidencia la definición del archivo build-apk.yml, donde se especifican el checkout del código, la instalación de Flutter, la ejecución de flutter test, la construcción del APK mediante flutter build apk --release y la carga del archivo app-release.apk como artefacto safeplant-android-release.
+
+![Workflow build-apk.yml — Build and Release APK](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-workflow.png)
+
+Ejecución del workflow en GitHub Actions
+
+Una vez configurado el flujo, se ejecutó el workflow desde GitHub Actions para validar que el pipeline de construcción y publicación pudiera completarse correctamente desde el repositorio móvil. Esta ejecución permite comprobar que el despliegue no depende de acciones manuales locales y que el APK puede generarse en un entorno controlado.
+
+La imagen muestra el inicio del check asociado al workflow Build and Release APK, confirmando que GitHub detectó la ejecución del proceso de despliegue móvil sobre el commit 10b9f6a de la rama main.
+
+![GitHub Actions — ejecución del workflow de APK](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-actions-running.png)
+
+Durante la ejecución se observa la preparación del entorno, la descarga de Flutter, la instalación de dependencias del proyecto y el avance del job de build. Esto evidencia que la aplicación móvil del Supervisor de Seguridad fue construida dentro de GitHub Actions y no únicamente desde un entorno local de desarrollo.
+
+Validación del build del APK
+
+Finalizada la ejecución, GitHub Actions reportó el estado exitoso del job de construcción. Esta validación confirma que el código fuente de la aplicación móvil compila correctamente y que el workflow puede generar el artefacto de despliegue esperado.
+
+La imagen evidencia que el workflow build-apk.yml terminó con estado Success (6 m 17 s), después de ejecutar el job de build. Con ello se valida que el proceso automatizado queda disponible para futuras versiones de SafePlant Mobile y que el artefacto safeplant-android-release (51.1 MB) quedó disponible para descarga.
+
+![GitHub Actions — workflow exitoso y artefacto safeplant-android-release](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-actions-success.png)
+
+Publicación del APK en GitHub Releases
+
+Como resultado del workflow, se generó una release del proyecto móvil con el APK listo para descarga. Esta publicación permite distribuir la aplicación Android del Supervisor y contar con una versión identificable para revisión, instalación y pruebas académicas.
+
+La evidencia muestra la release SafePlant Mobile v0.1.0 marcada como Latest, junto con el archivo app-release.apk como asset descargable. De esta manera, la aplicación móvil cuenta con una versión identificable y descargable, que es también el destino del botón App móvil de la landing page.
+
+Página de releases del APK: [https://github.com/Macallys/App-Movil/releases](https://github.com/Macallys/App-Movil/releases)
+
+![GitHub Release — SafePlant Mobile v0.1.0 con app-release.apk](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-release.png)
+
+Backend - Azure App Service en ejecución
+
+El backend Cloud.Api permanece desplegado en Azure App Service. El plan asp-safeplant-lab-eus (Linux, East US, B1) sostiene la aplicación web wa-safeplant-cloudbackend-prod, cuyo estado en el portal aparece como En ejecución y cuyo último despliegue figura como Correcto. Las métricas de CPU, memoria y datos de entrada confirman que el servicio está activo y recibe tráfico.
+
+![Azure App Service Plan asp-safeplant-lab-eus](../assets/06-capitulo-vi/sprints/deploy-sprint2-azure-plan.png)
+
+![Azure Web App wa-safeplant-cloudbackend-prod en ejecución](../assets/06-capitulo-vi/sprints/deploy-sprint2-azure-backend.png)
+
+Aplicación web - enrutamiento de la API en Vercel
+
+La aplicación web del Encargado de Planta se despliega automáticamente en Vercel con cada push a `main`. En este sprint se agregó el archivo `vercel.json` para que el navegador llame a la API sobre el mismo dominio de la aplicación. Vercel reenvía las rutas `/api/v1/*` a Cloud.Api en Azure y entrega `index.html` en el resto de rutas de la SPA, excluyendo las de la API. Por eso `apiBaseUrl` en `src/environments/environment.ts` quedó vacío y las solicitudes salen con rutas relativas.
+
+```json
+{
+  "rewrites": [
+    {
+      "source": "/api/v1/:path*",
+      "destination": "https://wa-safeplant-cloudbackend-prod.azurewebsites.net/api/v1/:path*"
+    },
+    {
+      "source": "/((?!api/|.*\\.).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
+```
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- |
+| Macallys/safeplant-web-client | main | [026178a](https://github.com/Macallys/safeplant-web-client/commit/026178abb556d020949a6f9caeb809e2a4156261) | Route SafePlant web API requests to Azure | 2026-11-14 |
+| Macallys/safeplant-web-client | main | [993cac1](https://github.com/Macallys/safeplant-web-client/commit/993cac103ea6b840918a73beeb02faee1a44f60c) | Keep API requests out of the SPA fallback | 2026-11-14 |
+
+URL de la aplicación web: [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn)
+
+Landing page — publicación en GitHub Pages
+
+La landing page se publica en GitHub Pages desde la rama `main` del repositorio `landing-page`. En este sprint se actualizó `index.html` para reemplazar los accesos que apuntaban a `app.safeplant.io`, un dominio que no resolvía. El botón App móvil descarga ahora el APK de la release `v0.1.0`, y los botones App web y Conocer el sistema llevan al inicio de sesión de la aplicación web en Vercel. GitHub Pages publica el cambio automáticamente después de cada push a `main`.
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- |
+| Macallys/landing-page | main | [c933279](https://github.com/Macallys/landing-page/commit/c9332796dbb9c8dbe018afb30c25e7bddb1118da) | Add files via upload | 2026-11-14 |
+| Macallys/landing-page | main | [8157890](https://github.com/Macallys/landing-page/commit/815789010d49877749747ce4e1bbd434c4aa8080) | Add files via upload | 2026-11-14 |
+
+URL de la landing page: [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/)
 
 <a id="s-6-2-3-9"></a>
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
-La colaboración del Sprint 3 se midió sobre los repositorios de la organización con commits desde [AAAA-MM-DD]. Cada integrante asumió un frente de producto y un bloque del informe.
+La colaboración del Sprint 3 se midió sobre los repositorios de la organización con commits desde el 14 de noviembre de 2026, fecha de cierre del Sprint 2. Cada integrante asumió un frente de producto y un bloque del informe.
 
 <table>
   <thead>
@@ -9999,35 +10134,53 @@ La colaboración del Sprint 3 se midió sobre los repositorios de la organizaci�
   <tbody>
     <tr>
       <td align="left">Solano Armas, Angelo Héctor</td>
-      <td align="left">[Completar actividad y secciones del informe 6.2.3.x]</td>
+      <td align="left">Encargado de la aplicación móvil del Supervisor de Seguridad. Implementó el monitoreo de CO₂ por área, el listado de áreas por estado ambiental, el detalle de la alerta correlacionada, la confirmación de cambios de configuración y la suscripción a alertas en tiempo real, además de la degradación controlada ante pérdida de conexión. Probó la compatibilidad del APK en Android e iOS y el override desde el APK, y automatizó la compilación y publicación del APK. En el backend aportó las pruebas unitarias de dominio y de aplicación, la validación del esquema de telemetría y la consulta de auditoría; en la aplicación web, el enrutamiento de la API en Vercel; y en el nodo, el servomotor de las mamparas. En el informe se encargó de 6.2.3.4 Development Evidence y 6.2.3.5 Testing Suite Evidence.</td>
     </tr>
     <tr>
       <td align="left">Gordillo Ramos, Santiago Alonso</td>
-      <td align="left">[Completar]</td>
+      <td align="left">Encargado de la consolidación del informe y del diseño visual de la app móvil. Integró la rama <code>diseno/ui-movil</code> a <code>main</code>, implementó el monitoreo de ruido, la severidad de exposición por área y el estado del actuador tras el override en la app, y publicó en la landing la corrección de los accesos a las aplicaciones. En el backend aportó el rate limiting, la ingestión por lotes, la validación en Plant.Host, la detección de desconexión de dispositivos y el monitoreo de disponibilidad en Azure. Ejecutó las pruebas de alarma y de tiempo de respuesta en Wokwi. En el informe se encargó de 6.2.3.9 Team Collaboration Insights y del Registro de Versiones.</td>
     </tr>
     <tr>
       <td align="left">Baldeon Vivar, Santiago Armando</td>
-      <td align="left">[Completar]</td>
+      <td align="left">Encargado del componente IoT y de la validación. Implementó en el nodo ESP32 la alarma del área y, en Plant.Host, la regla de despliegue de mamparas y la medición del tiempo de respuesta local. En el backend aportó la ingestión idempotente, los health checks, la publicación de firmware para OTA y las pruebas del override, de corte de conexión y de ráfagas de solicitudes. Completó el envío del formulario de contacto y el destino del acceso a la app móvil en la landing, y el indicador de presencia y la configuración aplicada en la app. En el informe se encargó de 6.3 Validation Interviews y del cierre de conclusiones y anexos.</td>
     </tr>
     <tr>
       <td align="left">Iglesias Pérez, Sergio Sebastián</td>
-      <td align="left">[Completar]</td>
+      <td align="left">Encargado del backend y del despliegue. Implementó en Cloud.Api y Plant.Host la presencia en la última telemetría, la severidad de exposición, las reglas del extractor y la sirena, la cola de sincronización hacia la nube con envío por lotes, el circuit breaker y la verificación de salud antes de sincronizar. Corrigió la respuesta del override remoto, habilitó TLS en el broker y HTTPS en la API, agregó la auditoría de solicitudes, la sincronización de configuración hacia la planta y el canal de alertas en tiempo real, y documentó los diagramas de clases de los bounded contexts. En el informe aportó a 6.2.3.7 Services Documentation Evidence y 6.2.3.8 Software Deployment Evidence.</td>
     </tr>
     <tr>
       <td align="left">Sanchez Gonzales, Gabriel</td>
-      <td align="left">[Completar]</td>
+      <td align="left">Encargado de la aplicación web, la landing page y el firmware del nodo. Creó el repositorio <code>embedded-application</code> con el firmware v2 del ESP32, el puente USB ⇄ MQTT, el entorno Docker de Mosquitto y Plant.Host y el registro de pruebas. En el nodo implementó el control del extractor con umbrales remotos, la alarma de evacuación, el enlace de vida con el puente y la actualización OTA, y configuró las credenciales por dispositivo en el broker. Implementó el formulario de contacto y el destino del acceso a la aplicación web en la landing, la compatibilidad de la web en navegadores actuales y los gráficos de tendencia de CO₂ y ruido. En el backend aportó la clasificación del estado ambiental, la alerta correlacionada de presencia y CO₂, los reintentos con backoff, la sincronización periódica de configuración y las pruebas de lecturas duplicadas. En el informe se encargó de 6.2.3.1 Sprint Planning 3, 6.2.3.2 Aspect Leaders and Collaborators, 6.2.3.3 Sprint Backlog 3 y 6.2.3.6 Execution Evidence.</td>
     </tr>
   </tbody>
 </table>
 
-Las cifras de commits son reproducibles con `git shortlog -sn --since="AAAA-MM-DD" --all`.
+Las cifras de commits son reproducibles con `git shortlog -sn --since="2026-11-14" --all` en cada repositorio. Las gráficas de contribuidores de GitHub que siguen a la tabla abarcan los últimos tres meses, por lo que incluyen también commits de los sprints anteriores.
 
-| Integrante | `Report` | `landing-page` | `safeplant-web-client` | `safeplant-web-backend` | `App-Movil` | Total |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Integrante] | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **0** | **0** | **0** | **0** | **0** | **0** |
+| Integrante | `Report` | `landing-page` | `safeplant-web-client` | `safeplant-web-backend` | `App-Movil` | `embedded-application` | Total |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Solano Armas, Angelo Héctor | 14 | 0 | 2 | 1 | 1 | 0 | 18 |
+| Gordillo Ramos, Santiago Alonso | 4 | 2 | 0 | 0 | 0 | 0 | 6 |
+| Iglesias Pérez, Sergio Sebastián | 2 | 0 | 0 | 2 | 0 | 0 | 4 |
+| Sanchez Gonzales, Gabriel | 2 | 0 | 0 | 0 | 0 | 1 | 3 |
+| Baldeon Vivar, Santiago Armando | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
+| **Total** | **24** | **2** | **2** | **3** | **1** | **1** | **33** |
 
-![Team Collaboration Insights — Sprint 3](../assets/06-capitulo-vi/sprints/teamcollab-sprint3.png)
+**Repositorio App-Movil**
+
+![Team Collaboration Insights — App-Movil](../assets/06-capitulo-vi/sprints/teamcollab-sprint3-app-movil.png)
+
+**Repositorio safeplant-web-client**
+
+![Team Collaboration Insights — safeplant-web-client](../assets/06-capitulo-vi/sprints/teamcollab-sprint3-web-client.png)
+
+**Repositorio safeplant-web-backend**
+
+![Team Collaboration Insights — safeplant-web-backend](../assets/06-capitulo-vi/sprints/teamcollab-sprint3-backend.png)
+
+**Repositorio landing-page**
+
+![Team Collaboration Insights — landing-page](../assets/06-capitulo-vi/sprints/teamcollab-sprint3-landing.png)
 
 <a id="s-6-3"></a>
 ## 6.3. Validation Interviews
@@ -10394,8 +10547,8 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 | Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web | [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
 | Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2) | [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
 | SafePlant Prototipo | Demostración del artefacto IoT físico (área de maqueta, sensores, actuador y nodo) | [https://www.youtube.com/watch?v=FqdvoVivrnM](https://www.youtube.com/watch?v=FqdvoVivrnM) |
-| Explicación del prototipo móvil (Figma) | Recorrido del prototipo del Supervisor | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jVhkvW) |
-| Explicación del prototipo web (Figma) | Recorrido del prototipo del Encargado de Planta | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&e=QlFb91) |
+| Explicación del prototipo móvil (Figma) | Recorrido del prototipo del Supervisor | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW) |
+| Explicación del prototipo web (Figma) | Recorrido del prototipo del Encargado de Planta | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91) |
 
 <a id="s-anexo-repositorios"></a>
 ## Repositorios y artefactos
@@ -10408,13 +10561,18 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 | Backend Cloud.Api / Plant.Host | [https://github.com/Macallys/safeplant-web-backend](https://github.com/Macallys/safeplant-web-backend) |
 | Backend desplegado (Azure App Service) | [https://wa-safeplant-cloudbackend-prod.azurewebsites.net](https://wa-safeplant-cloudbackend-prod.azurewebsites.net) |
 | Swagger UI / OpenAPI | [https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html](https://wa-safeplant-cloudbackend-prod.azurewebsites.net/swagger/index.html) |
+| Especificación OpenAPI (JSON) | [https://wa-safeplant-cloudbackend-prod.azurewebsites.net/openapi/v1.json](https://wa-safeplant-cloudbackend-prod.azurewebsites.net/openapi/v1.json) |
 | Aplicación web (código) | [https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client) |
 | Aplicación web desplegada (Vercel) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
 | Aplicación móvil (código) | [https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil) |
 | APK / Release móvil (v0.1.0) | [https://github.com/Macallys/App-Movil/releases](https://github.com/Macallys/App-Movil/releases) |
+| Descarga directa del APK (app-release.apk) | [https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk) |
+| Firmware IoT y puente USB ⇄ MQTT (código) | [https://github.com/Macallys/embedded-application](https://github.com/Macallys/embedded-application) |
 | Big Picture EventStorming (Miro) | [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821) |
 | Design-Level EventStorming (Miro) | [https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ) |
 | Wireframes y prototipos (Figma) | [https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT](https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT) |
+| Prototipo móvil (Figma) | [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192) |
+| Prototipo web de escritorio (Figma) | [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071) |
 | Nodo IoT en Wokwi | [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929) |
 | Tablero Sprint Backlog 1 (Trello) | [https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1) |
 | Tablero Sprint Backlog 2 (Trello) | [https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2](https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2) |
@@ -10426,9 +10584,20 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 
 | Segmento | Entrevista | Entrevistado | URL (Microsoft Stream) |
 | --- | --- | --- | --- |
-| Supervisor de Seguridad | Entrevista 1 | Anyeli Vilcapaza | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R) |
-| Supervisor de Seguridad | Entrevista 2 | Diego Ruiz del Solar | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
-| Supervisor de Seguridad | Entrevista 3 | Mark Alex Esquivel Cabrera | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U) |
-| Encargado de Planta | Entrevista 1 | Fabrizio Buselleu | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f) |
-| Encargado de Planta | Entrevista 2 | Carlos Mendoza | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
-| Encargado de Planta | Entrevista 3 | Nathaly Solano Armas | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe) |
+| Supervisor de Seguridad | Entrevista 1 | Anyeli Vilcapaza | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?e=SBHV8R](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?e=SBHV8R) |
+| Supervisor de Seguridad | Entrevista 2 | Diego Ruiz del Solar | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL) |
+| Supervisor de Seguridad | Entrevista 3 | Mark Alex Esquivel Cabrera | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?e=h7Xg4U](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?e=h7Xg4U) |
+| Encargado de Planta | Entrevista 1 | Fabrizio Buselleu | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?e=9b1b0f](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?e=9b1b0f) |
+| Encargado de Planta | Entrevista 2 | Carlos Mendoza | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT) |
+| Encargado de Planta | Entrevista 3 | Nathaly Solano Armas | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?e=frhwHe](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?e=frhwHe) |
+
+**Entrevistas de validación (sección 6.3)**
+
+| Segmento | Entrevista | Entrevistado | URL |
+| --- | --- | --- | --- |
+| Supervisor de Seguridad | Entrevistado 1 | Carlos Mendoza | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
+| Supervisor de Seguridad | Entrevistado 2 | Andrea Vilcapaza | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
+| Supervisor de Seguridad | Entrevistado 3 | Roberto Salazar | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
+| Encargado de Planta | Entrevistado 4 | Celine Tapia | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
+| Encargado de Planta | Entrevistado 5 | Ariana Curipaco | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
+| Encargado de Planta | Entrevistado 6 | Roberto Salazar | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
