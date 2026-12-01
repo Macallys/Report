@@ -9099,7 +9099,7 @@ Los aspectos del Sprint 3 son los productos trabajados en la iteración: el back
 
 El objetivo del Sprint 3 fue completar las historias pendientes del Product Backlog y cerrar las que quedaron en To-Review en los sprints anteriores (US06, US09, US32 y TS10). El tablero se gestionó en Trello con los estados To-do, In-Process, To-Review y Done.
 
-**Tablero del Sprint 3:** [https://trello.com/...](https://trello.com/...)
+**Tablero del Sprint 3:** [Sprint Backlog 3](https://trello.com/b/5Sv7SPK4/sprint-backlog-3)
 
 ![Tablero del Sprint 3 en Trello: To-do, In-Process, To-Review y Done](../assets/06-capitulo-vi/sprints/sprint-3-trello.png)
 
