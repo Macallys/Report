@@ -9847,7 +9847,7 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left">Despliegue del Sprint 3</td>
       <td align="left">T127</td>
       <td align="left">Publicación de las versiones finales</td>
-      <td align="left">Publicar el APK <code>v0.2.0</code> en GitHub Releases y verificar los despliegues de Cloud.Api en Azure, la aplicación web en Vercel y la landing en GitHub Pages.</td>
+      <td align="left">Publicar el APK <code>v0.1.0</code> en GitHub Releases y verificar los despliegues de Cloud.Api en Azure, la aplicación web en Vercel y la landing en GitHub Pages.</td>
       <td align="left">2</td>
       <td align="left">Solano Armas, Angelo Héctor</td>
       <td align="left">Done</td>
@@ -10062,43 +10062,39 @@ Web: Control de Usuarios
 
 Mobile: aplicación del Supervisor de Seguridad
 
-La aplicación móvil arranca en una pantalla de inicio que restaura la sesión guardada. Desde el inicio de sesión el supervisor accede a dos módulos: Seguridad, con el panel de áreas, y Configuración de planta.
+La aplicación móvil arranca en una pantalla de inicio que restaura la sesión guardada. Desde el inicio de sesión el supervisor accede a dos módulos: Seguridad, con el panel de áreas, y Configuración de planta (inventario de dispositivos).
 
 Mobile: inicio de sesión
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_signin.jpeg" alt="Mobile: inicio de sesión" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_signin.png" alt="Mobile: inicio de sesión" width="320"></p>
 
-Mobile: recuperación y restablecimiento de credenciales
+Mobile: recuperación de acceso
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_recovery.jpeg" alt="Mobile: recuperación y restablecimiento de credenciales" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_recovery.png" alt="Mobile: recuperación de acceso" width="320"></p>
 
-Mobile: panel de seguridad con el estado operativo de las áreas
+Mobile: panel de seguridad — estado operativo
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_home.jpeg" alt="Mobile: panel de seguridad con el estado operativo de las áreas" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_home.png" alt="Mobile: panel de seguridad — estado operativo" width="320"></p>
 
-Mobile: detalle del área con su última telemetría
+Mobile: detalle del área — últimas lecturas
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_area_detail.jpeg" alt="Mobile: detalle del área con su última telemetría" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_area_detail.png" alt="Mobile: detalle del área — últimas lecturas" width="320"></p>
 
 Mobile: alertas activas
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_alerts.jpeg" alt="Mobile: alertas activas" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_alerts.png" alt="Mobile: alertas activas" width="320"></p>
 
 Mobile: historial corto de exposiciones
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_exposures.jpeg" alt="Mobile: historial corto de exposiciones" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_exposures.png" alt="Mobile: historial corto de exposiciones" width="320"></p>
 
 Mobile: override manual de actuadores
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_override.jpeg" alt="Mobile: override manual de actuadores" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_override.png" alt="Mobile: override manual de actuadores" width="320"></p>
 
-Mobile: configuración de planta y alta de áreas
+Mobile: inventario de dispositivos
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_setup.jpeg" alt="Mobile: configuración de planta y alta de áreas" width="320"></p>
-
-Mobile: registro e inventario de dispositivos
-
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_devices.jpeg" alt="Mobile: registro e inventario de dispositivos" width="320"></p>
+<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_devices.png" alt="Mobile: inventario de dispositivos" width="320"></p>
 
 IoT: artefacto físico de área industrial
 
@@ -10542,7 +10538,9 @@ De esta manera, ambos métodos permitirán establecer oportunidades de mejora pa
 
 El Video About-the-Product presenta SafePlant: el problema de exposición en planta, la propuesta IoT (sensores, actuadores y borde), y los canales del Supervisor (móvil) y del Encargado de Planta (web), cerrando con la marca SAFEPLANT y el lema «Plantas más inteligentes, equipos más seguros.»
 
-**URL del video:** [SafePlant_Video_About_The_Product.mp4](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing)
+**URL del video:** [https://www.youtube.com/watch?v=7QpfhmHRw2Y](https://www.youtube.com/watch?v=7QpfhmHRw2Y)
+
+**Drive (misma versión AV2):** [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing)
 
 ![Video About-the-Product — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-product.png)
 
@@ -10579,7 +10577,13 @@ El Video About-the-Product presenta SafePlant: el problema de exposición en pla
 
 11. Como undécima conclusión, el Sprint 2 cerró la ruta del dato y conectó los tres canales. Cloud.Api quedó en Azure con Plant Monitoring, Safety & Actuation y Device & Edge Management. Plant.Host recibe MQTT y persiste en planta. La web en Vercel dejó los mocks y consume la API. La app móvil del Supervisor se publicó como APK v0.1.0 y opera sesión, panel, alertas, exposiciones, override y setup contra esa misma API.
 
-12. Como duodécima conclusión, la evidencia de pruebas del Sprint 2 acompaña ese incremento. El backend sumó 44 Unit Tests en SafePlant.UnitTests. El frontend Angular pasó 64 casos con `ng test`. La app móvil Flutter pasó 296 casos. Esas suites y las capturas de ejecución y despliegue sostienen la revisión del sprint en el informe.
+12. Como duodécima conclusión, la evidencia de pruebas del Sprint 2 acompañó ese incremento. El backend sumó 44 Unit Tests; el frontend Angular, 64 casos; la app móvil Flutter, 296. Esas suites y las capturas de ejecución y despliegue sostuvieron la revisión de AV2.
+
+13. Como décima tercera conclusión, el Sprint 3 (TB2) cerró el tramo de operación completa documentado en 6.2.3. Se versionó el firmware en `embedded-application`, se endureció el backend (pruebas y diagramas de dominio), se enrutó la web hacia Cloud.Api en Vercel, se corrigieron los accesos de la landing y se sostuvo el APK v0.1.0 como release publicada. Las suites del Sprint 3 cerraron en verde: 48 pruebas de backend, 64 de frontend y 297 de móvil.
+
+14. Como décima cuarta conclusión, Lean UX del Capítulo I se contrastó con lo construido. El problem statement (exposición a CO₂ y ruido sin respuesta oportuna) quedó atendido con telemetría, umbrales por área y actuación local. Las assumptions sobre dos canales (supervisor en móvil, encargado en web) se mantuvieron en código y en pantallas. Las hypothesis de detección y mitigación automática se verificaron en el flujo MQTT → Plant.Host → Cloud.Api → web/móvil, con evidencia de ejecución y de despliegue.
+
+15. Como décima quinta conclusión, la validación del apartado 6.3 recogió guiones de supervisor y encargado sobre la app desplegada, más una evaluación heurística de Nielsen con hallazgos de severidad menor (alertas, interpretación de mediciones, confirmación de umbrales y filtros históricos). Eso no sustituye un piloto largo en planta real, pero sí deja insumos concretos para la siguiente iteración.
 
 <a id="s-recomendaciones"></a>
 ### Recomendaciones
@@ -10588,7 +10592,7 @@ El Video About-the-Product presenta SafePlant: el problema de exposición en pla
 
 2. Como segunda recomendación, probar el dispositivo físico en una sola área de alto riesgo, como soldadura o fundición, con quienes trabajan ahí. Conviene corregir firmware y umbrales ahí antes de escalar al resto de la planta.
 
-3. Como tercera recomendación, completar las entrevistas de validación del apartado 6.3 con supervisor y encargado por separado. Cada uno debe recorrer la pantalla que ya está en producción, no solo el prototipo del Capítulo V.
+3. Como tercera recomendación, contrastar en campo las fichas de 6.3 con supervisor y encargado reales, por separado, sobre la app ya publicada (móvil y web), registrando edad, distrito, captura, URL de Stream y duración de cada sesión.
 
 4. Como cuarta recomendación, poner en cada área un panel físico para reiniciar el equipo y manejar a mano el extractor, la sirena y la mampara cuando se cae la red. El override a distancia ya está en el celular del supervisor y se registra. En la web del encargado ese registro se consulta como evidencia.
 
@@ -10598,16 +10602,18 @@ El Video About-the-Product presenta SafePlant: el problema de exposición en pla
 
 7. Como séptima recomendación, recoger lo que pidieron en las entrevistas del Capítulo II. En el celular, que la alerta crítica se distinga de la informativa y que los umbrales se calibren por área en el piloto. En la web, retener mediciones, alertas, acciones, anulaciones y cambios de configuración al menos doce meses, con exportación a PDF para SUNAFIL.
 
-8. Como octava recomendación, mantener en el código la separación de canales que ya corre en Sprint 2. Umbrales, alta de dispositivos y override van en el celular del supervisor. Métricas, historial completo y gobernanza de cuentas van en la web del encargado.
+8. Como octava recomendación, mantener en el código la separación de canales que ya corre desde el Sprint 2. Umbrales, alta de dispositivos y override van en el celular del supervisor. Métricas, historial completo y gobernanza de cuentas van en la web del encargado.
 
-9. Como novena recomendación, para el Trabajo Final conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
+9. Como novena recomendación, en la siguiente iteración conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
 
 <a id="s-video-about-the-team"></a>
 ## Video About-the-Team
 
 El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al Sprint 2 de SafePlant (móvil, web, backend e IoT).
 
-**URL del video:** [SafePlant About the Team](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
+**URL del video:** [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU)
+
+**Drive (misma versión AV2):** [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
 
 ![Video About-the-Team — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-team.png)
 
@@ -10711,8 +10717,8 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 
 | Video | Descripción | URL |
 | --- | --- | --- |
-| Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web | [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
-| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2) | [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
+| Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web (misma versión AV2 → TB2) | [https://www.youtube.com/watch?v=7QpfhmHRw2Y](https://www.youtube.com/watch?v=7QpfhmHRw2Y) · [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
+| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2; misma versión AV2 → TB2) | [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU) · [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
 | SafePlant Prototipo | Demostración del artefacto IoT físico (área de maqueta, sensores, actuador y nodo) | [https://www.youtube.com/watch?v=FqdvoVivrnM](https://www.youtube.com/watch?v=FqdvoVivrnM) |
 | Explicación del prototipo móvil (Figma) | Recorrido del prototipo del Supervisor | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW) |
 | Explicación del prototipo web (Figma) | Recorrido del prototipo del Encargado de Planta | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91) |
@@ -10732,7 +10738,7 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 | Aplicación web (código) | [https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client) |
 | Aplicación web desplegada (Vercel) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
 | Aplicación móvil (código) | [https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil) |
-| APK / Release móvil (v0.1.0) | [https://github.com/Macallys/App-Movil/releases](https://github.com/Macallys/App-Movil/releases) |
+| APK / Release móvil publicada (v0.1.0) | [https://github.com/Macallys/App-Movil/releases/tag/v0.1.0](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) |
 | Descarga directa del APK (app-release.apk) | [https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk) |
 | Firmware IoT y puente USB ⇄ MQTT (código) | [https://github.com/Macallys/embedded-application](https://github.com/Macallys/embedded-application) |
 | Big Picture EventStorming (Miro) | [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821) |
@@ -10743,6 +10749,7 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 | Nodo IoT en Wokwi | [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929) |
 | Tablero Sprint Backlog 1 (Trello) | [https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1) |
 | Tablero Sprint Backlog 2 (Trello) | [https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2](https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2) |
+| Tablero Sprint Backlog 3 (Trello) | [https://trello.com/b/5Sv7SPK4/sprint-backlog-3](https://trello.com/b/5Sv7SPK4/sprint-backlog-3) |
 | Diagramas C4 (Structurizr DSL) | [`docs/diagrams/c4.dsl`](./diagrams/c4.dsl) |
 | Bounded Context Canvas (fichas por contexto) | [`docs/bounded-contexts/`](./bounded-contexts/README.md) |
 

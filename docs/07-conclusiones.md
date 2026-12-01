@@ -33,7 +33,13 @@
 
 11. Como undécima conclusión, el Sprint 2 cerró la ruta del dato y conectó los tres canales. Cloud.Api quedó en Azure con Plant Monitoring, Safety & Actuation y Device & Edge Management. Plant.Host recibe MQTT y persiste en planta. La web en Vercel dejó los mocks y consume la API. La app móvil del Supervisor se publicó como APK v0.1.0 y opera sesión, panel, alertas, exposiciones, override y setup contra esa misma API.
 
-12. Como duodécima conclusión, la evidencia de pruebas del Sprint 2 acompaña ese incremento. El backend sumó 44 Unit Tests en SafePlant.UnitTests. El frontend Angular pasó 64 casos con `ng test`. La app móvil Flutter pasó 296 casos. Esas suites y las capturas de ejecución y despliegue sostienen la revisión del sprint en el informe.
+12. Como duodécima conclusión, la evidencia de pruebas del Sprint 2 acompañó ese incremento. El backend sumó 44 Unit Tests; el frontend Angular, 64 casos; la app móvil Flutter, 296. Esas suites y las capturas de ejecución y despliegue sostuvieron la revisión de AV2.
+
+13. Como décima tercera conclusión, el Sprint 3 (TB2) cerró el tramo de operación completa documentado en 6.2.3. Se versionó el firmware en `embedded-application`, se endureció el backend (pruebas y diagramas de dominio), se enrutó la web hacia Cloud.Api en Vercel, se corrigieron los accesos de la landing y se sostuvo el APK v0.1.0 como release publicada. Las suites del Sprint 3 cerraron en verde: 48 pruebas de backend, 64 de frontend y 297 de móvil.
+
+14. Como décima cuarta conclusión, Lean UX del Capítulo I se contrastó con lo construido. El problem statement (exposición a CO₂ y ruido sin respuesta oportuna) quedó atendido con telemetría, umbrales por área y actuación local. Las assumptions sobre dos canales (supervisor en móvil, encargado en web) se mantuvieron en código y en pantallas. Las hypothesis de detección y mitigación automática se verificaron en el flujo MQTT → Plant.Host → Cloud.Api → web/móvil, con evidencia de ejecución y de despliegue.
+
+15. Como décima quinta conclusión, la validación del apartado 6.3 recogió guiones de supervisor y encargado sobre la app desplegada, más una evaluación heurística de Nielsen con hallazgos de severidad menor (alertas, interpretación de mediciones, confirmación de umbrales y filtros históricos). Eso no sustituye un piloto largo en planta real, pero sí deja insumos concretos para la siguiente iteración.
 
 <a id="s-recomendaciones"></a>
 ### Recomendaciones
@@ -42,7 +48,7 @@
 
 2. Como segunda recomendación, probar el dispositivo físico en una sola área de alto riesgo, como soldadura o fundición, con quienes trabajan ahí. Conviene corregir firmware y umbrales ahí antes de escalar al resto de la planta.
 
-3. Como tercera recomendación, completar las entrevistas de validación del apartado 6.3 con supervisor y encargado por separado. Cada uno debe recorrer la pantalla que ya está en producción, no solo el prototipo del Capítulo V.
+3. Como tercera recomendación, contrastar en campo las fichas de 6.3 con supervisor y encargado reales, por separado, sobre la app ya publicada (móvil y web), registrando edad, distrito, captura, URL de Stream y duración de cada sesión.
 
 4. Como cuarta recomendación, poner en cada área un panel físico para reiniciar el equipo y manejar a mano el extractor, la sirena y la mampara cuando se cae la red. El override a distancia ya está en el celular del supervisor y se registra. En la web del encargado ese registro se consulta como evidencia.
 
@@ -52,16 +58,18 @@
 
 7. Como séptima recomendación, recoger lo que pidieron en las entrevistas del Capítulo II. En el celular, que la alerta crítica se distinga de la informativa y que los umbrales se calibren por área en el piloto. En la web, retener mediciones, alertas, acciones, anulaciones y cambios de configuración al menos doce meses, con exportación a PDF para SUNAFIL.
 
-8. Como octava recomendación, mantener en el código la separación de canales que ya corre en Sprint 2. Umbrales, alta de dispositivos y override van en el celular del supervisor. Métricas, historial completo y gobernanza de cuentas van en la web del encargado.
+8. Como octava recomendación, mantener en el código la separación de canales que ya corre desde el Sprint 2. Umbrales, alta de dispositivos y override van en el celular del supervisor. Métricas, historial completo y gobernanza de cuentas van en la web del encargado.
 
-9. Como novena recomendación, para el Trabajo Final conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
+9. Como novena recomendación, en la siguiente iteración conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
 
 <a id="s-video-about-the-team"></a>
 ## Video About-the-Team
 
 El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al Sprint 2 de SafePlant (móvil, web, backend e IoT).
 
-**URL del video:** [SafePlant About the Team](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
+**URL del video:** [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU)
+
+**Drive (misma versión AV2):** [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
 
 ![Video About-the-Team — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-team.png)
 

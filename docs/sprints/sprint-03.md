@@ -800,7 +800,7 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left">Despliegue del Sprint 3</td>
       <td align="left">T127</td>
       <td align="left">Publicación de las versiones finales</td>
-      <td align="left">Publicar el APK <code>v0.2.0</code> en GitHub Releases y verificar los despliegues de Cloud.Api en Azure, la aplicación web en Vercel y la landing en GitHub Pages.</td>
+      <td align="left">Publicar el APK <code>v0.1.0</code> en GitHub Releases y verificar los despliegues de Cloud.Api en Azure, la aplicación web en Vercel y la landing en GitHub Pages.</td>
       <td align="left">2</td>
       <td align="left">Solano Armas, Angelo Héctor</td>
       <td align="left">Done</td>
@@ -1015,43 +1015,39 @@ Web: Control de Usuarios
 
 Mobile: aplicación del Supervisor de Seguridad
 
-La aplicación móvil arranca en una pantalla de inicio que restaura la sesión guardada. Desde el inicio de sesión el supervisor accede a dos módulos: Seguridad, con el panel de áreas, y Configuración de planta.
+La aplicación móvil arranca en una pantalla de inicio que restaura la sesión guardada. Desde el inicio de sesión el supervisor accede a dos módulos: Seguridad, con el panel de áreas, y Configuración de planta (inventario de dispositivos).
 
 Mobile: inicio de sesión
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_signin.jpeg" alt="Mobile: inicio de sesión" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_signin.png" alt="Mobile: inicio de sesión" width="320"></p>
 
-Mobile: recuperación y restablecimiento de credenciales
+Mobile: recuperación de acceso
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_recovery.jpeg" alt="Mobile: recuperación y restablecimiento de credenciales" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_recovery.png" alt="Mobile: recuperación de acceso" width="320"></p>
 
-Mobile: panel de seguridad con el estado operativo de las áreas
+Mobile: panel de seguridad — estado operativo
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_home.jpeg" alt="Mobile: panel de seguridad con el estado operativo de las áreas" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_home.png" alt="Mobile: panel de seguridad — estado operativo" width="320"></p>
 
-Mobile: detalle del área con su última telemetría
+Mobile: detalle del área — últimas lecturas
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_area_detail.jpeg" alt="Mobile: detalle del área con su última telemetría" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_area_detail.png" alt="Mobile: detalle del área — últimas lecturas" width="320"></p>
 
 Mobile: alertas activas
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_alerts.jpeg" alt="Mobile: alertas activas" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_alerts.png" alt="Mobile: alertas activas" width="320"></p>
 
 Mobile: historial corto de exposiciones
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_exposures.jpeg" alt="Mobile: historial corto de exposiciones" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_exposures.png" alt="Mobile: historial corto de exposiciones" width="320"></p>
 
 Mobile: override manual de actuadores
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_override.jpeg" alt="Mobile: override manual de actuadores" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_override.png" alt="Mobile: override manual de actuadores" width="320"></p>
 
-Mobile: configuración de planta y alta de áreas
+Mobile: inventario de dispositivos
 
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_setup.jpeg" alt="Mobile: configuración de planta y alta de áreas" width="320"></p>
-
-Mobile: registro e inventario de dispositivos
-
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_devices.jpeg" alt="Mobile: registro e inventario de dispositivos" width="320"></p>
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_devices.png" alt="Mobile: inventario de dispositivos" width="320"></p>
 
 IoT: artefacto físico de área industrial
 

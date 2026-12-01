@@ -20,8 +20,8 @@
 
 | Video | Descripción | URL |
 | --- | --- | --- |
-| Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web | [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
-| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2) | [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
+| Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web (misma versión AV2 → TB2) | [https://www.youtube.com/watch?v=7QpfhmHRw2Y](https://www.youtube.com/watch?v=7QpfhmHRw2Y) · [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
+| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2; misma versión AV2 → TB2) | [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU) · [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
 | SafePlant Prototipo | Demostración del artefacto IoT físico (área de maqueta, sensores, actuador y nodo) | [https://www.youtube.com/watch?v=FqdvoVivrnM](https://www.youtube.com/watch?v=FqdvoVivrnM) |
 | Explicación del prototipo móvil (Figma) | Recorrido del prototipo del Supervisor | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW) |
 | Explicación del prototipo web (Figma) | Recorrido del prototipo del Encargado de Planta | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91) |
@@ -41,7 +41,7 @@
 | Aplicación web (código) | [https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client) |
 | Aplicación web desplegada (Vercel) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
 | Aplicación móvil (código) | [https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil) |
-| APK / Release móvil (v0.1.0) | [https://github.com/Macallys/App-Movil/releases](https://github.com/Macallys/App-Movil/releases) |
+| APK / Release móvil publicada (v0.1.0) | [https://github.com/Macallys/App-Movil/releases/tag/v0.1.0](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) |
 | Descarga directa del APK (app-release.apk) | [https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk) |
 | Firmware IoT y puente USB ⇄ MQTT (código) | [https://github.com/Macallys/embedded-application](https://github.com/Macallys/embedded-application) |
 | Big Picture EventStorming (Miro) | [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821) |
@@ -52,6 +52,7 @@
 | Nodo IoT en Wokwi | [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929) |
 | Tablero Sprint Backlog 1 (Trello) | [https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1) |
 | Tablero Sprint Backlog 2 (Trello) | [https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2](https://trello.com/invite/b/6af8014efa2b04f1705811d9/ATTI36694e92f42020e7d35239dbb6bbed77E5BFE9A3/sprint-backlog-2) |
+| Tablero Sprint Backlog 3 (Trello) | [https://trello.com/b/5Sv7SPK4/sprint-backlog-3](https://trello.com/b/5Sv7SPK4/sprint-backlog-3) |
 | Diagramas C4 (Structurizr DSL) | [`docs/diagrams/c4.dsl`](./diagrams/c4.dsl) |
 | Bounded Context Canvas (fichas por contexto) | [`docs/bounded-contexts/`](./bounded-contexts/README.md) |
 
