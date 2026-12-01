@@ -72,12 +72,12 @@
 
 | Segmento | Entrevista | Entrevistado | URL |
 | --- | --- | --- | --- |
-| Supervisor de Seguridad | Entrevistado 1 | Carlos Mendoza | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
-| Supervisor de Seguridad | Entrevistado 2 | Andrea Vilcapaza | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
-| Supervisor de Seguridad | Entrevistado 3 | Roberto Salazar | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
-| Encargado de Planta | Entrevistado 4 | Celine Tapia | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
-| Encargado de Planta | Entrevistado 5 | Ariana Curipaco | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
-| Encargado de Planta | Entrevistado 6 | Roberto Salazar | [https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8) |
+| Supervisor de Seguridad | Entrevistado 1 | Carlos Mendoza | [https://www.youtube.com/watch?v=1rzV-8ed_O8](https://www.youtube.com/watch?v=1rzV-8ed_O8) |
+| Supervisor de Seguridad | Entrevistado 2 | Andrea Vilcapaza | [https://www.youtube.com/watch?v=1rzV-8ed_O8](https://www.youtube.com/watch?v=1rzV-8ed_O8) |
+| Supervisor de Seguridad | Entrevistado 3 | Roberto Salazar | [https://www.youtube.com/watch?v=1rzV-8ed_O8](https://www.youtube.com/watch?v=1rzV-8ed_O8) |
+| Encargado de Planta | Entrevistado 4 | Celine Tapia | [https://www.youtube.com/watch?v=1rzV-8ed_O8](https://www.youtube.com/watch?v=1rzV-8ed_O8) |
+| Encargado de Planta | Entrevistado 5 | Ariana Curipaco | [https://www.youtube.com/watch?v=1rzV-8ed_O8](https://www.youtube.com/watch?v=1rzV-8ed_O8) |
+| Encargado de Planta | Entrevistado 6 | Roberto Salazar | [https://www.youtube.com/watch?v=1rzV-8ed_O8](https://www.youtube.com/watch?v=1rzV-8ed_O8) |
 
 ---
 
