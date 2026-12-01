@@ -869,28 +869,102 @@ Durante el Sprint 3 se versionó el firmware del nodo ESP32 en el nuevo reposito
 | — Despliegue del Sprint 3 | T127 | `10b9f6a`, `026178a`, `993cac1` | Done |
 | — Documentación del informe | T128 | `1e5a6b0`, `c67a431`, `0757a32` | Done |
 
-![Development Evidence — Sprint 3](../../assets/06-capitulo-vi/sprints/sprint-3-development.png)
+**Capturas de commits y artefactos (Development Evidence)**
+
+App-Movil — workflow de build y release del APK (`10b9f6a`)
+
+![App-Movil: workflow Build & Release APK](../../assets/06-capitulo-vi/sprints/dev_sprint3_app_movil_apk_workflow.png)
+
+Backend — Unit Tests de aplicación (`AreaServiceTests` y suite relacionada)
+
+![Backend: Unit Tests SafePlant.UnitTests](../../assets/06-capitulo-vi/sprints/dev_sprint3_backend_unit_tests.png)
+
+Backend — diagramas de clases de dominio (`1e5a6b0`)
+
+![Backend: diagramas PlantUML de bounded contexts](../../assets/06-capitulo-vi/sprints/dev_sprint3_backend_class_diagrams.png)
+
+Web client — enrutamiento de la API hacia Azure vía Vercel (`026178a`)
+
+![Web: vercel.json y environment hacia Cloud.Api](../../assets/06-capitulo-vi/sprints/dev_sprint3_web_vercel_api.png)
+
+Embedded — firmware ESP32, puente USB⇄MQTT y Docker (`266ab76`)
+
+![Embedded: LEEME y arquitectura ESP32 → Cloud.Api](../../assets/06-capitulo-vi/sprints/dev_sprint3_embedded_app.png)
+
+Landing — accesos corregidos a la app web en Vercel (`c933279`)
+
+![Landing: enlaces App web hacia Vercel](../../assets/06-capitulo-vi/sprints/dev_sprint3_landing_links.png)
+
+App-Movil — release SafePlant Mobile v0.1.0 (APK)
+
+![App-Movil: GitHub Release v0.1.0 con app-release.apk](../../assets/06-capitulo-vi/sprints/dev_sprint3_mobile_release.png)
+
+**Evidencia móvil (App-Movil) — pantallas del Sprint 3**
+
+Mobile: inicio de sesión
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_signin.png" alt="Mobile: inicio de sesión" width="320"></p>
+
+Mobile: recuperación de acceso
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_recovery.png" alt="Mobile: recuperación de acceso" width="320"></p>
+
+Mobile: panel de seguridad — estado operativo
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_home.png" alt="Mobile: panel de seguridad — estado operativo" width="320"></p>
+
+Mobile: detalle del área — últimas lecturas
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_area_detail.png" alt="Mobile: detalle del área — últimas lecturas" width="320"></p>
+
+Mobile: alertas activas
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_alerts.png" alt="Mobile: alertas activas" width="320"></p>
+
+Mobile: historial corto de exposiciones
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_exposures.png" alt="Mobile: historial corto de exposiciones" width="320"></p>
+
+Mobile: override manual de actuadores
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_override.png" alt="Mobile: override manual de actuadores" width="320"></p>
+
+Mobile: inventario de dispositivos
+
+<p align="center"><img src="../../assets/06-capitulo-vi/sprints/execution_sprint3_mobile_devices.png" alt="Mobile: inventario de dispositivos" width="320"></p>
 
 <a id="s-6-2-3-5"></a>
 ## 6.2.3.5. Testing Suite Evidence for Sprint Review
 
-En el Sprint 3 se [completar: suites ejecutadas y conteos verificables].
+En el Sprint 3 se ejecutaron las suites automatizadas de backend (xUnit en `SafePlant.UnitTests`), frontend (Vitest / Angular en `safeplant-web-client`) y móvil (Flutter en `App-Movil`). Los tres runners cerraron en verde: **48** pruebas de backend, **64** de frontend y **297** de móvil.
 
 **Pruebas de Backend realizadas**
 
-[Completar: comando, cantidad de casos, captura.]
+Se ejecutó `dotnet test` sobre el proyecto `tests/SafePlant.UnitTests` (xUnit.net VSTest Adapter). La suite cubre servicios de aplicación con Moq y FluentAssertions (`AreaServiceTests`, `OverrideServiceTests`, `SignInServiceTests`, `ThresholdServiceTests`, entre otros).
+
+- **Comando:** `dotnet test`
+- **Resultado:** 48 total · 48 passed · 0 failed · 0 skipped
+- **Duración de la suite:** 1,1 s (compilación y ejecución completa ~6–13 s)
 
 ![Testing Backend — Sprint 3](../../assets/06-capitulo-vi/sprints/testing_sprint3_backend.png)
 
 **Pruebas de Frontend realizadas**
 
-[Completar: comando, cantidad de casos, captura.]
+Se ejecutó la suite de especificaciones `.spec.ts` de `safeplant-web-client` (auth, accounts, metrics, core y rutas). El runner reportó 15 archivos de prueba y 64 casos, todos en verde.
+
+- **Comando:** suite de tests del frontend (`ng test` / Vitest del proyecto)
+- **Resultado:** 15 test files passed · 64 tests passed · 0 failed
+- **Duración:** 2,88 s
 
 ![Testing Frontend — Sprint 3](../../assets/06-capitulo-vi/sprints/testing_sprint3_frontend.png)
 
 **Pruebas de Mobile realizadas**
 
-[Completar: comando, cantidad de casos, captura.]
+Se ejecutó `flutter test --reporter expanded` en `App-Movil`. La suite incluye manifiestos Android, router, shell, plant setup (áreas, umbrales, dispositivos), credenciales y widgets de sesión.
+
+- **Comando:** `flutter test --reporter expanded`
+- **Resultado:** All tests passed — 297 casos en verde
+- **Estado:** 0 failed
 
 ![Testing Mobile — Sprint 3](../../assets/06-capitulo-vi/sprints/testing_sprint3_mobile.png)
 
@@ -974,10 +1048,6 @@ Mobile: override manual de actuadores
 Mobile: configuración de planta y alta de áreas
 
 <p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_setup.jpeg" alt="Mobile: configuración de planta y alta de áreas" width="320"></p>
-
-Mobile: configuración de umbrales
-
-<p align="center"><img src="../assets/06-capitulo-vi/sprints/execution_sprint2_mobile_thresholds.jpeg" alt="Mobile: configuración de umbrales" width="320"></p>
 
 Mobile: registro e inventario de dispositivos
 
