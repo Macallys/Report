@@ -94,7 +94,7 @@ Los aspectos del Sprint 3 son los productos trabajados en la iteración: el back
       <td align="left">C</td>
       <td align="left">L</td>
       <td align="left">C</td>
-      <td align="left">L</td>
+      <td align="left">C</td>
       <td align="left">C</td>
     </tr>
     <tr>
@@ -133,7 +133,7 @@ Los aspectos del Sprint 3 son los productos trabajados en la iteración: el back
       <td align="left">C</td>
       <td align="left">L</td>
       <td align="left">C</td>
-      <td align="left">L</td>
+      <td align="left">C</td>
       <td align="left">C</td>
       <td align="left">C</td>
     </tr>
@@ -1230,7 +1230,7 @@ La colaboración del Sprint 3 se midió sobre los repositorios de la organizaci�
   <tbody>
     <tr>
       <td align="left">Solano Armas, Angelo Héctor</td>
-      <td align="left">Encargado de la aplicación móvil del Supervisor de Seguridad. Implementó el monitoreo de CO₂ por área, el listado de áreas por estado ambiental, el detalle de la alerta correlacionada, la confirmación de cambios de configuración y la suscripción a alertas en tiempo real, además de la degradación controlada ante pérdida de conexión. Probó la compatibilidad del APK en Android e iOS y el override desde el APK, y automatizó la compilación y publicación del APK. En el backend aportó las pruebas unitarias de dominio y de aplicación, la validación del esquema de telemetría y la consulta de auditoría; en la aplicación web, el enrutamiento de la API en Vercel; y en el nodo, el servomotor de las mamparas. En el informe se encargó de 6.2.3.4 Development Evidence y 6.2.3.5 Testing Suite Evidence.</td>
+      <td align="left">Encargado de la aplicación móvil del Supervisor de Seguridad; colaboró en el despliegue del APK. Implementó el monitoreo de CO₂ por área, el listado de áreas por estado ambiental, el detalle de la alerta correlacionada, la confirmación de cambios de configuración y la suscripción a alertas en tiempo real, además de la degradación controlada ante pérdida de conexión. Probó la compatibilidad del APK en Android e iOS y el override desde el APK, y automatizó la compilación y publicación del APK. En el backend aportó las pruebas unitarias de dominio y de aplicación, la validación del esquema de telemetría y la consulta de auditoría; en la aplicación web, el enrutamiento de la API en Vercel; y en el nodo, el servomotor de las mamparas. En el informe se encargó de 6.2.3.4 Development Evidence y 6.2.3.5 Testing Suite Evidence.</td>
     </tr>
     <tr>
       <td align="left">Gordillo Ramos, Santiago Alonso</td>
@@ -1246,7 +1246,7 @@ La colaboración del Sprint 3 se midió sobre los repositorios de la organizaci�
     </tr>
     <tr>
       <td align="left">Sanchez Gonzales, Gabriel</td>
-      <td align="left">Encargado de la aplicación web, la landing page y el firmware del nodo. Creó el repositorio <code>embedded-application</code> con el firmware v2 del ESP32, el puente USB ⇄ MQTT, el entorno Docker de Mosquitto y Plant.Host y el registro de pruebas. En el nodo implementó el control del extractor con umbrales remotos, la alarma de evacuación, el enlace de vida con el puente y la actualización OTA, y configuró las credenciales por dispositivo en el broker. Implementó el formulario de contacto y el destino del acceso a la aplicación web en la landing, la compatibilidad de la web en navegadores actuales y los gráficos de tendencia de CO₂ y ruido. En el backend aportó la clasificación del estado ambiental, la alerta correlacionada de presencia y CO₂, los reintentos con backoff, la sincronización periódica de configuración y las pruebas de lecturas duplicadas. En el informe se encargó de 6.2.3.1 Sprint Planning 3, 6.2.3.2 Aspect Leaders and Collaborators, 6.2.3.3 Sprint Backlog 3 y 6.2.3.6 Execution Evidence.</td>
+      <td align="left">Encargado de la aplicación web y la landing page; colaboró en el firmware del nodo. Creó el repositorio <code>embedded-application</code> con el firmware v2 del ESP32, el puente USB ⇄ MQTT, el entorno Docker de Mosquitto y Plant.Host y el registro de pruebas. En el nodo implementó el control del extractor con umbrales remotos, la alarma de evacuación, el enlace de vida con el puente y la actualización OTA, y configuró las credenciales por dispositivo en el broker. Implementó el formulario de contacto y el destino del acceso a la aplicación web en la landing, la compatibilidad de la web en navegadores actuales y los gráficos de tendencia de CO₂ y ruido. En el backend aportó la clasificación del estado ambiental, la alerta correlacionada de presencia y CO₂, los reintentos con backoff, la sincronización periódica de configuración y las pruebas de lecturas duplicadas. En el informe se encargó de 6.2.3.1 Sprint Planning 3, 6.2.3.2 Aspect Leaders and Collaborators, 6.2.3.3 Sprint Backlog 3 y 6.2.3.6 Execution Evidence.</td>
     </tr>
   </tbody>
 </table>
