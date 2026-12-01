@@ -41,8 +41,8 @@
 | Aplicación web (código) | [https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client) |
 | Aplicación web desplegada (Vercel) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
 | Aplicación móvil (código) | [https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil) |
-| APK / Release móvil publicada (v0.1.0) | [https://github.com/Macallys/App-Movil/releases/tag/v0.1.0](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) |
-| Descarga directa del APK (app-release.apk) | [https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk) |
+| APK / Release móvil publicada (v0.2.0) | [https://github.com/Macallys/App-Movil/releases/tag/v0.2.0](https://github.com/Macallys/App-Movil/releases/tag/v0.2.0) |
+| Descarga directa del APK (app-release.apk) | [https://github.com/Macallys/App-Movil/releases/download/v0.2.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.2.0/app-release.apk) |
 | Firmware IoT y puente USB ⇄ MQTT (código) | [https://github.com/Macallys/embedded-application](https://github.com/Macallys/embedded-application) |
 | Big Picture EventStorming (Miro) | [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821) |
 | Design-Level EventStorming (Miro) | [https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ) |

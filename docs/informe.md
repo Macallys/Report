@@ -9913,7 +9913,7 @@ Durante el Sprint 3 se versionó el firmware del nodo ESP32 en el nuevo reposito
 | TS10 API endpoint for remote actuator override | T98, T99 | `6f3b5f1` | Done |
 | TS17 Threshold and configuration sync to the Gateway | T112, T113 | `3721503`, `266ab76` | Done |
 | TS19 ESP32 heartbeat and disconnect detection | T116 | `266ab76` | Done |
-| — Despliegue del Sprint 3 | T127 | `10b9f6a`, `026178a`, `993cac1` | Done |
+| — Despliegue del Sprint 3 | T127 | `6cf4ce3`, `5a9139a`, `026178a`, `993cac1` | Done; release y landing regularizadas el 2026-12-01 |
 | — Documentación del informe | T128 | `1e5a6b0`, `c67a431`, `0757a32` | Done |
 
 **Capturas de commits y artefactos (Development Evidence)**
@@ -9942,9 +9942,9 @@ Landing — accesos corregidos a la app web en Vercel (`c933279`)
 
 ![Landing: enlaces App web hacia Vercel](../assets/06-capitulo-vi/sprints/dev_sprint3_landing_links.png)
 
-App-Movil — release SafePlant Mobile v0.1.0 (APK)
+App-Movil — release SafePlant Mobile v0.2.0 (APK)
 
-![App-Movil: GitHub Release v0.1.0 con app-release.apk](../assets/06-capitulo-vi/sprints/dev_sprint3_mobile_release.png)
+![App-Movil: GitHub Release v0.2.0 con app-release.apk](../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-release.png)
 
 **Evidencia móvil (App-Movil) — pantallas del Sprint 3**
 
@@ -10018,11 +10018,11 @@ Se ejecutó `flutter test --reporter expanded` en `App-Movil`. La suite incluye 
 <a id="s-6-2-3-6"></a>
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
-Al cierre del Sprint 3 se verificó la ejecución de los cuatro productos desplegados de SafePlant (landing page, backend, aplicación web y aplicación móvil) y del artefacto IoT de laboratorio. La landing page en GitHub Pages ya enlaza directamente con las aplicaciones. La aplicación móvil del Supervisor se publica como APK (SafePlant Mobile v0.1.0). El backend Cloud.Api corre en Azure App Service (wa-safeplant-cloudbackend-prod). La aplicación web del Encargado de Planta está en Vercel y consume esa API con sesión autenticada. El recorrido del dato queda así: el nodo físico publica la lectura por MQTT, Plant.Host la recibe y la guarda en la planta, la nube la sincroniza y la web o el móvil la muestran en telemetría, alertas e historial.
+Al cierre del Sprint 3 se verificó la ejecución de los cuatro productos desplegados de SafePlant (landing page, backend, aplicación web y aplicación móvil) y del artefacto IoT de laboratorio. La landing page en GitHub Pages ya enlaza directamente con las aplicaciones. La aplicación móvil del Supervisor se distribuye como APK. La versión v0.2.0 se publicó el 1 de diciembre de 2026 para regularizar T127. El backend Cloud.Api corre en Azure App Service (wa-safeplant-cloudbackend-prod). La aplicación web del Encargado de Planta está en Vercel y consume esa API con sesión autenticada. El recorrido del dato queda así: el nodo físico publica la lectura por MQTT, Plant.Host la recibe y la guarda en la planta, la nube la sincroniza y la web o el móvil la muestran en telemetría, alertas e historial.
 
 Landing page: accesos a las aplicaciones
 
-La landing page publicada en GitHub Pages presenta el propósito de SafePlant, el monitoreo en tiempo real, la respuesta automática, los beneficios y la arquitectura técnica. En este sprint se corrigieron sus accesos a las aplicaciones, que antes apuntaban a un dominio que no resolvía. El botón App móvil descarga el APK SafePlant Mobile v0.1.0 publicado en GitHub Releases. Los botones App web y Conocer el sistema llevan al inicio de sesión de la aplicación web en Vercel. Los accesos aparecen en la navbar de escritorio, en el menú colapsable para móvil y en la sección final de la página.
+La landing page publicada en GitHub Pages presenta el propósito de SafePlant, el monitoreo en tiempo real, la respuesta automática, los beneficios y la arquitectura técnica. En este sprint se corrigieron sus accesos a las aplicaciones, que antes apuntaban a un dominio que no resolvía. El botón App móvil descarga el APK SafePlant Mobile v0.2.0 publicado en GitHub Releases. Los botones App web y Conocer el sistema llevan al inicio de sesión de la aplicación web en Vercel. Los accesos aparecen en la navbar de escritorio, en el menú colapsable para móvil y en la sección final de la página.
 
 **URL de la landing page:** [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/)
 
@@ -10030,7 +10030,7 @@ La landing page publicada en GitHub Pages presenta el propósito de SafePlant, e
 
 | Acceso | Ubicación en la landing | Destino |
 | :--- | :--- | :--- |
-| App móvil | Navbar (escritorio y menú móvil) | [https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk) |
+| App móvil | Navbar (escritorio y menú móvil) | [https://github.com/Macallys/App-Movil/releases/download/v0.2.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.2.0/app-release.apk) |
 | App web | Navbar (escritorio y menú móvil) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
 
 
@@ -10183,7 +10183,7 @@ Documentación OpenAPI de los servicios de SafePlant:
 <a id="s-6-2-3-8"></a>
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
-El despliegue en producción del backend se hace con un workflow de GitHub Actions que se dispara con cada push a main. La aplicación web App Service wa-safeplant-cloudbackend-prod corre en Azure (East US) sobre el plan asp-safeplant-lab-eus. En el entorno local, Docker Compose levanta los cuatro servicios del flujo completo. La aplicación móvil se construye y publica con el workflow build-apk.yml de App-Movil: en cada push a main se ejecutan las pruebas Flutter, se genera el APK release apuntando a Cloud.Api y se publica el release SafePlant Mobile v0.1.0 con el artefacto app-release.apk. En este sprint se ajustó además la configuración de Vercel de la aplicación web para enrutar sus llamadas a Cloud.Api, y la landing page en GitHub Pages se actualizó para enlazar a las aplicaciones publicadas.
+El despliegue en producción del backend se hace con un workflow de GitHub Actions que se dispara con cada push a main. La aplicación web App Service wa-safeplant-cloudbackend-prod corre en Azure (East US) sobre el plan asp-safeplant-lab-eus. En el entorno local, Docker Compose levanta los cuatro servicios del flujo completo. La aplicación móvil se construye y publica con el workflow build-apk.yml de App-Movil: en cada push a main se ejecutan las pruebas Flutter, se genera el APK release apuntando a Cloud.Api y se publica el release SafePlant Mobile v0.2.0 con el artefacto app-release.apk. En este sprint se ajustó además la configuración de Vercel de la aplicación web para enrutar sus llamadas a Cloud.Api, y la landing page en GitHub Pages se actualizó para enlazar a las aplicaciones publicadas.
 
 | Producto | Repositorio | Plataforma | URL / ubicación | Mecanismo |
 | :--- | :--- | :--- | :--- | :--- |
@@ -10191,47 +10191,29 @@ El despliegue en producción del backend se hace con un workflow de GitHub Actio
 | Host de planta (Plant.Host) | `safeplant-web-backend` | Docker Compose (local) | `compose.yaml` | `docker compose up` |
 | Aplicación web | `safeplant-web-client` | Vercel | [https://safeplant-web-client.vercel.app](https://safeplant-web-client.vercel.app) | Despliegue automático en cada push |
 | Landing page | `landing-page` | GitHub Pages | [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/) | Publicación desde la rama `main` |
-| Aplicación móvil | `App-Movil` | APK Android (`SafePlant Mobile v0.1.0`) | [https://github.com/Macallys/App-Movil/releases/tag/v0.1.0](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) | GitHub Actions (`build-apk.yml`) en push a `main` + Release |
+| Aplicación móvil | `App-Movil` | APK Android (`SafePlant Mobile v0.2.0`) | [https://github.com/Macallys/App-Movil/releases/tag/v0.2.0](https://github.com/Macallys/App-Movil/releases/tag/v0.2.0) | GitHub Actions (`build-apk.yml`) en push a `main` + Release |
 | Nodo IoT (ESP32 físico) y puente USB ⇄ MQTT | `embedded-application` | ESP32 Dev Module conectado por USB a la laptop de planta + Docker Compose local (Mosquitto y Plant.Host hacia Cloud.Api en Azure) | [https://github.com/Macallys/embedded-application](https://github.com/Macallys/embedded-application) | Carga de `SafePlant_real.ino` con Arduino IDE y arranque con `iniciar.ps1` |
 | Nodo IoT (simulación) | — | Simulador Wokwi (sección 5.6) | [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929) | Ejecución en el simulador |
 
 ![Despliegue y entorno local de SafePlant](../assets/06-capitulo-vi/sprints/deploy-sprint2.png)
 
-Configuración del workflow de build y release del APK
+Configuración y publicación del APK v0.2.0
 
-Para automatizar el despliegue móvil, se configuró el workflow Build and Release APK dentro del repositorio App-Movil de la organización Macallys. Este flujo se ejecuta ante cambios en la rama main o de forma manual mediante workflow_dispatch. La configuración prepara el entorno con Java 17 y Flutter 3.47.5, instala dependencias con flutter pub get, ejecuta la suite de pruebas, genera el APK en modo release con dart-define API_BASE_URL apuntando a Cloud.Api en Azure y publica el artefacto en GitHub Releases.
+El 1 de diciembre de 2026 se regularizó la evidencia de T127 mediante la publicación de SafePlant Mobile v0.2.0. El archivo `pubspec.yaml` declara `0.2.0+2`, con `versionName` 0.2.0 y `versionCode` 2. La versión incluye el cambio `6264388`, que permite abrir un área existente para configurar sus umbrales.
 
-La imagen evidencia la definición del archivo build-apk.yml, donde se especifican el checkout del código, la instalación de Flutter, la ejecución de flutter test, la construcción del APK mediante flutter build apk --release y la carga del archivo app-release.apk como artefacto safeplant-android-release.
+El workflow Build & Release APK se conserva en `.github/workflows/build-apk.yml`. Usa Java 17 y Flutter 3.47.5, instala las dependencias, ejecuta las pruebas, compila el APK en modo release con la URL de Cloud.Api en Azure y publica la versión declarada en GitHub Releases.
 
-![Workflow build-apk.yml — Build and Release APK](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-workflow.png)
+![Workflow móvil de SafePlant](../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-workflow.png)
 
-Ejecución del workflow en GitHub Actions
+La [ejecución de GitHub Actions](https://github.com/Macallys/App-Movil/actions/runs/46599455157), iniciada por el commit `6cf4ce3` en `main`, terminó con estado Success. Se completaron las pruebas, el build, la carga del artefacto y la publicación de la release.
 
-Una vez configurado el flujo, se ejecutó el workflow desde GitHub Actions para validar que el pipeline de construcción y publicación pudiera completarse correctamente desde el repositorio móvil. Esta ejecución permite comprobar que el despliegue no depende de acciones manuales locales y que el APK puede generarse en un entorno controlado.
+![Workflow de v0.2.0 completado](../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-success.png)
 
-La imagen muestra el inicio del check asociado al workflow Build and Release APK, confirmando que GitHub detectó la ejecución del proceso de despliegue móvil sobre el commit 10b9f6a de la rama main.
+La [release SafePlant Mobile v0.2.0](https://github.com/Macallys/App-Movil/releases/tag/v0.2.0) contiene `app-release.apk`, de 53 630 817 bytes. La descarga pública respondió HTTP 200 durante la verificación. El paquete usa la firma de depuración configurada en el proyecto para la entrega académica. La instalación y la actualización sobre un teléfono Android quedan pendientes de verificación.
 
-![GitHub Actions — ejecución del workflow de APK](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-actions-running.png)
+![Release v0.2.0 con el APK descargable](../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-release.png)
 
-Durante la ejecución se observa la preparación del entorno, la descarga de Flutter, la instalación de dependencias del proyecto y el avance del job de build. Esto evidencia que la aplicación móvil del Supervisor de Seguridad fue construida dentro de GitHub Actions y no únicamente desde un entorno local de desarrollo.
-
-Validación del build del APK
-
-Finalizada la ejecución, GitHub Actions reportó el estado exitoso del job de construcción. Esta validación confirma que el código fuente de la aplicación móvil compila correctamente y que el workflow puede generar el artefacto de despliegue esperado.
-
-La imagen evidencia que el workflow build-apk.yml terminó con estado Success (6 m 17 s), después de ejecutar el job de build. Con ello se valida que el proceso automatizado queda disponible para futuras versiones de SafePlant Mobile y que el artefacto safeplant-android-release (51.1 MB) quedó disponible para descarga.
-
-![GitHub Actions — workflow exitoso y artefacto safeplant-android-release](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-actions-success.png)
-
-Publicación del APK en GitHub Releases
-
-Como resultado del workflow, se generó una release del proyecto móvil con el APK listo para descarga. Esta publicación permite distribuir la aplicación Android del Supervisor y contar con una versión identificable para revisión, instalación y pruebas académicas.
-
-La evidencia muestra la release SafePlant Mobile v0.1.0 marcada como Latest, junto con el archivo app-release.apk como asset descargable. De esta manera, la aplicación móvil cuenta con una versión identificable y descargable, que es también el destino del botón App móvil de la landing page.
-
-Página de releases del APK: [https://github.com/Macallys/App-Movil/releases](https://github.com/Macallys/App-Movil/releases)
-
-![GitHub Release — SafePlant Mobile v0.1.0 con app-release.apk](../assets/06-capitulo-vi/sprints/deploy-sprint2-mobile-release.png)
+Los tres accesos de la landing se actualizaron en el commit `5a9139a` para descargar esta versión. Esta publicación y su verificación corresponden al 1 de diciembre de 2026, como regularización posterior de la evidencia de despliegue de T127.
 
 Backend - Azure App Service en ejecución
 
@@ -10269,7 +10251,7 @@ URL de la aplicación web: [https://safeplant-web-client.vercel.app/signIn](http
 
 Landing page — publicación en GitHub Pages
 
-La landing page se publica en GitHub Pages desde la rama `main` del repositorio `landing-page`. En este sprint se actualizó `index.html` para reemplazar los accesos que apuntaban a `app.safeplant.io`, un dominio que no resolvía. El botón App móvil descarga ahora el APK de la release `v0.1.0`, y los botones App web y Conocer el sistema llevan al inicio de sesión de la aplicación web en Vercel. GitHub Pages publica el cambio automáticamente después de cada push a `main`.
+La landing page se publica en GitHub Pages desde la rama `main` del repositorio `landing-page`. En este sprint se actualizó `index.html` para reemplazar los accesos que apuntaban a `app.safeplant.io`, un dominio que no resolvía. El botón App móvil descarga ahora el APK de la release `v0.2.0`, y los botones App web y Conocer el sistema llevan al inicio de sesión de la aplicación web en Vercel. GitHub Pages publica el cambio automáticamente después de cada push a `main`.
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -10579,7 +10561,7 @@ El Video About-the-Product presenta SafePlant: el problema de exposición en pla
 
 12. Como duodécima conclusión, la evidencia de pruebas del Sprint 2 acompañó ese incremento. El backend sumó 44 Unit Tests; el frontend Angular, 64 casos; la app móvil Flutter, 296. Esas suites y las capturas de ejecución y despliegue sostuvieron la revisión de AV2.
 
-13. Como décima tercera conclusión, el Sprint 3 (TB2) cerró el tramo de operación completa documentado en 6.2.3. Se versionó el firmware en `embedded-application`, se endureció el backend (pruebas y diagramas de dominio), se enrutó la web hacia Cloud.Api en Vercel, se corrigieron los accesos de la landing y se sostuvo el APK v0.1.0 como release publicada. Las suites del Sprint 3 cerraron en verde: 48 pruebas de backend, 64 de frontend y 297 de móvil.
+13. Como décima tercera conclusión, el Sprint 3 (TB2) cerró el tramo de operación completa documentado en 6.2.3. Se versionó el firmware en `embedded-application`, se endureció el backend (pruebas y diagramas de dominio), se enrutó la web hacia Cloud.Api en Vercel, se corrigieron los accesos de la landing y se mantuvo la distribución del APK. El 1 de diciembre de 2026 se publicó v0.2.0 y se actualizaron los enlaces de la landing para regularizar T127. Las suites del Sprint 3 cerraron en verde: 48 pruebas de backend, 64 de frontend y 297 de móvil.
 
 14. Como décima cuarta conclusión, Lean UX del Capítulo I se contrastó con lo construido. El problem statement (exposición a CO₂ y ruido sin respuesta oportuna) quedó atendido con telemetría, umbrales por área y actuación local. Las assumptions sobre dos canales (supervisor en móvil, encargado en web) se mantuvieron en código y en pantallas. Las hypothesis de detección y mitigación automática se verificaron en el flujo MQTT → Plant.Host → Cloud.Api → web/móvil, con evidencia de ejecución y de despliegue.
 
@@ -10738,8 +10720,8 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 | Aplicación web (código) | [https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client) |
 | Aplicación web desplegada (Vercel) | [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn) |
 | Aplicación móvil (código) | [https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil) |
-| APK / Release móvil publicada (v0.1.0) | [https://github.com/Macallys/App-Movil/releases/tag/v0.1.0](https://github.com/Macallys/App-Movil/releases/tag/v0.1.0) |
-| Descarga directa del APK (app-release.apk) | [https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.1.0/app-release.apk) |
+| APK / Release móvil publicada (v0.2.0) | [https://github.com/Macallys/App-Movil/releases/tag/v0.2.0](https://github.com/Macallys/App-Movil/releases/tag/v0.2.0) |
+| Descarga directa del APK (app-release.apk) | [https://github.com/Macallys/App-Movil/releases/download/v0.2.0/app-release.apk](https://github.com/Macallys/App-Movil/releases/download/v0.2.0/app-release.apk) |
 | Firmware IoT y puente USB ⇄ MQTT (código) | [https://github.com/Macallys/embedded-application](https://github.com/Macallys/embedded-application) |
 | Big Picture EventStorming (Miro) | [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821) |
 | Design-Level EventStorming (Miro) | [https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ) |
