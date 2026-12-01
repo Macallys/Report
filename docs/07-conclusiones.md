@@ -13,7 +13,7 @@
 
 1. Como primera conclusión, Lean UX nos ayudó a entender el problema, a quién le afecta y qué espera de una herramienta. Escribir el problema, las suposiciones y las hipótesis antes de diseñar nos ordenó como equipo. Desde ahí separamos lo que vive el supervisor de seguridad de lo que vive el encargado de planta.
 
-2. Como segunda conclusión, el análisis, los requerimientos y la arquitectura nos dejaron una imagen completa de SafePlant. Los contextos del dominio, las historias de usuario, el backlog y los diagramas C4 ordenaron quién hace qué. Con eso la plataforma puede juntar el monitoreo de CO₂, ruido y presencia, la actuación automática, el cuidado de los umbrales y la evidencia para las auditorías.
+2. Como segunda conclusión, el análisis, los requisitos y la arquitectura nos dejaron una imagen completa de SafePlant. Los contextos del dominio, las historias de usuario, el backlog y los diagramas C4 ordenaron quién hace qué. Con eso la plataforma puede juntar el monitoreo de CO₂, ruido y presencia, la actuación automática, el cuidado de los umbrales y la evidencia para las auditorías.
 
 3. Como tercera conclusión, las entrevistas confirmaron que la exposición del personal es un problema del día a día. Hablamos con dos supervisores y tres encargados de planta, en metalmecánica, fundición y ensamblaje. Anyeli Vilcapaza contó que avisar, evacuar, medir con un equipo portátil y prender el extractor de respaldo tomó cerca de 25 minutos, con un operario ya afectado. Fabrizio Buselleu contó que tres sensores estuvieron caídos casi seis horas y nadie se enteró. Esos relatos nos sirvieron para escribir las historias de monitoreo, exposición y actuación (US14 a US35) y las historias técnicas de infraestructura y contingencia, con criterios que se pueden comprobar.
 
@@ -48,7 +48,7 @@
 
 2. Como segunda recomendación, probar el dispositivo físico en una sola área de alto riesgo, como soldadura o fundición, con quienes trabajan ahí. Conviene corregir firmware y umbrales ahí antes de escalar al resto de la planta.
 
-3. Como tercera recomendación, contrastar en campo las fichas de 6.3 con supervisor y encargado reales, por separado, sobre la app ya publicada (móvil y web), registrando edad, distrito, captura, URL de Stream y duración de cada sesión.
+3. Como tercera recomendación, incorporar al backlog las mejoras ya identificadas en 6.3: diferenciar alertas críticas de informativas en el móvil, mostrar la medición frente al umbral, pedir confirmación al cambiar límites en la web y reforzar filtros del historial.
 
 4. Como cuarta recomendación, poner en cada área un panel físico para reiniciar el equipo y manejar a mano el extractor, la sirena y la mampara cuando se cae la red. El override a distancia ya está en el celular del supervisor y se registra. En la web del encargado ese registro se consulta como evidencia.
 
@@ -60,7 +60,7 @@
 
 8. Como octava recomendación, mantener en el código la separación de canales que ya corre desde el Sprint 2. Umbrales, alta de dispositivos y override van en el celular del supervisor. Métricas, historial completo y gobernanza de cuentas van en la web del encargado.
 
-9. Como novena recomendación, en la siguiente iteración conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
+9. Como novena recomendación, conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
 
 <a id="s-video-about-the-team"></a>
 ## Video About-the-Team
