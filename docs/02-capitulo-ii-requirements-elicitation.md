@@ -207,7 +207,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SBHV8R">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?e=SBHV8R">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDgMkxRgpj_SZWQGkOVH52TAWt6KcdsMqmX7T0vqytQdNY?e=SBHV8R</a>
       <br><br>
       <b>Resumen:</b> La supervisora describe un proceso de monitoreo reactivo y manual: la planta cuenta con medidores fijos y puntuales de CO₂ y ruido que dejan "zonas ciegas" sin cobertura, y cuando se detecta una condición peligrosa, ella se entera por radio o porque alguien acude físicamente a avisarle, nunca mediante una alerta automática. Relata un incidente donde un extractor de la zona de soldadura falló y un operario llegó a marearse antes de que se activara cualquier respuesta; desde el aviso hasta resolver el problema (evacuar, buscar un medidor portátil en la oficina de mantenimiento, confirmar el nivel de CO₂ y activar el extractor de respaldo) pasaron unos 25 minutos, cuando con una alerta automática se habrían ganado al menos 15 minutos de anticipación. Tampoco existe forma de cruzar datos entre zonas, y la verificación post-incidente de que las medidas funcionaron es completamente manual: pasar lista, revisar medidores portátiles y redactar un reporte escrito, sin ningún registro automático auditable.
       <br><br>
@@ -241,7 +241,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQB8eUTe-4fqT5HM2dtXNVpxAbgPiOEQps-5yLaMtsDK22g?e=dcyOZL</a>
       <br><br>
       <b>Resumen:</b> El trabajo de Diego consiste de rondas de manera presencial y mediciones manuales tradicionales, lo que genera margen de error en la detección de gases y ruidos. Ante situaciones de peligro, la respuesta es lenta y se pierde tiempo crítico en traslados para accionar algún tablero físico.
       <br><br>
@@ -275,7 +275,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=h7Xg4U">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?e=h7Xg4U">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202417448_upc_edu_pe/IQAbyCZ09KjySpvlaptYhdsFAdVY106873xXl5llO0Zu4Ec?e=h7Xg4U</a>
       <br><br>
       <b>Resumen:</b> El trabajo del entrevistado depende actualmente de métodos reactivos, enfrentando una profunda frustración al depender de medidores obsoletos o de que el personal presente síntomas físicos (mareos, tos) para detectar fugas de CO₂ invisibles. Su protocolo actual ante incidentes es lento y manual, obligándolo a coordinar evacuaciones, verificar personal en el patio y ventilar abriendo puertas a la antigua, perdiendo minutos vitales.
       <br><br>
@@ -312,7 +312,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   <tr>
     <td colspan="2">
       <b>Enlace:</b>
-      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9b1b0f">Ver entrevista en Microsoft Stream</a>
+      <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?e=9b1b0f">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAhj6V5o_7xTq1Y6UaKEpQMAQP3gcRDCNbpvQjGy2mHFiM?e=9b1b0f</a>
       <br><br>
       <b>Resumen:</b> Fabrizio enfoca su gestión no solo en el cumplimiento normativo para evitar multas, sino en reducir los tiempos muertos por paradas de seguridad, que hoy le cuestan entre 40 minutos y 2 horas de producción cada vez que se dispara una alarma y hay que evacuar o detener una línea. Su meta a cinco años es reducir en 50% los incidentes ambientales y tener cero observaciones en auditorías de SUNAFIL por exposición a gases o ruido. Actualmente, el proceso de dar de alta un sensor nuevo es completamente manual (Excel, coordinación con mantenimiento, configuración manual de zona/umbral/destinatario de alerta), lo que ha generado sensores "huérfanos" que dejan de reportar sin que nadie lo note. A esto se suman desafíos físicos propios de una planta de fundición: degradación de señal WiFi por las estructuras metálicas del horno, sensores que se desalinean por vibración de maquinaria pesada, y puntos de medición de CO₂ cercanos a fuentes de calor que no todos los sensores comerciales soportan. Las actualizaciones normativas también se gestionan de forma manual, sensor por sensor, lo cual es lento y riesgoso si se omite alguno. Relata además un incidente donde tres sensores de la Zona B estuvieron caídos casi 6 horas sin que nadie lo detectara hasta el cambio de turno, dejando a la planta "operando a ciegas" en CO₂ durante ese periodo — al reportarlo a gerencia, no pudo responder con certeza si algo había ocurrido durante ese lapso.
       <br><br>
@@ -345,7 +345,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   </tr>
   <tr>
     <td colspan="2">
-      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Ver entrevista en Microsoft Stream</a>
+      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT">https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215160_upc_edu_pe/IQCDpfLyPE3JSbAYwBJjdvnCAegV0RnbcJdQn_prFi3eCJU?e=B84siT</a>
       <br><br>
       <b>Resumen:</b> El problema principal que comenta es la enorme pérdida de tiempo tratando de organizar datos ambientales que se encuentran dispersos para poder generar reportes. Sufre de frustraciones y estrés por la dificultad de tener que actualizar máquina por máquina y la falta de permisos. Sus expectativas sobre una plataforma web se centran en tener un dashboard donde pueda controlar de manera general la información de los sensores IoT con las mitigaciones automáticas, permitiendo exportar reportes de manera sencilla y configurar los límites legales de forma centralizada.
     </td>
@@ -376,7 +376,7 @@ Las entrevistas fueron grabadas en video previo consentimiento de los participan
   </tr>
   <tr>
     <td colspan="2">
-      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=frhwHe">Ver entrevista en Microsoft Stream</a>
+      <b>Enlace:</b> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?e=frhwHe">https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC3qQs5We4vS6zsu7M-w2DgATcBFhIcHwh6Y3EL3vL9im8?e=frhwHe</a>
       <br><br>
       <b>Resumen:</b> Para Nathaly, la planta debe dejar de reaccionar cuando ya hay personal expuesto: el monitoreo continuo y la automatización deben bajar el tiempo de respuesta ante CO₂ y ruido, reducir alertas críticas con ventilación preventiva y dejar evidencia para auditorías, en lugar de depender de recorridos manuales. Lo que más le quita tiempo es armar reportes a mano, alinear umbrales entre turnos, dar altas y bajas de acceso y coordinar sensores caídos; configurar equipos en papel o Excel no escala entre áreas como soldadura, compresores y calderas.
       <br><br>

@@ -56,7 +56,7 @@
 
 9. Como novena recomendación, para el Trabajo Final conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
 
-<a id="s-about-the-team"></a>
+<a id="s-video-about-the-team"></a>
 ## Video About-the-Team
 
 El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al Sprint 2 de SafePlant (móvil, web, backend e IoT).

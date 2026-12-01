@@ -154,7 +154,7 @@ Los aspectos considerados en el Sprint 1 corresponden a los productos trabajados
 
 El objetivo principal del Sprint 1 fue entregar el primer incremento visible de SafePlant: la landing page desplegada, las vistas de la aplicación web del Encargado de Planta y la autenticación en el backend. El tablero del sprint se gestionó en Trello, donde cada work-item avanzó por los estados To-do, In-Process, To-Review y Done.
 
-**Tablero del Sprint 1:** [Sprint Backlog 1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1)
+**Tablero del Sprint 1:** [https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1](https://trello.com/invite/b/6ac821586e78c0cf18180ab8/ATTIceb3bbc97ae5d0dea9294fb1ee9becb5E0A72C81/sprint-backlog-1)
 
 ![Tablero del Sprint 1 en Trello: To-do, In-Process, To-Review y Done](../../assets/06-capitulo-vi/sprints/sprint-1-trello.png)
 
@@ -183,8 +183,8 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
   </thead>
   <tbody>
     <tr>
-      <td align="left">US01</td>
-      <td align="left">View SafePlant system information</td>
+      <td align="left" rowspan="2">US01</td>
+      <td align="left" rowspan="2">View SafePlant system information</td>
       <td align="left">T01</td>
       <td align="left">Hero, propósito y flujo del sistema</td>
       <td align="left">Maquetar la estructura base de la landing (navbar, hero) y las secciones "Qué es SafePlant", "Monitoreo en tiempo real", "Cómo responde el sistema" y "De la detección a la acción automática".</td>
@@ -193,8 +193,16 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left">Done</td>
     </tr>
     <tr>
-      <td align="left">US02</td>
-      <td align="left">View SafePlant benefits and advantages</td>
+      <td align="left">T22</td>
+      <td align="left">Diseño responsive y navegación interna</td>
+      <td align="left">Adaptar la landing a móvil, tablet y escritorio, y enlazar los ítems de la navbar con anclas a cada sección del sistema.</td>
+      <td align="left">2</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US02</td>
+      <td align="left" rowspan="2">View SafePlant benefits and advantages</td>
       <td align="left">T02</td>
       <td align="left">Sección de beneficios</td>
       <td align="left">Implementar la sección "El valor de SafePlant para tu planta" con las ventajas de la solución.</td>
@@ -203,8 +211,16 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left">Done</td>
     </tr>
     <tr>
-      <td align="left">US05</td>
-      <td align="left">View system technical architecture</td>
+      <td align="left">T23</td>
+      <td align="left">Contenido e íconos de beneficios</td>
+      <td align="left">Redactar los textos de cada beneficio (reducción de la exposición, respuesta automática y trazabilidad) e incorporar los íconos y recursos gráficos de la sección.</td>
+      <td align="left">1</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US05</td>
+      <td align="left" rowspan="2">View system technical architecture</td>
       <td align="left">T03</td>
       <td align="left">Sección de arquitectura técnica</td>
       <td align="left">Implementar la sección que explica la relación entre dispositivos ESP32, IoT Gateway, nube, aplicación móvil y aplicación web.</td>
@@ -213,11 +229,27 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left">Done</td>
     </tr>
     <tr>
-      <td align="left">US06</td>
-      <td align="left">Navigate to the operations mobile app</td>
+      <td align="left">T24</td>
+      <td align="left">Diagrama del flujo de arquitectura</td>
+      <td align="left">Elaborar e integrar en la sección el diagrama visual del recorrido del dato: ESP32 → IoT Gateway → nube → aplicaciones móvil y web.</td>
+      <td align="left">2</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US06</td>
+      <td align="left" rowspan="2">Navigate to the operations mobile app</td>
       <td align="left">T21</td>
       <td align="left">Call-to-action hacia la aplicación móvil</td>
-      <td align="left">Incluir en la landing un acceso identificable a la aplicación móvil del Supervisor de Seguridad, distinto del acceso web. El botón App móvil apunta a https://app.safeplant.io/mobile/login. Ese dominio aún no resuelve y la aplicación móvil no está publicada en este sprint.</td>
+      <td align="left">Incluir en la landing un acceso identificable a la aplicación móvil del Supervisor de Seguridad, distinto del acceso web. El botón App móvil apunta a [https://app.safeplant.io/mobile/login](https://app.safeplant.io/mobile/login). Ese dominio aún no resuelve y la aplicación móvil no está publicada en este sprint.</td>
+      <td align="left">1</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">To-Review</td>
+    </tr>
+    <tr>
+      <td align="left">T25</td>
+      <td align="left">Acceso móvil en menú colapsable y pie de página</td>
+      <td align="left">Incluir el acceso a la aplicación móvil en el menú colapsable de la navbar para pantallas pequeñas y en el pie de página de la landing.</td>
       <td align="left">1</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">To-Review</td>
@@ -227,7 +259,7 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left" rowspan="2">Navigate to the governance and metrics web application</td>
       <td align="left">T04</td>
       <td align="left">Call-to-action hacia la aplicación web</td>
-      <td align="left">Incluir en la landing un acceso identificable a la aplicación web del Encargado de Planta, distinto del acceso móvil. El botón App web apunta a https://app.safeplant.io/web/login. La aplicación publicada en este sprint está en https://safeplant-web-client.vercel.app/signIn; el dominio de la landing aún no resuelve hacia esa URL.</td>
+      <td align="left">Incluir en la landing un acceso identificable a la aplicación web del Encargado de Planta, distinto del acceso móvil. El botón App web apunta a [https://app.safeplant.io/web/login](https://app.safeplant.io/web/login). La aplicación publicada en este sprint está en [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn); el dominio de la landing aún no resuelve hacia esa URL.</td>
       <td align="left">1</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">To-Review</td>
@@ -259,8 +291,8 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left">Done</td>
     </tr>
     <tr>
-      <td align="left">US23</td>
-      <td align="left">Plant metrics dashboard and full history</td>
+      <td align="left" rowspan="2">US23</td>
+      <td align="left" rowspan="2">Plant metrics dashboard and full history</td>
       <td align="left">T08</td>
       <td align="left">Dashboard de métricas e historial</td>
       <td align="left">Implementar el dashboard de métricas por área, el historial de alertas y el gráfico de telemetría, con datos de muestra.</td>
@@ -269,8 +301,16 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left">Done</td>
     </tr>
     <tr>
-      <td align="left">US11</td>
-      <td align="left">Create user accounts as Plant Manager</td>
+      <td align="left">T26</td>
+      <td align="left">Filtros del historial por área y fechas</td>
+      <td align="left">Implementar los filtros por área y rango de fechas en el historial de alertas, con el estado vacío cuando no hay registros.</td>
+      <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US11</td>
+      <td align="left" rowspan="2">Create user accounts as Plant Manager</td>
       <td align="left">T09</td>
       <td align="left">Directorio y creación de cuentas</td>
       <td align="left">Implementar el directorio de cuentas y el panel lateral de creación de cuentas para Safety Supervisors y Plant Managers.</td>
@@ -279,12 +319,28 @@ Las user stories asignadas suman 27 story points, dentro de la velocidad de 30: 
       <td align="left">Done</td>
     </tr>
     <tr>
-      <td align="left">US12</td>
-      <td align="left">Assign user roles and permissions</td>
+      <td align="left">T27</td>
+      <td align="left">Validaciones del formulario de creación de cuentas</td>
+      <td align="left">Validar los campos obligatorios, el formato del correo y el rol seleccionado antes de crear la cuenta, y mostrar los mensajes de error en el panel lateral.</td>
+      <td align="left">2</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left" rowspan="2">US12</td>
+      <td align="left" rowspan="2">Assign user roles and permissions</td>
       <td align="left">T10</td>
       <td align="left">Administración de roles</td>
       <td align="left">Implementar la asignación y modificación de roles desde el directorio de cuentas.</td>
       <td align="left">3</td>
+      <td align="left">Sanchez Gonzales, Gabriel</td>
+      <td align="left">Done</td>
+    </tr>
+    <tr>
+      <td align="left">T28</td>
+      <td align="left">Confirmación y restricción del cambio de rol</td>
+      <td align="left">Mostrar un diálogo de confirmación antes de modificar un rol y ocultar las acciones de administración a las cuentas que no tienen rol Plant Manager.</td>
+      <td align="left">2</td>
       <td align="left">Sanchez Gonzales, Gabriel</td>
       <td align="left">Done</td>
     </tr>
@@ -390,23 +446,23 @@ Se registra el historial completo de los tres repositorios, ya que fueron creado
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Macallys/landing-page | main | [9ba1a93](https://github.com/Macallys/landing-page/commit/9ba1a93dd2923408c13ece85a9839d930a680a1e) | Initial commit | - | 2026-09-09 |
-| Macallys/landing-page | main | [ccefe6d](https://github.com/Macallys/landing-page/commit/ccefe6d1b451594ddc3d8d4898fe4059c8ceac4b) | feat: add landing page | - | 2026-09-09 |
-| Macallys/safeplant-web-client | develop | [695489b](https://github.com/Macallys/safeplant-web-client/commit/695489b12b749aa18fbeffb8f17933abc79fcb33) | initial commit | - | 2026-10-02 |
-| Macallys/safeplant-web-client | develop | [eaec417](https://github.com/Macallys/safeplant-web-client/commit/eaec417bcf9c478464338a9b9c215dec0003cecd) | chore: initial setup | - | 2026-10-02 |
-| Macallys/safeplant-web-client | develop | [5e084de](https://github.com/Macallys/safeplant-web-client/commit/5e084de9ef9c2218d0db995505b3bb7020148986) | feat: add sign up, sign in, metrics, history features and pages | - | 2026-10-04 |
-| Macallys/safeplant-web-client | main | [d1528d7](https://github.com/Macallys/safeplant-web-client/commit/d1528d733763e28654f4201f05a80a7d64a7cbb8) | feat: administracion de roles | - | 2026-10-07 |
-| Macallys/safeplant-web-backend | develop | [7d011b6](https://github.com/Macallys/safeplant-web-backend/commit/7d011b6a4271da4cfaf1fa60a2d22c1194d8ddbf) | chore: initial setup | - | 2026-10-04 |
-| Macallys/safeplant-web-backend | develop | [be399e5](https://github.com/Macallys/safeplant-web-backend/commit/be399e58592de36e84d9ab2269ec784c81393751) | chore: global error and extensions | - | 2026-10-06 |
-| Macallys/safeplant-web-backend | develop | [b2d0c6a](https://github.com/Macallys/safeplant-web-backend/commit/b2d0c6af4c7ba3438b1b175e792b5ae552264ecc) | chore: light cqrs initialization - shared kernel initialization | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [69cd193](https://github.com/Macallys/safeplant-web-backend/commit/69cd1937519e18ed3f3c8a5e42d30ea3f760232b) | feat: sign in endpoints - jwt tokens | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [36fa06f](https://github.com/Macallys/safeplant-web-backend/commit/36fa06f4ceb74c0b09701f7d2f4897a397063ec2) | chore: Swagger UI | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [5abf8c9](https://github.com/Macallys/safeplant-web-backend/commit/5abf8c973ef31ad276c8905e6aacba7be6046b86) | Add or update the Azure App Service build and deployment workflow config | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [57c278c](https://github.com/Macallys/safeplant-web-backend/commit/57c278c1d07f5526e9a1f0e4bc39d9d31373a6e3) | feat: web manager endpoints for user management | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [2c6d416](https://github.com/Macallys/safeplant-web-backend/commit/2c6d416f0c7b02dfbf126c4f32124a1340e0c192) | chore: project refactorization :c | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [1c595f8](https://github.com/Macallys/safeplant-web-backend/commit/1c595f81906741d7a14fbffc4f5478adb6172f77) | Merge branch 'main' of github.com:Macallys/safeplant-web-backend into develop wa | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | develop | [9b8aa1b](https://github.com/Macallys/safeplant-web-backend/commit/9b8aa1bd19cda70722d71097de40466161f151b2) | feat: azure workflow | - | 2026-10-08 |
-| Macallys/safeplant-web-backend | main | [7d738d6](https://github.com/Macallys/safeplant-web-backend/commit/7d738d68e5e7b66e2b1ed12a8eccd2a0b27adab0) | fix: only cloud compilation | - | 2026-10-08 |
+| Macallys/landing-page | main | [https://github.com/Macallys/landing-page/commit/9ba1a93dd2923408c13ece85a9839d930a680a1e](https://github.com/Macallys/landing-page/commit/9ba1a93dd2923408c13ece85a9839d930a680a1e) | Initial commit | - | 2026-09-09 |
+| Macallys/landing-page | main | [https://github.com/Macallys/landing-page/commit/ccefe6d1b451594ddc3d8d4898fe4059c8ceac4b](https://github.com/Macallys/landing-page/commit/ccefe6d1b451594ddc3d8d4898fe4059c8ceac4b) | feat: add landing page | - | 2026-09-09 |
+| Macallys/safeplant-web-client | develop | [https://github.com/Macallys/safeplant-web-client/commit/695489b12b749aa18fbeffb8f17933abc79fcb33](https://github.com/Macallys/safeplant-web-client/commit/695489b12b749aa18fbeffb8f17933abc79fcb33) | initial commit | - | 2026-10-02 |
+| Macallys/safeplant-web-client | develop | [https://github.com/Macallys/safeplant-web-client/commit/eaec417bcf9c478464338a9b9c215dec0003cecd](https://github.com/Macallys/safeplant-web-client/commit/eaec417bcf9c478464338a9b9c215dec0003cecd) | chore: initial setup | - | 2026-10-02 |
+| Macallys/safeplant-web-client | develop | [https://github.com/Macallys/safeplant-web-client/commit/5e084de9ef9c2218d0db995505b3bb7020148986](https://github.com/Macallys/safeplant-web-client/commit/5e084de9ef9c2218d0db995505b3bb7020148986) | feat: add sign up, sign in, metrics, history features and pages | - | 2026-10-04 |
+| Macallys/safeplant-web-client | main | [https://github.com/Macallys/safeplant-web-client/commit/d1528d733763e28654f4201f05a80a7d64a7cbb8](https://github.com/Macallys/safeplant-web-client/commit/d1528d733763e28654f4201f05a80a7d64a7cbb8) | feat: administracion de roles | - | 2026-10-07 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/7d011b6a4271da4cfaf1fa60a2d22c1194d8ddbf](https://github.com/Macallys/safeplant-web-backend/commit/7d011b6a4271da4cfaf1fa60a2d22c1194d8ddbf) | chore: initial setup | - | 2026-10-04 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/be399e58592de36e84d9ab2269ec784c81393751](https://github.com/Macallys/safeplant-web-backend/commit/be399e58592de36e84d9ab2269ec784c81393751) | chore: global error and extensions | - | 2026-10-06 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/b2d0c6af4c7ba3438b1b175e792b5ae552264ecc](https://github.com/Macallys/safeplant-web-backend/commit/b2d0c6af4c7ba3438b1b175e792b5ae552264ecc) | chore: light cqrs initialization - shared kernel initialization | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/69cd1937519e18ed3f3c8a5e42d30ea3f760232b](https://github.com/Macallys/safeplant-web-backend/commit/69cd1937519e18ed3f3c8a5e42d30ea3f760232b) | feat: sign in endpoints - jwt tokens | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/36fa06f4ceb74c0b09701f7d2f4897a397063ec2](https://github.com/Macallys/safeplant-web-backend/commit/36fa06f4ceb74c0b09701f7d2f4897a397063ec2) | chore: Swagger UI | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/5abf8c973ef31ad276c8905e6aacba7be6046b86](https://github.com/Macallys/safeplant-web-backend/commit/5abf8c973ef31ad276c8905e6aacba7be6046b86) | Add or update the Azure App Service build and deployment workflow config | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/57c278c1d07f5526e9a1f0e4bc39d9d31373a6e3](https://github.com/Macallys/safeplant-web-backend/commit/57c278c1d07f5526e9a1f0e4bc39d9d31373a6e3) | feat: web manager endpoints for user management | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/2c6d416f0c7b02dfbf126c4f32124a1340e0c192](https://github.com/Macallys/safeplant-web-backend/commit/2c6d416f0c7b02dfbf126c4f32124a1340e0c192) | chore: project refactorization :c | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/1c595f81906741d7a14fbffc4f5478adb6172f77](https://github.com/Macallys/safeplant-web-backend/commit/1c595f81906741d7a14fbffc4f5478adb6172f77) | Merge branch 'main' of github.com:Macallys/safeplant-web-backend into develop wa | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | develop | [https://github.com/Macallys/safeplant-web-backend/commit/9b8aa1bd19cda70722d71097de40466161f151b2](https://github.com/Macallys/safeplant-web-backend/commit/9b8aa1bd19cda70722d71097de40466161f151b2) | feat: azure workflow | - | 2026-10-08 |
+| Macallys/safeplant-web-backend | main | [https://github.com/Macallys/safeplant-web-backend/commit/7d738d68e5e7b66e2b1ed12a8eccd2a0b27adab0](https://github.com/Macallys/safeplant-web-backend/commit/7d738d68e5e7b66e2b1ed12a8eccd2a0b27adab0) | fix: only cloud compilation | - | 2026-10-08 |
 
 **Repositorio del informe (Reporte)**
 
@@ -414,63 +470,63 @@ Commits realizados sobre el repositorio del informe entre el 20 de septiembre y 
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Macallys/Report | develop | [f9dc3c7](https://github.com/Macallys/Report/commit/f9dc3c757e088e425bb11659906c57452685df45) | Agrega exportacion a PDF e ignora el perfil de Chrome | - | 2026-09-20 |
-| Macallys/Report | develop | [59d61ad](https://github.com/Macallys/Report/commit/59d61adcc4dd0043bb670354df43a1c739d7f2ea) | Update 6. and fix chapter 1 | Updated the text to improve clarity and precision regarding occupational health risks, regulatory compliance, and the implementation of safety systems in the industrial sector. Added references to specific regulations and statistics to support the claims made. | 2026-10-02 |
-| Macallys/Report | develop | [c76e5c9](https://github.com/Macallys/Report/commit/c76e5c9cb6f0c8bfaeeb38570c26b4ad22bff9af) | Document source code management and commit standards | Added details about source code management and commit standards. | 2026-10-04 |
-| Macallys/Report | develop | [b1350fb](https://github.com/Macallys/Report/commit/b1350fbf0d4a8c4a67494952b7ae50381fbc8ea0) | docs: add chapter 5 | - | 2026-10-04 |
-| Macallys/Report | develop | [b4cfb2b](https://github.com/Macallys/Report/commit/b4cfb2b48f2d2b2dbcc040a64912b60e68a4874f) | Merge branch 'develop' of https://github.com/Macallys/Report into develop | - | 2026-10-05 |
-| Macallys/Report | develop | [f9183da](https://github.com/Macallys/Report/commit/f9183dad1b13212934e0e720f5ab1539fb2d1c0e) | roles | - | 2026-10-07 |
-| Macallys/Report | develop | [f68236e](https://github.com/Macallys/Report/commit/f68236e0202a24c10ce1b3740e6619da83896f94) | landing page mobile web browser | - | 2026-10-07 |
-| Macallys/Report | develop | [8cc8512](https://github.com/Macallys/Report/commit/8cc8512096f93fc025498cd7f812a65cf4e4a29c) | Document software development environment configuration | - | 2026-10-07 |
-| Macallys/Report | develop | [cce8238](https://github.com/Macallys/Report/commit/cce8238ec8241232f2125d47521a774f9d440f71) | Document source code style guide and conventions | - | 2026-10-07 |
-| Macallys/Report | develop | [b4bef89](https://github.com/Macallys/Report/commit/b4bef8959ae66a446ea8814488dae55ff701869f) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [52fabcd](https://github.com/Macallys/Report/commit/52fabcd98ffa092220a9ab514407ce73178afe29) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [4dce568](https://github.com/Macallys/Report/commit/4dce5684ad738b23f654295fc2714219cf747002) | Update landing page wireframe | - | 2026-10-07 |
-| Macallys/Report | develop | [b460ffa](https://github.com/Macallys/Report/commit/b460ffabe69bb4be72316e0b67be60cbfb461329) | wireframes section with descriptions and images | - | 2026-10-07 |
-| Macallys/Report | develop | [958245f](https://github.com/Macallys/Report/commit/958245f65289766a5fb7e7aa1a44f7871a9b30fe) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [99c7424](https://github.com/Macallys/Report/commit/99c7424b1dbd0106dff6b704ef712e8634767334) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [5afe6f1](https://github.com/Macallys/Report/commit/5afe6f161516112219824fe5169980c136cd5d40) | Update wireframes in informe.md | - | 2026-10-07 |
-| Macallys/Report | develop | [b0abcdc](https://github.com/Macallys/Report/commit/b0abcdc3401d1c60b68c2f508dd23bd64a0fc175) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [7a1ea3f](https://github.com/Macallys/Report/commit/7a1ea3feac002ba8f0e9e19ac673c2385df8ed46) | Update repository name and source code style guide | - | 2026-10-07 |
-| Macallys/Report | develop | [2276b1d](https://github.com/Macallys/Report/commit/2276b1d61de0145163346766f0fb9499aa528695) | Delete assets/05-capitulo-v/applications/WF_1.png | - | 2026-10-07 |
-| Macallys/Report | develop | [521de2a](https://github.com/Macallys/Report/commit/521de2a0cf25774881e5ac8548917072b2e06381) | Delete assets/05-capitulo-v/applications/WF_2.png | - | 2026-10-07 |
-| Macallys/Report | develop | [2abb624](https://github.com/Macallys/Report/commit/2abb6243f367d1c5bfae2e5bc66a3c55215a1438) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [1a00272](https://github.com/Macallys/Report/commit/1a00272f3f318e8412462580ac08543db9402a45) | Add files via upload | - | 2026-10-07 |
-| Macallys/Report | develop | [71620b3](https://github.com/Macallys/Report/commit/71620b3e5dcd3f8ca22f88b07fb1870688de0b6f) | correciones style | - | 2026-10-07 |
-| Macallys/Report | develop | [e49b979](https://github.com/Macallys/Report/commit/e49b979b54cc8a3dd1bfcfba0c9457f66ad3ad84) | style 2 | - | 2026-10-07 |
-| Macallys/Report | develop | [93aa32d](https://github.com/Macallys/Report/commit/93aa32d80ba21087ee35ce5b6161772ffa393336) | docs: add sprint 1 | - | 2026-10-07 |
-| Macallys/Report | develop | [422a2d2](https://github.com/Macallys/Report/commit/422a2d2f180650c5f2dd5a06f5554b3fba312fb9) | Merge branch 'develop' of https://github.com/Macallys/Report into develop | - | 2026-10-07 |
-| Macallys/Report | develop | [f379e9b](https://github.com/Macallys/Report/commit/f379e9b49dbe7c2c1893d6d142416b501a9db0c8) | correcion 2 | - | 2026-10-07 |
-| Macallys/Report | develop | [676f2e1](https://github.com/Macallys/Report/commit/676f2e1fcaf644af0d9a363598f1a0006ef85d03) | Merge origin/feature/chapter-02 into develop | - | 2026-10-07 |
-| Macallys/Report | develop | [2e4dadf](https://github.com/Macallys/Report/commit/2e4dadf9dd3d88435650babb449f24c355fb819a) | correcciones de referencias | - | 2026-10-07 |
-| Macallys/Report | develop | [16e38ea](https://github.com/Macallys/Report/commit/16e38eaf750e182d96c1c76d64f35c8833e1ad9f) | anexos correccion de link | - | 2026-10-07 |
-| Macallys/Report | develop | [50ddbf8](https://github.com/Macallys/Report/commit/50ddbf8b126025c95fb17d821f32af42a1b506fa) | correcion de imagenes | - | 2026-10-08 |
-| Macallys/Report | develop | [e665320](https://github.com/Macallys/Report/commit/e6653206ef74ca32173df786aba67fdb8c9e947f) | prototipo | - | 2026-10-08 |
-| Macallys/Report | develop | [15d6858](https://github.com/Macallys/Report/commit/15d6858f5a075c267a67c7ace23bda34db2e0a37) | Add wireframes for web and mobile applications | - | 2026-10-08 |
-| Macallys/Report | develop | [fec4345](https://github.com/Macallys/Report/commit/fec434543f402892d28ac979f0a967cd2fea4708) | prototipo web | - | 2026-10-08 |
-| Macallys/Report | develop | [727bd85](https://github.com/Macallys/Report/commit/727bd8549f3f2a015de0abd332a6600af53883a3) | conclusiones | - | 2026-10-08 |
-| Macallys/Report | develop | [1401cde](https://github.com/Macallys/Report/commit/1401cdee7824a36f5c687c999106023742433aba) | add 5.4.2 and 5.4.4 | - | 2026-10-08 |
-| Macallys/Report | develop | [60139e0](https://github.com/Macallys/Report/commit/60139e00153d362f5dc04cacfca416b197d26c77) | Add files via upload | - | 2026-10-08 |
-| Macallys/Report | develop | [d92a231](https://github.com/Macallys/Report/commit/d92a231741f52d6fb27742f2425f037a3d23c5ff) | docs: unificar informe | - | 2026-10-08 |
-| Macallys/Report | develop | [805eaa5](https://github.com/Macallys/Report/commit/805eaa59b3919d2b428b6fbe364d530ec926f3af) | Merge branch 'develop' of https://github.com/Macallys/Report into develop | - | 2026-10-08 |
-| Macallys/Report | develop | [19f6407](https://github.com/Macallys/Report/commit/19f640734cf878303d475f4d2a6640f60dea862c) | conclusiones | - | 2026-10-08 |
-| Macallys/Report | develop | [9ee2820](https://github.com/Macallys/Report/commit/9ee28206343b51e38b23ea65281849bd7d63e81c) | added Cap 6. | Added detailed sections on software configuration management, development environment tools, source code management, and deployment configuration for the SafePlant project. | 2026-10-08 |
-| Macallys/Report | develop | [1ac643c](https://github.com/Macallys/Report/commit/1ac643cd9b31a2fba838d2c9acd248b08ab2c363) | Add deployment status section to informe.md | Added deployment status table for components. | 2026-10-08 |
-| Macallys/Report | develop | [cee28d7](https://github.com/Macallys/Report/commit/cee28d7538d6b436ae5cb7c1480341dd33601813) | chore: update endpoints info | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f9dc3c757e088e425bb11659906c57452685df45](https://github.com/Macallys/Report/commit/f9dc3c757e088e425bb11659906c57452685df45) | Agrega exportacion a PDF e ignora el perfil de Chrome | - | 2026-09-20 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/59d61adcc4dd0043bb670354df43a1c739d7f2ea](https://github.com/Macallys/Report/commit/59d61adcc4dd0043bb670354df43a1c739d7f2ea) | Update 6. and fix chapter 1 | Updated the text to improve clarity and precision regarding occupational health risks, regulatory compliance, and the implementation of safety systems in the industrial sector. Added references to specific regulations and statistics to support the claims made. | 2026-10-02 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/c76e5c9cb6f0c8bfaeeb38570c26b4ad22bff9af](https://github.com/Macallys/Report/commit/c76e5c9cb6f0c8bfaeeb38570c26b4ad22bff9af) | Document source code management and commit standards | Added details about source code management and commit standards. | 2026-10-04 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b1350fbf0d4a8c4a67494952b7ae50381fbc8ea0](https://github.com/Macallys/Report/commit/b1350fbf0d4a8c4a67494952b7ae50381fbc8ea0) | docs: add chapter 5 | - | 2026-10-04 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b4cfb2b48f2d2b2dbcc040a64912b60e68a4874f](https://github.com/Macallys/Report/commit/b4cfb2b48f2d2b2dbcc040a64912b60e68a4874f) | Merge branch 'develop' of [https://github.com/Macallys/Report](https://github.com/Macallys/Report) into develop | - | 2026-10-05 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f9183dad1b13212934e0e720f5ab1539fb2d1c0e](https://github.com/Macallys/Report/commit/f9183dad1b13212934e0e720f5ab1539fb2d1c0e) | roles | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f68236e0202a24c10ce1b3740e6619da83896f94](https://github.com/Macallys/Report/commit/f68236e0202a24c10ce1b3740e6619da83896f94) | landing page mobile web browser | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/8cc8512096f93fc025498cd7f812a65cf4e4a29c](https://github.com/Macallys/Report/commit/8cc8512096f93fc025498cd7f812a65cf4e4a29c) | Document software development environment configuration | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/cce8238ec8241232f2125d47521a774f9d440f71](https://github.com/Macallys/Report/commit/cce8238ec8241232f2125d47521a774f9d440f71) | Document source code style guide and conventions | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b4bef8959ae66a446ea8814488dae55ff701869f](https://github.com/Macallys/Report/commit/b4bef8959ae66a446ea8814488dae55ff701869f) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/52fabcd98ffa092220a9ab514407ce73178afe29](https://github.com/Macallys/Report/commit/52fabcd98ffa092220a9ab514407ce73178afe29) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/4dce5684ad738b23f654295fc2714219cf747002](https://github.com/Macallys/Report/commit/4dce5684ad738b23f654295fc2714219cf747002) | Update landing page wireframe | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b460ffabe69bb4be72316e0b67be60cbfb461329](https://github.com/Macallys/Report/commit/b460ffabe69bb4be72316e0b67be60cbfb461329) | wireframes section with descriptions and images | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/958245f65289766a5fb7e7aa1a44f7871a9b30fe](https://github.com/Macallys/Report/commit/958245f65289766a5fb7e7aa1a44f7871a9b30fe) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/99c7424b1dbd0106dff6b704ef712e8634767334](https://github.com/Macallys/Report/commit/99c7424b1dbd0106dff6b704ef712e8634767334) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/5afe6f161516112219824fe5169980c136cd5d40](https://github.com/Macallys/Report/commit/5afe6f161516112219824fe5169980c136cd5d40) | Update wireframes in informe.md | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/b0abcdc3401d1c60b68c2f508dd23bd64a0fc175](https://github.com/Macallys/Report/commit/b0abcdc3401d1c60b68c2f508dd23bd64a0fc175) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/7a1ea3feac002ba8f0e9e19ac673c2385df8ed46](https://github.com/Macallys/Report/commit/7a1ea3feac002ba8f0e9e19ac673c2385df8ed46) | Update repository name and source code style guide | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/2276b1d61de0145163346766f0fb9499aa528695](https://github.com/Macallys/Report/commit/2276b1d61de0145163346766f0fb9499aa528695) | Delete assets/05-capitulo-v/applications/WF_1.png | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/521de2a0cf25774881e5ac8548917072b2e06381](https://github.com/Macallys/Report/commit/521de2a0cf25774881e5ac8548917072b2e06381) | Delete assets/05-capitulo-v/applications/WF_2.png | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/2abb6243f367d1c5bfae2e5bc66a3c55215a1438](https://github.com/Macallys/Report/commit/2abb6243f367d1c5bfae2e5bc66a3c55215a1438) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/1a00272f3f318e8412462580ac08543db9402a45](https://github.com/Macallys/Report/commit/1a00272f3f318e8412462580ac08543db9402a45) | Add files via upload | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/71620b3e5dcd3f8ca22f88b07fb1870688de0b6f](https://github.com/Macallys/Report/commit/71620b3e5dcd3f8ca22f88b07fb1870688de0b6f) | correciones style | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/e49b979b54cc8a3dd1bfcfba0c9457f66ad3ad84](https://github.com/Macallys/Report/commit/e49b979b54cc8a3dd1bfcfba0c9457f66ad3ad84) | style 2 | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/93aa32d80ba21087ee35ce5b6161772ffa393336](https://github.com/Macallys/Report/commit/93aa32d80ba21087ee35ce5b6161772ffa393336) | docs: add sprint 1 | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/422a2d2f180650c5f2dd5a06f5554b3fba312fb9](https://github.com/Macallys/Report/commit/422a2d2f180650c5f2dd5a06f5554b3fba312fb9) | Merge branch 'develop' of [https://github.com/Macallys/Report](https://github.com/Macallys/Report) into develop | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/f379e9b49dbe7c2c1893d6d142416b501a9db0c8](https://github.com/Macallys/Report/commit/f379e9b49dbe7c2c1893d6d142416b501a9db0c8) | correcion 2 | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/676f2e1fcaf644af0d9a363598f1a0006ef85d03](https://github.com/Macallys/Report/commit/676f2e1fcaf644af0d9a363598f1a0006ef85d03) | Merge origin/feature/chapter-02 into develop | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/2e4dadf9dd3d88435650babb449f24c355fb819a](https://github.com/Macallys/Report/commit/2e4dadf9dd3d88435650babb449f24c355fb819a) | correcciones de referencias | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/16e38eaf750e182d96c1c76d64f35c8833e1ad9f](https://github.com/Macallys/Report/commit/16e38eaf750e182d96c1c76d64f35c8833e1ad9f) | anexos correccion de link | - | 2026-10-07 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/50ddbf8b126025c95fb17d821f32af42a1b506fa](https://github.com/Macallys/Report/commit/50ddbf8b126025c95fb17d821f32af42a1b506fa) | correcion de imagenes | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/e6653206ef74ca32173df786aba67fdb8c9e947f](https://github.com/Macallys/Report/commit/e6653206ef74ca32173df786aba67fdb8c9e947f) | prototipo | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/15d6858f5a075c267a67c7ace23bda34db2e0a37](https://github.com/Macallys/Report/commit/15d6858f5a075c267a67c7ace23bda34db2e0a37) | Add wireframes for web and mobile applications | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/fec434543f402892d28ac979f0a967cd2fea4708](https://github.com/Macallys/Report/commit/fec434543f402892d28ac979f0a967cd2fea4708) | prototipo web | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/727bd8549f3f2a015de0abd332a6600af53883a3](https://github.com/Macallys/Report/commit/727bd8549f3f2a015de0abd332a6600af53883a3) | conclusiones | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/1401cdee7824a36f5c687c999106023742433aba](https://github.com/Macallys/Report/commit/1401cdee7824a36f5c687c999106023742433aba) | add 5.4.2 and 5.4.4 | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/60139e00153d362f5dc04cacfca416b197d26c77](https://github.com/Macallys/Report/commit/60139e00153d362f5dc04cacfca416b197d26c77) | Add files via upload | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/d92a231741f52d6fb27742f2425f037a3d23c5ff](https://github.com/Macallys/Report/commit/d92a231741f52d6fb27742f2425f037a3d23c5ff) | docs: unificar informe | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/805eaa59b3919d2b428b6fbe364d530ec926f3af](https://github.com/Macallys/Report/commit/805eaa59b3919d2b428b6fbe364d530ec926f3af) | Merge branch 'develop' of [https://github.com/Macallys/Report](https://github.com/Macallys/Report) into develop | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/19f640734cf878303d475f4d2a6640f60dea862c](https://github.com/Macallys/Report/commit/19f640734cf878303d475f4d2a6640f60dea862c) | conclusiones | - | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/9ee28206343b51e38b23ea65281849bd7d63e81c](https://github.com/Macallys/Report/commit/9ee28206343b51e38b23ea65281849bd7d63e81c) | added Cap 6. | Added detailed sections on software configuration management, development environment tools, source code management, and deployment configuration for the SafePlant project. | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/1ac643cd9b31a2fba838d2c9acd248b08ab2c363](https://github.com/Macallys/Report/commit/1ac643cd9b31a2fba838d2c9acd248b08ab2c363) | Add deployment status section to informe.md | Added deployment status table for components. | 2026-10-08 |
+| Macallys/Report | develop | [https://github.com/Macallys/Report/commit/cee28d7538d6b436ae5cb7c1480341dd33601813](https://github.com/Macallys/Report/commit/cee28d7538d6b436ae5cb7c1480341dd33601813) | chore: update endpoints info | - | 2026-10-08 |
 
 **Trazabilidad por User Story**
 
 | User Story | Tarea | Commits | Estado |
 | :--- | :--- | :--- | :---: |
-| US01 View SafePlant system information | T01 | `ccefe6d` | Done |
-| US02 View SafePlant benefits and advantages | T02 | `ccefe6d` | Done |
-| US05 View system technical architecture | T03 | `ccefe6d` | Done |
-| US06 Navigate to the operations mobile app | T21 | `ccefe6d` | To-Review |
+| US01 View SafePlant system information | T01, T22 | `ccefe6d` | Done |
+| US02 View SafePlant benefits and advantages | T02, T23 | `ccefe6d` | Done |
+| US05 View system technical architecture | T03, T24 | `ccefe6d` | Done |
+| US06 Navigate to the operations mobile app | T21, T25 | `ccefe6d` | To-Review |
 | US09 Navigate to the governance and metrics web application | T04, T05 | `ccefe6d` | To-Review |
 | US08 Plant Manager sign-in on the web application | T06, T07 | `695489b`, `eaec417`, `5e084de` | Done |
-| US23 Plant metrics dashboard and full history | T08 | `5e084de` | Done |
-| US11 Create user accounts as Plant Manager | T09 | `d1528d7` (vista web), `57c278c` (endpoints) | Done |
-| US12 Assign user roles and permissions | T10 | `d1528d7` (vista web), `57c278c` (endpoints) | Done |
+| US23 Plant metrics dashboard and full history | T08, T26 | `5e084de` | Done |
+| US11 Create user accounts as Plant Manager | T09, T27 | `d1528d7` (vista web), `57c278c` (endpoints) | Done |
+| US12 Assign user roles and permissions | T10, T28 | `d1528d7` (vista web), `57c278c` (endpoints) | Done |
 | TS21 User authentication API endpoint for mobile and web | T12 – T16 | `7d011b6`, `be399e5`, `b2d0c6a`, `69cd193`, `57c278c`, `36fa06f`, `5abf8c9`, `2c6d416`, `9b8aa1b`, `7d738d6` | Done |
 
 
@@ -498,7 +554,7 @@ Al cierre del Sprint 1, la landing page de SafePlant está disponible públicame
 **URL de la aplicación web:** [https://safeplant-web-client.vercel.app/signIn](https://safeplant-web-client.vercel.app/signIn)
 
 
-**URL del backend (cloud):** https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net
+**URL del backend (cloud):** [https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net](https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net)
 
 ![Execution Evidence](../../assets/06-capitulo-vi/sprints/landing.png)
 
@@ -555,7 +611,7 @@ En el Sprint 1 se desplegaron los tres productos implementados. Las plataformas 
 | :--- | :--- | :--- | :--- | :--- |
 | Landing page | `landing-page` | GitHub Pages | [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/) | Publicación desde la rama `main` |
 | Aplicación web | `safeplant-web-client` | Vercel | [https://safeplant-web-client.vercel.app](https://safeplant-web-client.vercel.app) | Integración con GitHub, despliegue automático en cada push |
-| Backend (Cloud API) | `safeplant-web-backend` | Azure App Service (`wa-safeplant-cloudbackend-prod`) | `https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net` | Workflow de GitHub Actions (`5abf8c9`, `9b8aa1b`, `7d738d6`) |
+| Backend (Cloud API) | `safeplant-web-backend` | Azure App Service (`wa-safeplant-cloudbackend-prod`) | `[https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net`](https://wa-safeplant-cloudbackend-prod-hpe0b8bra9ftfshg.canadacentral-01.azurewebsites.net`) | Workflow de GitHub Actions (`5abf8c9`, `9b8aa1b`, `7d738d6`) |
 
 Los pasos realizados fueron los siguientes:
 
@@ -602,3 +658,5 @@ Para el Sprint 2 el equipo adopta los siguientes compromisos:
 ![Team Collaboration Insights](../../assets/06-capitulo-vi/sprints/teamcollab1.png)
 
 ![Team Collaboration Insights](../../assets/06-capitulo-vi/sprints/teamcollab2.png)
+
+---

@@ -602,7 +602,7 @@ SafePlant
 <a id="s-collaboration-insights"></a>
 # Project Report Collaboration Insights
 
-**URL del repositorio (Project Report):** [https://github.com/Macallys/Report.git](https://github.com/Macallys/Report.git)
+**URL del repositorio (Project Report):** https://github.com/Macallys/Report.git
 
 **Entrega:** AV1
 
@@ -626,186 +626,181 @@ SafePlant
 
 <!-- TOC:start -->
 
-- [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
-- [Project Report Collaboration Insights](#project-report-collaboration-insights)
-- [Contenido](#contenido)
-  - [Tabla de contenidos](#tabla-de-contenidos)
-- [Student Outcome](#student-outcome)
-- [Capítulo I: Introducción](#capítulo-i-introducción)
-  - [1.1. Startup Profile](#11-startup-profile)
-    - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
-    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
-  - [1.2. Solution Profile](#12-solution-profile)
-    - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
-    - [1.2.2. Lean UX Process](#122-lean-ux-process)
-      - [1.2.2.1. Lean UX Problem Statements](#1221-lean-ux-problem-statements)
-      - [1.2.2.2. Lean UX Assumptions](#1222-lean-ux-assumptions)
-      - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
-      - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
-  - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
-    - [1.3.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#131-segmento-objetivo-1-supervisor-de-seguridad-app-móvil)
-    - [1.3.2. Segmento objetivo 2: Encargado de Planta (App Web)](#132-segmento-objetivo-2-encargado-de-planta-app-web)
-- [Capítulo II: Requirements Elicitation \& Analysis](#capítulo-ii-requirements-elicitation--analysis)
-  - [2.1. Competidores](#21-competidores)
-    - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
-  - [2.2. Entrevistas](#22-entrevistas)
-    - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
-    - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
-      - [2.2.2.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#2221-segmento-objetivo-1-supervisor-de-seguridad-app-móvil)
-        - [2.2.2.1.1. Entrevista 1](#22211-entrevista-1)
-        - [2.2.2.1.2. Entrevista 2](#22212-entrevista-2)
-        - [2.2.2.1.3. Entrevista 3](#22213-entrevista-3)
-      - [2.2.2.2. Segmento objetivo 2: Encargado de Planta (App Web)](#2222-segmento-objetivo-2-encargado-de-planta-app-web)
-        - [2.2.2.2.1. Entrevista 1](#22221-entrevista-1)
-        - [2.2.2.2.2. Entrevista 2](#22222-entrevista-2)
-        - [2.2.2.2.3. Entrevista 3](#22223-entrevista-3)
-    - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-      - [2.2.3.1. Hallazgos del segmento Supervisor de Seguridad](#2231-hallazgos-del-segmento-supervisor-de-seguridad)
-      - [2.2.3.2. Hallazgos del segmento Encargado de Planta](#2232-hallazgos-del-segmento-encargado-de-planta)
-      - [2.2.3.3. Patrones transversales y divergencias de rol](#2233-patrones-transversales-y-divergencias-de-rol)
-      - [2.2.3.4. Contrastación con las hipótesis Lean UX](#2234-contrastación-con-las-hipótesis-lean-ux)
-      - [2.2.3.5. Insights que alimentan el needfinding y el EventStorming](#2235-insights-que-alimentan-el-needfinding-y-el-eventstorming)
-  - [2.3. Needfinding](#23-needfinding)
-    - [2.3.1. User Personas](#231-user-personas)
-    - [2.3.2. User Task Matrix](#232-user-task-matrix)
-    - [2.3.3. User Journey Mapping](#233-user-journey-mapping)
-    - [2.3.4. Empathy Mapping](#234-empathy-mapping)
-  - [2.4. Big Picture EventStorming](#24-big-picture-eventstorming)
-  - [2.5. Ubiquitous Language](#25-ubiquitous-language)
-- [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
-  - [3.1. User Stories and Technical Stories](#31-user-stories-and-technical-stories)
-  - [3.2. Impact Mapping](#32-impact-mapping)
-  - [3.3. Product Backlog](#33-product-backlog)
-- [Capítulo IV: Solution Software Design](#capítulo-iv-solution-software-design)
-  - [4.1. Strategic-Level Domain-Driven Design](#41-strategic-level-domain-driven-design)
-    - [4.1.1. Design-Level EventStorming](#411-design-level-eventstorming)
-      - [4.1.1.1. Candidate Context Discovery](#4111-candidate-context-discovery)
-      - [4.1.1.2. Domain Message Flows Modeling](#4112-domain-message-flows-modeling)
-      - [4.1.1.3. Bounded Context Canvases](#4113-bounded-context-canvases)
-    - [4.1.2. Context Mapping](#412-context-mapping)
-    - [4.1.3. Software Architecture](#413-software-architecture)
-      - [4.1.3.1. Software Architecture System Landscape Diagram](#4131-software-architecture-system-landscape-diagram)
-      - [4.1.3.2. Software Architecture Context Level Diagrams](#4132-software-architecture-context-level-diagrams)
-      - [4.1.3.3. Software Architecture Container Level Diagrams](#4133-software-architecture-container-level-diagrams)
-      - [4.1.3.4. Software Architecture Deployment Diagrams](#4134-software-architecture-deployment-diagrams)
-  - [4.2. Tactical-Level Domain-Driven Design](#42-tactical-level-domain-driven-design)
-    - [4.2.1. Bounded Context: Plant Monitoring](#421-bounded-context-plant-monitoring)
-      - [4.2.1.1. Domain Layer](#4211-domain-layer)
-      - [4.2.1.2. Interface Layer](#4212-interface-layer)
-      - [4.2.1.3. Application Layer](#4213-application-layer)
-      - [4.2.1.4. Infrastructure Layer](#4214-infrastructure-layer)
-      - [4.2.1.5. Bounded Context Software Architecture Component Level Diagrams](#4215-bounded-context-software-architecture-component-level-diagrams)
-      - [4.2.1.6. Bounded Context Software Architecture Code Level Diagrams](#4216-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.1.6.1. Bounded Context Domain Layer Class Diagrams](#42161-bounded-context-domain-layer-class-diagrams)
-        - [4.2.1.6.2. Bounded Context Database Design Diagram](#42162-bounded-context-database-design-diagram)
-    - [4.2.2. Bounded Context: Safety \& Actuation](#422-bounded-context-safety--actuation)
-      - [4.2.2.1. Domain Layer](#4221-domain-layer)
-      - [4.2.2.2. Interface Layer](#4222-interface-layer)
-      - [4.2.2.3. Application Layer](#4223-application-layer)
-      - [4.2.2.4. Infrastructure Layer](#4224-infrastructure-layer)
-      - [4.2.2.5. Bounded Context Software Architecture Component Level Diagrams](#4225-bounded-context-software-architecture-component-level-diagrams)
-      - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#4226-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#42261-bounded-context-domain-layer-class-diagrams)
-        - [4.2.2.6.2. Bounded Context Database Design Diagram](#42262-bounded-context-database-design-diagram)
-    - [4.2.3. Bounded Context: Device \& Edge Management](#423-bounded-context-device--edge-management)
-      - [4.2.3.1. Domain Layer](#4231-domain-layer)
-      - [4.2.3.2. Interface Layer](#4232-interface-layer)
-      - [4.2.3.3. Application Layer](#4233-application-layer)
-      - [4.2.3.4. Infrastructure Layer](#4234-infrastructure-layer)
-      - [4.2.3.5. Bounded Context Software Architecture Component Level Diagrams](#4235-bounded-context-software-architecture-component-level-diagrams)
-      - [4.2.3.6. Bounded Context Software Architecture Code Level Diagrams](#4236-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.3.6.1. Bounded Context Domain Layer Class Diagrams](#42361-bounded-context-domain-layer-class-diagrams)
-        - [4.2.3.6.2. Bounded Context Database Design Diagram](#42362-bounded-context-database-design-diagram)
-    - [4.2.4. Bounded Context: Identity \& Access](#424-bounded-context-identity--access)
-      - [4.2.4.1. Domain Layer](#4241-domain-layer)
-      - [4.2.4.2. Interface Layer](#4242-interface-layer)
-      - [4.2.4.3. Application Layer](#4243-application-layer)
-      - [4.2.4.4. Infrastructure Layer](#4244-infrastructure-layer)
-      - [4.2.4.5. Bounded Context Software Architecture Component Level Diagrams](#4245-bounded-context-software-architecture-component-level-diagrams)
-      - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#4246-bounded-context-software-architecture-code-level-diagrams)
-        - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#42461-bounded-context-domain-layer-class-diagrams)
-        - [4.2.4.6.2. Bounded Context Database Design Diagram](#42462-bounded-context-database-design-diagram)
-- [Capítulo V: Solution UI/UX Design](#capítulo-v-solution-uiux-design)
-  - [5.1. Style Guidelines](#51-style-guidelines)
-    - [5.1.1. General Style Guidelines](#511-general-style-guidelines)
-    - [5.1.2. Web, Mobile and IoT Style Guidelines](#512-web-mobile-and-iot-style-guidelines)
-  - [5.2. Information Architecture](#52-information-architecture)
-    - [5.2.1. Organization Systems](#521-organization-systems)
-    - [5.2.2. Labeling Systems](#522-labeling-systems)
-    - [5.2.3. SEO Tags and Meta Tags](#523-seo-tags-and-meta-tags)
-    - [5.2.4. Searching Systems](#524-searching-systems)
-    - [5.2.5. Navigation Systems](#525-navigation-systems)
-  - [5.3. Landing Page UI Design](#53-landing-page-ui-design)
-    - [5.3.1. Landing Page Wireframe](#531-landing-page-wireframe)
-    - [5.3.2. Landing Page Mock-up](#532-landing-page-mock-up)
-  - [5.4. Applications UX/UI Design](#54-applications-uxui-design)
-    - [5.4.1. Applications Wireframes](#541-applications-wireframes)
-    - [5.4.2. Applications Wireflow Diagrams](#542-applications-wireflow-diagrams)
-    - [5.4.3. Applications Mock-ups](#543-applications-mock-ups)
-    - [5.4.4. Applications User Flow Diagrams](#544-applications-user-flow-diagrams)
-  - [5.5. Applications Prototyping](#55-applications-prototyping)
-    - [5.5.1. Criterios de diseño y decisiones de interacción](#551-criterios-de-diseño-y-decisiones-de-interacción)
-    - [5.5.2. Prototipos web de escritorio y móvil](#552-prototipos-web-de-escritorio-y-móvil)
-  - [5.6. IoT Device Design](#56-iot-device-design)
-- [Capítulo VI: Product Implementation, Validation \& Deployment](#capítulo-vi-product-implementation-validation--deployment)
-  - [6.1. Software Configuration Management](#61-software-configuration-management)
-    - [6.1.1. Software Development Environment Configuration](#611-software-development-environment-configuration)
-    - [6.1.2. Source Code Management](#612-source-code-management)
-    - [6.1.3. Source Code Style Guide \& Conventions](#613-source-code-style-guide--conventions)
-    - [6.1.4. Software Deployment Configuration](#614-software-deployment-configuration)
-  - [6.2. Landing Page, Services \& Applications Implementation](#62-landing-page-services--applications-implementation)
-    - [6.2.1. Sprint 1](#621-sprint-1)
-      - [6.2.1.1. Sprint Planning 1](#6211-sprint-planning-1)
-      - [6.2.1.2. Aspect Leaders and Collaborators](#6212-aspect-leaders-and-collaborators)
-      - [6.2.1.3. Sprint Backlog 1](#6213-sprint-backlog-1)
-      - [6.2.1.4. Development Evidence for Sprint Review](#6214-development-evidence-for-sprint-review)
-      - [6.2.1.5. Testing Suite Evidence for Sprint Review](#6215-testing-suite-evidence-for-sprint-review)
-      - [6.2.1.6. Execution Evidence for Sprint Review](#6216-execution-evidence-for-sprint-review)
-      - [6.2.1.7. Services Documentation Evidence for Sprint Review](#6217-services-documentation-evidence-for-sprint-review)
-      - [6.2.1.8. Software Deployment Evidence for Sprint Review](#6218-software-deployment-evidence-for-sprint-review)
-      - [6.2.1.9. Team Collaboration Insights during Sprint](#6219-team-collaboration-insights-during-sprint)
-    - [6.2.2. Sprint 2](#622-sprint-2)
-      - [6.2.2.1. Sprint Planning 2](#6221-sprint-planning-2)
-      - [6.2.2.2. Aspect Leaders and Collaborators](#6222-aspect-leaders-and-collaborators)
-      - [6.2.2.3. Sprint Backlog 2](#6223-sprint-backlog-2)
-      - [6.2.2.4. Development Evidence for Sprint Review](#6224-development-evidence-for-sprint-review)
-      - [6.2.2.5. Testing Suite Evidence for Sprint Review](#6225-testing-suite-evidence-for-sprint-review)
-      - [Pruebas de Backend realizadas](#pruebas-de-backend-realizadas)
-      - [Pruebas de Frontend realizadas](#pruebas-de-frontend-realizadas)
-      - [Pruebas de Mobile realizadas](#pruebas-de-mobile-realizadas)
-      - [6.2.2.6. Execution Evidence for Sprint Review](#6226-execution-evidence-for-sprint-review)
-      - [6.2.2.7. Services Documentation Evidence for Sprint Review](#6227-services-documentation-evidence-for-sprint-review)
-      - [6.2.2.8. Software Deployment Evidence for Sprint Review](#6228-software-deployment-evidence-for-sprint-review)
-      - [6.2.2.9. Team Collaboration Insights during Sprint](#6229-team-collaboration-insights-during-sprint)
-    - [6.2.3. Sprint 3](#623-sprint-3)
-      - [6.2.3.1. Sprint Planning 3](#6231-sprint-planning-3)
-      - [6.2.3.2. Aspect Leaders and Collaborators](#6232-aspect-leaders-and-collaborators)
-      - [6.2.3.3. Sprint Backlog 3](#6233-sprint-backlog-3)
-      - [6.2.3.4. Development Evidence for Sprint Review](#6234-development-evidence-for-sprint-review)
-      - [6.2.3.5. Testing Suite Evidence for Sprint Review](#6235-testing-suite-evidence-for-sprint-review)
-      - [6.2.3.6. Execution Evidence for Sprint Review](#6236-execution-evidence-for-sprint-review)
-      - [6.2.3.7. Services Documentation Evidence for Sprint Review](#6237-services-documentation-evidence-for-sprint-review)
-      - [6.2.3.8. Software Deployment Evidence for Sprint Review](#6238-software-deployment-evidence-for-sprint-review)
-      - [6.2.3.9. Team Collaboration Insights during Sprint](#6239-team-collaboration-insights-during-sprint)
-  - [6.3. Validation Interviews](#63-validation-interviews)
-    - [6.3.1. Diseño de Entrevistas](#631-diseño-de-entrevistas)
-    - [6.3.2. Registro de Entrevistas](#632-registro-de-entrevistas)
-    - [6.3.3. Evaluaciones según heurísticas](#633-evaluaciones-según-heurísticas)
-  - [6.4. Video About-the-Product](#64-video-about-the-product)
-- [Conclusiones](#conclusiones)
-  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
-    - [Conclusiones](#conclusiones-1)
-    - [Recomendaciones](#recomendaciones)
-  - [Video About-the-Team](#video-about-the-team)
-- [Bibliografía](#bibliografía)
-  - [Normativa y salud ocupacional](#normativa-y-salud-ocupacional)
-  - [Descubrimiento y diseño del dominio](#descubrimiento-y-diseño-del-dominio)
-  - [Tecnologías y estándares IoT](#tecnologías-y-estándares-iot)
-- [Anexos](#anexos)
-  - [Videos de Exposiciones](#videos-de-exposiciones)
-  - [Videos de producto](#videos-de-producto)
-  - [Repositorios y artefactos](#repositorios-y-artefactos)
-  - [Entrevistas](#entrevistas)
+- [Student Outcome](#s-student-outcome)
+- [Capítulo I: Introducción](#s-cap-i)
+    - [1.1. Startup Profile](#s-1-1)
+        - [1.1.1. Descripción de la Startup](#s-1-1-1)
+        - [1.1.2. Perfiles de integrantes del equipo](#s-1-1-2)
+    - [1.2. Solution Profile](#s-1-2)
+        - [1.2.1. Antecedentes y problemática](#s-1-2-1)
+        - [1.2.2. Lean UX Process](#s-1-2-2)
+            - [1.2.2.1. Lean UX Problem Statements](#s-1-2-2-1)
+            - [1.2.2.2. Lean UX Assumptions](#s-1-2-2-2)
+            - [1.2.2.3. Lean UX Hypothesis Statements](#s-1-2-2-3)
+            - [1.2.2.4. Lean UX Canvas](#s-1-2-2-4)
+    - [1.3. Segmentos objetivo](#s-1-3)
+        - [1.3.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#s-1-3-1)
+        - [1.3.2. Segmento objetivo 2: Encargado de Planta (App Web)](#s-1-3-2)
+- [Capítulo II: Requirements Elicitation & Analysis](#s-cap-ii)
+    - [2.1. Competidores](#s-2-1)
+        - [2.1.1. Análisis competitivo](#s-2-1-1)
+    - [2.2. Entrevistas](#s-2-2)
+        - [2.2.1. Diseño de entrevistas](#s-2-2-1)
+        - [2.2.2. Registro de entrevistas](#s-2-2-2)
+            - [2.2.2.1. Segmento objetivo 1: Supervisor de Seguridad (App Móvil)](#s-2-2-2-1)
+                - [2.2.2.1.1. Entrevista 1](#s-2-2-2-1-1)
+                - [2.2.2.1.2. Entrevista 2](#s-2-2-2-1-2)
+                - [2.2.2.1.3. Entrevista 3](#s-2-2-2-1-3)
+            - [2.2.2.2. Segmento objetivo 2: Encargado de Planta (App Web)](#s-2-2-2-2)
+                - [2.2.2.2.1. Entrevista 1](#s-2-2-2-2-1)
+                - [2.2.2.2.2. Entrevista 2](#s-2-2-2-2-2)
+                - [2.2.2.2.3. Entrevista 3](#s-2-2-2-2-3)
+        - [2.2.3. Análisis de entrevistas](#s-2-2-3)
+            - [2.2.3.1. Hallazgos del segmento Supervisor de Seguridad](#s-2-2-3-1)
+            - [2.2.3.2. Hallazgos del segmento Encargado de Planta](#s-2-2-3-2)
+            - [2.2.3.3. Patrones transversales y divergencias de rol](#s-2-2-3-3)
+            - [2.2.3.4. Contrastación con las hipótesis Lean UX](#s-2-2-3-4)
+            - [2.2.3.5. Insights que alimentan el needfinding y el EventStorming](#s-2-2-3-5)
+    - [2.3. Needfinding](#s-2-3)
+        - [2.3.1. User Personas](#s-2-3-1)
+        - [2.3.2. User Task Matrix](#s-2-3-2)
+        - [2.3.3. User Journey Mapping](#s-2-3-3)
+        - [2.3.4. Empathy Mapping](#s-2-3-4)
+    - [2.4. Big Picture EventStorming](#s-2-4)
+    - [2.5. Ubiquitous Language](#s-2-5)
+- [Capítulo III: Requirements Specification](#s-cap-iii)
+    - [3.1. User Stories and Technical Stories](#s-3-1)
+    - [3.2. Impact Mapping](#s-3-2)
+    - [3.3. Product Backlog](#s-3-3)
+- [Capítulo IV: Solution Software Design](#s-cap-iv)
+    - [4.1. Strategic-Level Domain-Driven Design](#s-4-1)
+        - [4.1.1. Design-Level EventStorming](#s-4-1-1)
+            - [4.1.1.1. Candidate Context Discovery](#s-4-1-1-1)
+            - [4.1.1.2. Domain Message Flows Modeling](#s-4-1-1-2)
+            - [4.1.1.3. Bounded Context Canvases](#s-4-1-1-3)
+        - [4.1.2. Context Mapping](#s-4-1-2)
+        - [4.1.3. Software Architecture](#s-4-1-3)
+            - [4.1.3.1. Software Architecture System Landscape Diagram](#s-4-1-3-1)
+            - [4.1.3.2. Software Architecture Context Level Diagrams](#s-4-1-3-2)
+            - [4.1.3.3. Software Architecture Container Level Diagrams](#s-4-1-3-3)
+            - [4.1.3.4. Software Architecture Deployment Diagrams](#s-4-1-3-4)
+    - [4.2. Tactical-Level Domain-Driven Design](#s-4-2)
+        - [4.2.1. Bounded Context: Plant Monitoring](#s-4-2-1)
+            - [4.2.1.1. Domain Layer](#s-4-2-1-1)
+            - [4.2.1.2. Interface Layer](#s-4-2-1-2)
+            - [4.2.1.3. Application Layer](#s-4-2-1-3)
+            - [4.2.1.4. Infrastructure Layer](#s-4-2-1-4)
+            - [4.2.1.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-1-5)
+            - [4.2.1.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-1-6)
+                - [4.2.1.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-1-6-1)
+                - [4.2.1.6.2. Bounded Context Database Design Diagram](#s-4-2-1-6-2)
+        - [4.2.2. Bounded Context: Safety & Actuation](#s-4-2-2)
+            - [4.2.2.1. Domain Layer](#s-4-2-2-1)
+            - [4.2.2.2. Interface Layer](#s-4-2-2-2)
+            - [4.2.2.3. Application Layer](#s-4-2-2-3)
+            - [4.2.2.4. Infrastructure Layer](#s-4-2-2-4)
+            - [4.2.2.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-2-5)
+            - [4.2.2.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-2-6)
+                - [4.2.2.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-2-6-1)
+                - [4.2.2.6.2. Bounded Context Database Design Diagram](#s-4-2-2-6-2)
+        - [4.2.3. Bounded Context: Device & Edge Management](#s-4-2-3)
+            - [4.2.3.1. Domain Layer](#s-4-2-3-1)
+            - [4.2.3.2. Interface Layer](#s-4-2-3-2)
+            - [4.2.3.3. Application Layer](#s-4-2-3-3)
+            - [4.2.3.4. Infrastructure Layer](#s-4-2-3-4)
+            - [4.2.3.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-3-5)
+            - [4.2.3.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-3-6)
+                - [4.2.3.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-3-6-1)
+                - [4.2.3.6.2. Bounded Context Database Design Diagram](#s-4-2-3-6-2)
+        - [4.2.4. Bounded Context: Identity & Access](#s-4-2-4)
+            - [4.2.4.1. Domain Layer](#s-4-2-4-1)
+            - [4.2.4.2. Interface Layer](#s-4-2-4-2)
+            - [4.2.4.3. Application Layer](#s-4-2-4-3)
+            - [4.2.4.4. Infrastructure Layer](#s-4-2-4-4)
+            - [4.2.4.5. Bounded Context Software Architecture Component Level Diagrams](#s-4-2-4-5)
+            - [4.2.4.6. Bounded Context Software Architecture Code Level Diagrams](#s-4-2-4-6)
+                - [4.2.4.6.1. Bounded Context Domain Layer Class Diagrams](#s-4-2-4-6-1)
+                - [4.2.4.6.2. Bounded Context Database Design Diagram](#s-4-2-4-6-2)
+- [Capítulo V: Solution UI/UX Design](#s-cap-v)
+    - [5.1. Style Guidelines](#s-5-1)
+        - [5.1.1. General Style Guidelines](#s-5-1-1)
+        - [5.1.2. Web, Mobile and IoT Style Guidelines](#s-5-1-2)
+    - [5.2. Information Architecture](#s-5-2)
+        - [5.2.1. Organization Systems](#s-5-2-1)
+        - [5.2.2. Labeling Systems](#s-5-2-2)
+        - [5.2.3. SEO Tags and Meta Tags](#s-5-2-3)
+        - [5.2.4. Searching Systems](#s-5-2-4)
+        - [5.2.5. Navigation Systems](#s-5-2-5)
+    - [5.3. Landing Page UI Design](#s-5-3)
+        - [5.3.1. Landing Page Wireframe](#s-5-3-1)
+        - [5.3.2. Landing Page Mock-up](#s-5-3-2)
+    - [5.4. Applications UX/UI Design](#s-5-4)
+        - [5.4.1. Applications Wireframes](#s-5-4-1)
+        - [5.4.2. Applications Wireflow Diagrams](#s-5-4-2)
+        - [5.4.3. Applications Mock-ups](#s-5-4-3)
+        - [5.4.4. Applications User Flow Diagrams](#s-5-4-4)
+    - [5.5. Applications Prototyping](#s-5-5)
+        - [5.5.1. Criterios de diseño y decisiones de interacción](#s-5-5-1)
+        - [5.5.2. Prototipos web de escritorio y móvil](#s-5-5-2)
+    - [5.6. IoT Device Design](#s-5-6)
+- [Capítulo VI: Product Implementation, Validation & Deployment](#s-cap-vi)
+    - [6.1. Software Configuration Management](#s-6-1)
+        - [6.1.1. Software Development Environment Configuration](#s-6-1-1)
+        - [6.1.2. Source Code Management](#s-6-1-2)
+        - [6.1.3. Source Code Style Guide & Conventions](#s-6-1-3)
+        - [6.1.4. Software Deployment Configuration](#s-6-1-4)
+    - [6.2. Landing Page, Services & Applications Implementation](#s-6-2)
+        - [6.2.1. Sprint 1](#s-6-2-1)
+            - [6.2.1.1. Sprint Planning 1](#s-6-2-1-1)
+            - [6.2.1.2. Aspect Leaders and Collaborators](#s-6-2-1-2)
+            - [6.2.1.3. Sprint Backlog 1](#s-6-2-1-3)
+            - [6.2.1.4. Development Evidence for Sprint Review](#s-6-2-1-4)
+            - [6.2.1.5. Testing Suite Evidence for Sprint Review](#s-6-2-1-5)
+            - [6.2.1.6. Execution Evidence for Sprint Review](#s-6-2-1-6)
+            - [6.2.1.7. Services Documentation Evidence for Sprint Review](#s-6-2-1-7)
+            - [6.2.1.8. Software Deployment Evidence for Sprint Review](#s-6-2-1-8)
+            - [6.2.1.9. Team Collaboration Insights during Sprint](#s-6-2-1-9)
+        - [6.2.2. Sprint 2](#s-6-2-2)
+            - [6.2.2.1. Sprint Planning 2](#s-6-2-2-1)
+            - [6.2.2.2. Aspect Leaders and Collaborators](#s-6-2-2-2)
+            - [6.2.2.3. Sprint Backlog 2](#s-6-2-2-3)
+            - [6.2.2.4. Development Evidence for Sprint Review](#s-6-2-2-4)
+            - [6.2.2.5. Testing Suite Evidence for Sprint Review](#s-6-2-2-5)
+            - [Pruebas de Backend realizadas](#s-pruebas-de-backend-realizadas)
+            - [Pruebas de Frontend realizadas](#s-pruebas-de-frontend-realizadas)
+            - [Pruebas de Mobile realizadas](#s-pruebas-de-mobile-realizadas)
+            - [6.2.2.6. Execution Evidence for Sprint Review](#s-6-2-2-6)
+            - [6.2.2.7. Services Documentation Evidence for Sprint Review](#s-6-2-2-7)
+            - [6.2.2.8. Software Deployment Evidence for Sprint Review](#s-6-2-2-8)
+            - [6.2.2.9. Team Collaboration Insights during Sprint](#s-6-2-2-9)
+        - [6.2.3. Sprint 3](#s-6-2-3)
+            - [6.2.3.1. Sprint Planning 3](#s-6-2-3-1)
+            - [6.2.3.2. Aspect Leaders and Collaborators](#s-6-2-3-2)
+            - [6.2.3.3. Sprint Backlog 3](#s-6-2-3-3)
+            - [6.2.3.4. Development Evidence for Sprint Review](#s-6-2-3-4)
+            - [6.2.3.5. Testing Suite Evidence for Sprint Review](#s-6-2-3-5)
+            - [6.2.3.6. Execution Evidence for Sprint Review](#s-6-2-3-6)
+            - [6.2.3.7. Services Documentation Evidence for Sprint Review](#s-6-2-3-7)
+            - [6.2.3.8. Software Deployment Evidence for Sprint Review](#s-6-2-3-8)
+            - [6.2.3.9. Team Collaboration Insights during Sprint](#s-6-2-3-9)
+    - [6.3. Validation Interviews](#s-6-3)
+        - [6.3.1. Diseño de Entrevistas](#s-6-3-1)
+        - [6.3.2. Registro de Entrevistas](#s-6-3-2)
+        - [6.3.3. Evaluaciones según heurísticas](#s-6-3-3)
+    - [6.4. Video About-the-Product](#s-6-4)
+- [Conclusiones](#s-conclusiones)
+        - [Conclusiones](#s-conclusiones-conclusiones)
+        - [Recomendaciones](#s-recomendaciones)
+    - [Video About-the-Team](#s-video-about-the-team)
+- [Bibliografía](#s-bibliografia)
+    - [Normativa y salud ocupacional](#s-normativa-y-salud-ocupacional)
+    - [Descubrimiento y diseño del dominio](#s-descubrimiento-y-diseno-del-dominio)
+    - [Tecnologías y estándares IoT](#s-tecnologias-y-estandares-iot)
+- [Anexos](#s-anexos)
+    - [Videos de Exposiciones](#s-anexo-videos-exposiciones)
+    - [Videos de producto](#s-videos-de-producto)
+    - [Repositorios y artefactos](#s-anexo-repositorios)
+    - [Entrevistas](#s-anexo-entrevistas)
 
 <!-- TOC:end -->
 
@@ -1686,9 +1681,9 @@ Segmento Objetivo: Encargado de Planta:
 <a id="s-2-4"></a>
 ## 2.4. Big Picture EventStorming
 
-A partir de las entrevistas, personas y journeys del needfinding, el equipo realizó una sesión de **Big Picture EventStorming** para descubrir el lenguaje del dominio SafePlant. Se trabajó sobre un mismo [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821), avanzando por capas: primero eventos, luego orden temporal, hotspots, pivotes, comandos, políticas, read models, sistemas externos, agregados y, finalmente, candidatos a bounded contexts. El resultado agrupa el flujo en cuatro bloques: Accounts and Sessions, Plant Setup, Sensing and Ingest, y Risk Detection and Actuation.
+A partir de las entrevistas, personas y journeys del needfinding, el equipo realizó una sesión de **Big Picture EventStorming** para descubrir el lenguaje del dominio SafePlant. Se trabajó sobre un mismo [tablero digital en Miro](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821), avanzando por capas: primero eventos, luego orden temporal, hotspots, pivotes, comandos, políticas, read models, sistemas externos, agregados y, finalmente, candidatos a bounded contexts. El resultado agrupa el flujo en cuatro bloques: Accounts and Sessions, Plant Setup, Sensing and Ingest, y Risk Detection and Actuation.
 
-**Tablero Miro:** [https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821)
+**Tablero Miro:** [Big Picture EventStorming — SafePlant](https://miro.com/app/board/uXjVHoeD1bM=/?share_link_id=724295404821)
 
 ![Big Picture EventStorming — vista general](../assets/02-capitulo-ii/eventstorming/big-picture-eventstorming.png)
 
@@ -4646,7 +4641,7 @@ Finalmente se encerraron los bloques del tablero como los cuatro bounded context
 
 ![Design-Level EventStorming — Paso 10: Bounded Contexts](../assets/04-capitulo-iv/ddd/es-10-bounded-contexts.jpg)
 
-EventStorming completo: [https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ)
+EventStorming completo: [ver en Miro](https://miro.com/app/dashboard/space/2rIhoPYmRYvJJWSdjnYfNQ)
 
 <a id="s-4-1-1-1"></a>
 #### 4.1.1.1. Candidate Context Discovery
@@ -4698,7 +4693,7 @@ Los contextos candidatos se identificaron aplicando la heurística de **un Bound
 <a id="s-4-1-1-2"></a>
 #### 4.1.1.2. Domain Message Flows Modeling
 
-Con los cuatro bounded contexts ya delimitados, el equipo modeló cómo colaboran para resolver casos de uso de SafePlant mediante **Domain Message Flow Modelling** ([https://github.com/ddd-crew/domain-message-flow-modelling](https://github.com/ddd-crew/domain-message-flow-modelling)). Cada diagrama es un escenario de 5 a 9 mensajes numerados (comando, evento o consulta) en formato combinado: nombre, orden y payload. MQTT y el hardware de campo son sistemas; el Edge no es un quinto contexto ni un “IoT Gateway”.
+Con los cuatro bounded contexts ya delimitados, el equipo modeló cómo colaboran para resolver casos de uso de SafePlant mediante **Domain Message Flow Modelling** ([ddd-crew](https://github.com/ddd-crew/domain-message-flow-modelling)). Cada diagrama es un escenario de 5 a 9 mensajes numerados (comando, evento o consulta) en formato combinado: nombre, orden y payload. MQTT y el hardware de campo son sistemas; el Edge no es un quinto contexto ni un “IoT Gateway”.
 
 **Notación.** Persona = Supervisor o Plant manager; nube = bounded context; engranaje = broker MQTT y hardware Device; recuadro = comando, evento o consulta (la consulta lleva request y response en el mismo recuadro); flecha discontinua = emisor hacia receptor.
 
@@ -4727,7 +4722,7 @@ Con los cuatro bounded contexts ya delimitados, el equipo modeló cómo colabora
 <a id="s-4-1-1-3"></a>
 #### 4.1.1.3. Bounded Context Canvases
 
-Cada contexto candidato se documentó con un **Bounded Context Canvas** ([https://github.com/ddd-crew/bounded-context-canvas](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
+Cada contexto candidato se documentó con un **Bounded Context Canvas** ([ddd-crew](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
 
 Los cuatro canvases se leen en conjunto: el límite de un contexto no se define por lo que contiene, sino por lo que se niega a decidir. Esa frontera es la que evita que la lógica de seguridad ocupacional se filtre al inventario de dispositivos o al módulo de sesiones.
 
@@ -4823,7 +4818,7 @@ Las **preguntas abiertas** de los canvases quedan registradas de forma deliberad
 
 <a id="s-4-1-2"></a>#### 4.1.1.3. Bounded Context Canvases
 
-Cada contexto candidato se documentó con un **Bounded Context Canvas** ([https://github.com/ddd-crew/bounded-context-canvas](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
+Cada contexto candidato se documentó con un **Bounded Context Canvas** ([ddd-crew](https://github.com/ddd-crew/bounded-context-canvas), plantilla *Annegret Junker / codecentric AG*, versión BCC v5 · DEC-001). El canvas obliga a declarar, por contexto, seis cosas: propósito y lo que explícitamente **no** hace, clasificación estratégica (dominio, modelo de negocio y evolución), roles de dominio, comunicación de entrada y de salida con su tipo de mensaje, lenguaje ubicuo con las decisiones de negocio que lo sostienen, y finalmente supuestos, métricas de verificación y preguntas abiertas.
 
 Los cuatro canvases se leen en conjunto: el límite de un contexto no se define por lo que contiene, sino por lo que se niega a decidir. Esa frontera es la que evita que la lógica de seguridad ocupacional se filtre al inventario de dispositivos o al módulo de sesiones.
 
@@ -6932,7 +6927,7 @@ Los wireframes de las aplicaciones de SAFEPLANT definen la estructura base y la 
 
 El esquema para la plataforma web, orientado al Encargado de Planta, distribuye el contenido aprovechando el formato de escritorio. Su estructura prioriza paneles de control amplios (dashboards) para el monitoreo consolidado, tablas detalladas para la auditoría de historiales y vistas estructuradas.
 
-**Enlace para acceder al Figma:** [https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=16-2&p=f&t=DtY3CbltLXacNxro-0](https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=16-2&p=f&t=DtY3CbltLXacNxro-0)
+**Enlace para acceder al Figma:** [SAFEPLANT-Wireframes](https://www.figma.com/design/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=16-2&p=f&t=DtY3CbltLXacNxro-0)
 
 **Completar Registro - US11**
 
@@ -7191,13 +7186,13 @@ El prototipo web de escritorio presenta la navegación y las vistas de consulta 
 
 En ambos prototipos se busca representar los recorridos principales: ingresar al Panel de Control para revisar las condiciones de la planta; abrir una alerta para consultar el incidente y su mitigación; revisar el Historial para analizar eventos; y, para el supervisor, acceder a Umbrales o Dispositivos cuando la tarea requiera configuración o verificación. La navegación y los controles son una simulación de interacción para comunicar el comportamiento esperado de la solución.
 
-**Prototipo móvil:** [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192).
+**Prototipo móvil:** [Abrir prototipo en Figma](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=76-2192&t=gFTPorlHMMO2VxnX-1&scaling=scale-down&content-scaling=responsive&page-id=9%3A2&starting-point-node-id=76%3A2192).
 
 **Explicación del prototipo móvil:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW).
 
 ![Evidencia de la explicación del prototipo móvil](../assets/05-capitulo-v/prototipos/explicacion-prototipo-movil.png)
 
-**Prototipo web de escritorio:** [https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071).
+**Prototipo web de escritorio:** [Abrir prototipo en Figma](https://www.figma.com/proto/LQrxGncQXV76uBaTK4ZvQe/SAFEPLANT-IoT?node-id=67-2086&p=f&t=DnfUCKPU45KIZ1SG-1&scaling=scale-down&content-scaling=responsive&page-id=62%3A234&starting-point-node-id=62%3A2071).
 
 **Explicación del prototipo web:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91).
 
@@ -7206,7 +7201,7 @@ En ambos prototipos se busca representar los recorridos principales: ingresar al
 <a id="s-5-6"></a>
 ## 5.6. IoT Device Design
 
-El nodo de campo se diseñó y probó en el simulador Wokwi, antes de cargar el firmware en un ESP32 físico. El circuito reúne en una sola placa lo que el supervisor ve en la aplicación: la lectura de gas, ruido y presencia, y la actuación del extractor, la alarma y las mamparas. El proyecto está en [https://wokwi.com/projects/477285427305212929](https://wokwi.com/projects/477285427305212929).
+El nodo de campo se diseñó y probó en el simulador Wokwi, antes de cargar el firmware en un ESP32 físico. El circuito reúne en una sola placa lo que el supervisor ve en la aplicación: la lectura de gas, ruido y presencia, y la actuación del extractor, la alarma y las mamparas. El proyecto está en [Wokwi — nodo SafePlant](https://wokwi.com/projects/477285427305212929).
 
 El controlador es un ESP32. A él se conectan tres sensores y tres actuadores:
 
@@ -7258,11 +7253,11 @@ Para el desarrollo colaborativo del ecosistema SafePlant, el equipo utiliza las 
 
 El código fuente y la documentación del proyecto se gestionan centralizadamente utilizando **GitHub** bajo la organización `Macallys`. Actualmente, la organización alberga los siguientes repositorios principales:
 
-*   **[https://github.com/Macallys/Report](https://github.com/Macallys/Report):** Repositorio central que contiene la documentación y el informe del proyecto.
-*   **[https://github.com/Macallys/safeplant-web-backend](https://github.com/Macallys/safeplant-web-backend):** Contiene el código fuente del Web Monolithic Backend y la Edge Application desarrollados en ASP.NET Core.
-*   **[https://github.com/Macallys/safeplant-web-client](https://github.com/Macallys/safeplant-web-client):** Contiene el código fuente de la aplicación web frontend en Angular.
-*   **[https://github.com/Macallys/landing-page](https://github.com/Macallys/landing-page):** Repositorio dedicado al sitio web informativo estático.
-*   **[https://github.com/Macallys/App-Movil](https://github.com/Macallys/App-Movil):** Contiene el código fuente de la aplicación móvil del Supervisor de Seguridad en Flutter.
+*   **[`Report`](https://github.com/Macallys/Report):** Repositorio central que contiene la documentación y el informe del proyecto.
+*   **[`safeplant-web-backend`](https://github.com/Macallys/safeplant-web-backend):** Contiene el código fuente del Web Monolithic Backend y la Edge Application desarrollados en ASP.NET Core.
+*   **[`safeplant-web-client`](https://github.com/Macallys/safeplant-web-client):** Contiene el código fuente de la aplicación web frontend en Angular.
+*   **[`landing-page`](https://github.com/Macallys/landing-page):** Repositorio dedicado al sitio web informativo estático.
+*   **[`App-Movil`](https://github.com/Macallys/App-Movil):** Contiene el código fuente de la aplicación móvil del Supervisor de Seguridad en Flutter.
 
 **Estrategia de Ramas**
 El equipo ha adaptado su flujo de trabajo para agilizar la integración continua. Inicialmente, se implementó un enfoque basado en ramas de características específicas para segmentar el trabajo. Sin embargo, la estrategia actual se ha simplificado: los miembros del equipo ahora integran sus aportes y actualizaciones de forma directa en la rama `develop` para acelerar el ciclo de desarrollo y consolidación. 
@@ -7340,7 +7335,7 @@ Para garantizar la operación continua sin dependencia de internet, se despliega
 <a id="s-6-2"></a>
 ## 6.2. Landing Page, Services & Applications Implementation
 
-**URL de la landing page desplegada:** [https://macallys.github.io/landing-page/](https://macallys.github.io/landing-page/)
+**URL de la landing page desplegada:** https://macallys.github.io/landing-page/
 
 ---
 
@@ -8952,6 +8947,8 @@ Los tres compromisos propuestos en el Sprint 1 se cumplieron correctamente. El b
 
 ![Team Collaboration Insights — Report](../assets/06-capitulo-vi/sprints/teamcollab-sprint2-report.png)
 
+---
+
 <a id="s-6-2-3"></a>
 ### 6.2.3. Sprint 3
 
@@ -10182,6 +10179,8 @@ Las cifras de commits son reproducibles con `git shortlog -sn --since="2026-11-1
 
 ![Team Collaboration Insights — landing-page](../assets/06-capitulo-vi/sprints/teamcollab-sprint3-landing.png)
 
+---
+
 <a id="s-6-3"></a>
 ## 6.3. Validation Interviews
 
@@ -10251,19 +10250,19 @@ Se contemplaron tres participantes por cada segmento, con perfiles diferenciados
 
 Cuenta con 6 años de experiencia en el sector manufacturero. Durante la simulación, presentó una percepción positiva de la aplicación móvil, destacando que la información de CO₂ y ruido resulta sencilla de consultar y comprender. Consideró que las alertas facilitan la identificación de condiciones que requieren atención y que la centralización de las mediciones representa una ventaja frente al uso de registros manuales. Como oportunidad de mejora, propuso incorporar reportes de incidentes y un historial de alertas para facilitar el seguimiento de situaciones anteriores.
 
-[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
+[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 2: Andrea Vilcapaza – Prevencionista de Riesgos**
 
 Cuenta con 4 años de experiencia en el sector minero. Durante la simulación, valoró la posibilidad de consultar las condiciones ambientales por zonas y recibir alertas cuando se presentan situaciones de riesgo. Consideró que la aplicación puede facilitar las actividades de supervisión, aunque señaló la importancia de mostrar información adicional en las alertas, como la ubicación exacta del evento y recomendaciones de actuación. También sugirió mejorar la diferenciación visual de las alertas según el nivel de riesgo.
 
-[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
+[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 3: Roberto Salazar – Supervisor HSE**
 
 Cuenta con 12 años de experiencia en el sector de producción industrial. Durante la simulación, destacó la utilidad de disponer de indicadores ambientales y alertas desde un dispositivo móvil, especialmente para realizar supervisiones sin depender de registros físicos. Consideró que la organización de las pantallas facilita la navegación y permite acceder a la información necesaria. Como mejora, propuso incorporar reportes históricos, filtros por zonas y notificaciones más detalladas para facilitar la toma de decisiones durante una emergencia.
 
-[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
+[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistas a Encargados de Planta**
 
@@ -10271,19 +10270,19 @@ Cuenta con 12 años de experiencia en el sector de producción industrial. Duran
 
 Cuenta con 5 años de experiencia en la fabricación de productos plásticos. Durante la simulación, destacó que el panel de administración presenta una navegación sencilla y permite consultar los valores de CO₂ y ruido de manera organizada. Consideró que los registros históricos son útiles para identificar cambios en las condiciones ambientales y que centralizar esta información facilitaría la preparación de reportes. Como mejora, sugirió incorporar la descarga de información en formatos Excel o PDF y permitir comparaciones entre diferentes periodos.
 
-[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
+[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 5: Ariana Curipaco – Encargada de Operaciones**
 
 Cuenta con 5 años de experiencia en una planta de procesamiento minero. Durante la simulación, valoró la organización del panel web y la posibilidad de consultar las mediciones ambientales por zonas. Consideró que la configuración de los límites de CO₂ y ruido resulta comprensible, aunque recomendó mostrar claramente los valores establecidos y solicitar una confirmación antes de guardar modificaciones. También destacó la utilidad de incorporar filtros por fechas y zonas para facilitar la revisión de los registros históricos.
 
-[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
+[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
 
 **Entrevistado 6: Roberto Salazar – Gerente de Operaciones**
 
 Cuenta con 15 años de experiencia en el sector industrial. Durante la simulación, destacó que el panel permite centralizar información importante para supervisar las condiciones ambientales de la planta. Consideró que los registros históricos pueden facilitar las evaluaciones internas y la preparación de auditorías. Como oportunidades de mejora, propuso incorporar indicadores generales por zona, reportes personalizados y diferentes niveles de acceso para los responsables de la administración del sistema.
 
-[https://youtu.be/1rzV-8ed_O8](https://youtu.be/1rzV-8ed_O8)
+[Video de entrevistas de validación de SAFEPLANT](https://youtu.be/1rzV-8ed_O8)
 
 **Síntesis de las entrevistas**
 
@@ -10377,9 +10376,11 @@ De esta manera, ambos métodos permitirán establecer oportunidades de mejora pa
 
 El Video About-the-Product presenta SafePlant: el problema de exposición en planta, la propuesta IoT (sensores, actuadores y borde), y los canales del Supervisor (móvil) y del Encargado de Planta (web), cerrando con la marca SAFEPLANT y el lema «Plantas más inteligentes, equipos más seguros.»
 
-**URL del video:** [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing)
+**URL del video:** [SafePlant_Video_About_The_Product.mp4](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing)
 
 ![Video About-the-Product — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-product.png)
+
+---
 
 <a id="s-conclusiones"></a>
 # Conclusiones
@@ -10435,12 +10436,12 @@ El Video About-the-Product presenta SafePlant: el problema de exposición en pla
 
 9. Como novena recomendación, para el Trabajo Final conviene sumar avisos push en alertas críticas, más de un nodo por planta y una vista de exposición acumulada. También cerrar lo que quedó abierto en DEC-008, como el fallo de un relé y la política de identidad a largo plazo.
 
-<a id="s-about-the-team"></a>
+<a id="s-video-about-the-team"></a>
 ## Video About-the-Team
 
 El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al Sprint 2 de SafePlant (móvil, web, backend e IoT).
 
-**URL del video:** [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
+**URL del video:** [SafePlant About the Team](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
 
 ![Video About-the-Team — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-team.png)
 
@@ -10454,27 +10455,27 @@ Las referencias se agrupan según su uso en el informe. El primer bloque sustent
 <a id="s-normativa-y-salud-ocupacional"></a>
 ## Normativa y salud ocupacional
 
-Congreso de la República del Perú. (2011). *Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. Diario Oficial El Peruano. [https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243390-29783](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243390-29783)
+Congreso de la República del Perú. (2011). *Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. Diario Oficial El Peruano. https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243390-29783
 
-Ministerio de Trabajo y Promoción del Empleo. (2012). *Decreto Supremo N.° 005-2012-TR, Reglamento de la Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. [https://www.gob.pe/institucion/presidencia/normas-legales/462577-005-2012-tr](https://www.gob.pe/institucion/presidencia/normas-legales/462577-005-2012-tr)
+Ministerio de Trabajo y Promoción del Empleo. (2012). *Decreto Supremo N.° 005-2012-TR, Reglamento de la Ley N.° 29783, Ley de Seguridad y Salud en el Trabajo*. https://www.gob.pe/institucion/presidencia/normas-legales/462577-005-2012-tr
 
 Ministerio de Trabajo y Promoción del Empleo. (2008). *Resolución Ministerial N.° 375-2008-TR, Norma Básica de Ergonomía y de Procedimiento de Evaluación de Riesgo Disergonómico*. Establece el límite de exposición ocupacional a ruido de 85 dB(A) para una jornada de ocho horas, con la tabla de duración permitida según nivel sonoro.
 
-Ministerio de Salud. (2005). *Decreto Supremo N.° 015-2005-SA, Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. [https://www.gob.pe/institucion/minsa/normas-legales/252380-015-2005-sa](https://www.gob.pe/institucion/minsa/normas-legales/252380-015-2005-sa)
+Ministerio de Salud. (2005). *Decreto Supremo N.° 015-2005-SA, Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. https://www.gob.pe/institucion/minsa/normas-legales/252380-015-2005-sa
 
-Ministerio de Salud. (2024). *Resolución Ministerial N.° 733-2024-MINSA. Anexos I, II y III del Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. [https://www.gob.pe/institucion/minsa/normas-legales/6130172-733-2024-minsa](https://www.gob.pe/institucion/minsa/normas-legales/6130172-733-2024-minsa)
+Ministerio de Salud. (2024). *Resolución Ministerial N.° 733-2024-MINSA. Anexos I, II y III del Reglamento sobre Valores Límite Permisibles para Agentes Químicos en el Ambiente de Trabajo*. https://www.gob.pe/institucion/minsa/normas-legales/6130172-733-2024-minsa
 
-Organización Internacional de Normalización. (2018). *ISO 45001:2018. Occupational health and safety management systems — Requirements with guidance for use*. [https://www.iso.org/standard/63787.html](https://www.iso.org/standard/63787.html)
+Organización Internacional de Normalización. (2018). *ISO 45001:2018. Occupational health and safety management systems — Requirements with guidance for use*. https://www.iso.org/standard/63787.html
 
-National Institute for Occupational Safety and Health. (1998). *Criteria for a recommended standard: Occupational noise exposure — Revised criteria 1998* (DHHS/NIOSH Publication No. 98-126). U.S. Department of Health and Human Services. [https://www.cdc.gov/niosh/docs/98-126/](https://www.cdc.gov/niosh/docs/98-126/)
+National Institute for Occupational Safety and Health. (1998). *Criteria for a recommended standard: Occupational noise exposure — Revised criteria 1998* (DHHS/NIOSH Publication No. 98-126). U.S. Department of Health and Human Services. https://www.cdc.gov/niosh/docs/98-126/
 
-National Institute for Occupational Safety and Health. (s. f.). *NIOSH pocket guide to chemical hazards: Carbon dioxide*. Centers for Disease Control and Prevention. [https://www.cdc.gov/niosh/npg/npgd0103.html](https://www.cdc.gov/niosh/npg/npgd0103.html)
+National Institute for Occupational Safety and Health. (s. f.). *NIOSH pocket guide to chemical hazards: Carbon dioxide*. Centers for Disease Control and Prevention. https://www.cdc.gov/niosh/npg/npgd0103.html
 
-Occupational Safety and Health Administration. (s. f.). *Carbon dioxide*. U.S. Department of Labor. [https://www.osha.gov/chemicaldata/183](https://www.osha.gov/chemicaldata/183)
+Occupational Safety and Health Administration. (s. f.). *Carbon dioxide*. U.S. Department of Labor. https://www.osha.gov/chemicaldata/183
 
-World Health Organization & International Labour Organization. (2021). *WHO/ILO joint estimates of the work-related burden of disease and injury, 2000–2016: Global monitoring report*. [https://www.who.int/publications/i/item/9789240034945](https://www.who.int/publications/i/item/9789240034945)
+World Health Organization & International Labour Organization. (2021). *WHO/ILO joint estimates of the work-related burden of disease and injury, 2000–2016: Global monitoring report*. https://www.who.int/publications/i/item/9789240034945
 
-American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2022). *ANSI/ASHRAE Standard 62.1-2022. Ventilation and acceptable indoor air quality*. [https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2](https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2)
+American Society of Heating, Refrigerating and Air-Conditioning Engineers. (2022). *ANSI/ASHRAE Standard 62.1-2022. Ventilation and acceptable indoor air quality*. https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2
 
 <a id="s-descubrimiento-y-diseno-del-dominio"></a>
 ## Descubrimiento y diseño del dominio
@@ -10483,46 +10484,46 @@ Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of sof
 
 Vernon, V. (2013). *Implementing domain-driven design*. Addison-Wesley.
 
-Brandolini, A. (2021). *Introducing EventStorming: An act of deliberate collective learning*. Leanpub. [https://leanpub.com/introducing_eventstorming](https://leanpub.com/introducing_eventstorming)
+Brandolini, A. (2021). *Introducing EventStorming: An act of deliberate collective learning*. Leanpub. https://leanpub.com/introducing_eventstorming
 
-DDD Crew. (s. f.). *Bounded Context Canvas* [Repositorio de GitHub]. [https://github.com/ddd-crew/bounded-context-canvas](https://github.com/ddd-crew/bounded-context-canvas)
+DDD Crew. (s. f.). *Bounded Context Canvas* [Repositorio de GitHub]. https://github.com/ddd-crew/bounded-context-canvas
 
-DDD Crew. (s. f.). *Domain Message Flow Modelling* [Repositorio de GitHub]. [https://github.com/ddd-crew/domain-message-flow-modelling](https://github.com/ddd-crew/domain-message-flow-modelling)
+DDD Crew. (s. f.). *Domain Message Flow Modelling* [Repositorio de GitHub]. https://github.com/ddd-crew/domain-message-flow-modelling
 
-DDD Crew. (s. f.). *Context Mapping* [Repositorio de GitHub]. [https://github.com/ddd-crew/context-mapping](https://github.com/ddd-crew/context-mapping)
+DDD Crew. (s. f.). *Context Mapping* [Repositorio de GitHub]. https://github.com/ddd-crew/context-mapping
 
-Brown, S. (s. f.). *The C4 model for visualising software architecture*. [https://c4model.com](https://c4model.com)
+Brown, S. (s. f.). *The C4 model for visualising software architecture*. https://c4model.com
 
 Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O'Reilly Media.
 
 Cohn, M. (2004). *User stories applied: For agile software development*. Addison-Wesley.
 
-Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum — The rules of the game*. [https://scrumguides.org](https://scrumguides.org)
+Schwaber, K., & Sutherland, J. (2020). *The Scrum Guide: The definitive guide to Scrum — The rules of the game*. https://scrumguides.org
 
-Organización Internacional de Normalización. (2023). *ISO/IEC 25010:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model*. [https://www.iso.org/standard/78176.html](https://www.iso.org/standard/78176.html)
+Organización Internacional de Normalización. (2023). *ISO/IEC 25010:2023. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model*. https://www.iso.org/standard/78176.html
 
 <a id="s-tecnologias-y-estandares-iot"></a>
 ## Tecnologías y estándares IoT
 
-OASIS. (2019). *MQTT Version 5.0* (OASIS Standard, aprobado el 7 de marzo de 2019). [https://www.oasis-open.org/standard/mqtt-v5-0-os/](https://www.oasis-open.org/standard/mqtt-v5-0-os/)
+OASIS. (2019). *MQTT Version 5.0* (OASIS Standard, aprobado el 7 de marzo de 2019). https://www.oasis-open.org/standard/mqtt-v5-0-os/
 
-Eclipse Foundation. (s. f.). *Eclipse Mosquitto: An open source MQTT broker*. [https://mosquitto.org](https://mosquitto.org)
+Eclipse Foundation. (s. f.). *Eclipse Mosquitto: An open source MQTT broker*. https://mosquitto.org
 
-Espressif Systems. (s. f.). *ESP32 series: Datasheet y technical reference manual*. [https://www.espressif.com/en/support/documents/technical-documents](https://www.espressif.com/en/support/documents/technical-documents)
+Espressif Systems. (s. f.). *ESP32 series: Datasheet y technical reference manual*. https://www.espressif.com/en/support/documents/technical-documents
 
-SQLite Consortium. (s. f.). *Appropriate uses for SQLite*. [https://www.sqlite.org/whentouse.html](https://www.sqlite.org/whentouse.html)
+SQLite Consortium. (s. f.). *Appropriate uses for SQLite*. https://www.sqlite.org/whentouse.html
 
-PostgreSQL Global Development Group. (s. f.). *PostgreSQL documentation*. [https://www.postgresql.org/docs/](https://www.postgresql.org/docs/)
+PostgreSQL Global Development Group. (s. f.). *PostgreSQL documentation*. https://www.postgresql.org/docs/
 
-Microsoft. (s. f.). *ASP.NET Core documentation*. [https://learn.microsoft.com/aspnet/core/](https://learn.microsoft.com/aspnet/core/)
+Microsoft. (s. f.). *ASP.NET Core documentation*. https://learn.microsoft.com/aspnet/core/
 
-Google. (s. f.). *Flutter documentation*. [https://docs.flutter.dev](https://docs.flutter.dev)
+Google. (s. f.). *Flutter documentation*. https://docs.flutter.dev
 
-Google. (s. f.). *Angular documentation*. [https://angular.dev](https://angular.dev)
+Google. (s. f.). *Angular documentation*. https://angular.dev
 
-Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge computing: Vision and challenges. *IEEE Internet of Things Journal, 3*(5), 637–646. [https://doi.org/10.1109/JIOT.2016.2579198](https://doi.org/10.1109/JIOT.2016.2579198)
+Shi, W., Cao, J., Zhang, Q., Li, Y., & Xu, L. (2016). Edge computing: Vision and challenges. *IEEE Internet of Things Journal, 3*(5), 637–646. https://doi.org/10.1109/JIOT.2016.2579198
 
-Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *Computer Networks, 54*(15), 2787–2805. [https://doi.org/10.1016/j.comnet.2010.05.010](https://doi.org/10.1016/j.comnet.2010.05.010)
+Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *Computer Networks, 54*(15), 2787–2805. https://doi.org/10.1016/j.comnet.2010.05.010
 
 ---
 
