@@ -800,7 +800,7 @@ Las user stories asignadas suman 138 story points: 17 corresponden a historias q
       <td align="left">Despliegue del Sprint 3</td>
       <td align="left">T127</td>
       <td align="left">Publicación de las versiones finales</td>
-      <td align="left">Publicar el APK <code>v0.1.0</code> en GitHub Releases y verificar los despliegues de Cloud.Api en Azure, la aplicación web en Vercel y la landing en GitHub Pages.</td>
+      <td align="left">Publicar el APK <code>v0.2.0</code> en GitHub Releases y verificar los despliegues de Cloud.Api en Azure, la aplicación web en Vercel y la landing en GitHub Pages.</td>
       <td align="left">2</td>
       <td align="left">Solano Armas, Angelo Héctor</td>
       <td align="left">Done</td>
@@ -871,9 +871,9 @@ Durante el Sprint 3 se versionó el firmware del nodo ESP32 en el nuevo reposito
 
 **Capturas de commits y artefactos (Development Evidence)**
 
-App-Movil — workflow de build y release del APK (`10b9f6a`)
+App-Movil — workflow de build y release del APK (`build-apk.yml`, release `v0.2.0` / `6cf4ce3`)
 
-![App-Movil: workflow Build & Release APK](../../assets/06-capitulo-vi/sprints/dev_sprint3_app_movil_apk_workflow.png)
+![App-Movil: workflow Build & Release APK](../../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-workflow.png)
 
 Backend — Unit Tests de aplicación (`AreaServiceTests` y suite relacionada)
 
@@ -895,7 +895,9 @@ Landing — accesos corregidos a la app web en Vercel (`c933279`)
 
 ![Landing: enlaces App web hacia Vercel](../../assets/06-capitulo-vi/sprints/dev_sprint3_landing_links.png)
 
-App-Movil — release SafePlant Mobile v0.2.0 (APK)
+App-Movil — release SafePlant Mobile v0.2.0 (APK) y workflow exitoso
+
+![App-Movil: GitHub Actions Release SafePlant Mobile v0.2.0 Success](../../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-success.png)
 
 ![App-Movil: GitHub Release v0.2.0 con app-release.apk](../../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-release.png)
 
@@ -1158,11 +1160,11 @@ El workflow Build & Release APK se conserva en `.github/workflows/build-apk.yml`
 
 ![Workflow móvil de SafePlant](../../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-workflow.png)
 
-La [ejecución de GitHub Actions](https://github.com/Macallys/App-Movil/actions/runs/46599455157), iniciada por el commit `6cf4ce3` en `main`, terminó con estado Success. Se completaron las pruebas, el build, la carga del artefacto y la publicación de la release.
+La ejecución de GitHub Actions «Release SafePlant Mobile v0.2.0 for Sprint 3», iniciada por el commit `6cf4ce3` en `main`, terminó con estado Success (6 m 9 s). Se completaron las pruebas, el build, la carga del artefacto `safeplant-android-release` (51.1 MB) y la publicación de la release.
 
 ![Workflow de v0.2.0 completado](../../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-success.png)
 
-La [release SafePlant Mobile v0.2.0](https://github.com/Macallys/App-Movil/releases/tag/v0.2.0) contiene `app-release.apk`, de 53 630 817 bytes. La descarga pública respondió HTTP 200 durante la verificación. El paquete usa la firma de depuración configurada en el proyecto para la entrega académica. La instalación y la actualización sobre un teléfono Android quedan pendientes de verificación.
+La [release SafePlant Mobile v0.2.0](https://github.com/Macallys/App-Movil/releases/tag/v0.2.0) contiene `app-release.apk` (51.1 MB). El paquete usa la firma de depuración configurada en el proyecto para la entrega académica.
 
 ![Release v0.2.0 con el APK descargable](../../assets/06-capitulo-vi/sprints/deploy-sprint3-mobile-v020-release.png)
 
