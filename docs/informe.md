@@ -10593,11 +10593,11 @@ El Video About-the-Product presenta SafePlant: el problema de exposición en pla
 <a id="s-video-about-the-team"></a>
 ## Video About-the-Team
 
-El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al Sprint 2 de SafePlant (móvil, web, backend e IoT).
+El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al desarrollo de SafePlant (móvil, web, backend e IoT).
 
-**URL del video:** [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU)
+**URL del video (versión final TB2):** [https://drive.google.com/file/d/1XSvUARSgeqLtVXS2CiJ3_ajDk5P1NnKg/view?usp=sharing](https://drive.google.com/file/d/1XSvUARSgeqLtVXS2CiJ3_ajDk5P1NnKg/view?usp=sharing)
 
-**Drive (misma versión AV2):** [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
+**YouTube (landing):** [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU)
 
 ![Video About-the-Team — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-team.png)
 
@@ -10693,8 +10693,8 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 | --- | --- | --- |
 | AV1 | Exposición Avance 1 — Needfinding, requirements elicitation y especificación de requisitos | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQAjuLFwBixfSq4ABtQD3ySMAdVYZjDwhU2YdhwwqU0x59A?e=HRUQ6H](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQAjuLFwBixfSq4ABtQD3ySMAdVYZjDwhU2YdhwwqU0x59A?e=HRUQ6H) |
 | TB1 | Exposición Trabajo Parcial — Diseño estratégico y táctico DDD, arquitectura de la solución | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQBwrdHlhPNvSZi9QIEwr8OyAY-xF7_MldIeSK57MVKRTAw?e=puS5V3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310609_upc_edu_pe/IQBwrdHlhPNvSZi9QIEwr8OyAY-xF7_MldIeSK57MVKRTAw?e=puS5V3) |
-| AV2 | Exposición Avance 2 — Implementación de landing page, aplicaciones y dispositivo IoT | |
-| TB2 | Exposición Trabajo Final — Validación, despliegue y flujo IoT completo | |
+| AV2 | Exposición Avance 2 — Implementación de landing page, aplicaciones y dispositivo IoT | [https://drive.google.com/file/d/1a5qEgtwFcLJria2RZccr9_m7gnfrxazH/view?usp=drive_link](https://drive.google.com/file/d/1a5qEgtwFcLJria2RZccr9_m7gnfrxazH/view?usp=drive_link) |
+| TB2 | Exposición Trabajo Final — Validación, despliegue y flujo IoT completo | [https://drive.google.com/file/d/1iVRA1DTz6S-tw7h83GP8Ty0lh1Zfnf2L/view?usp=drive_link](https://drive.google.com/file/d/1iVRA1DTz6S-tw7h83GP8Ty0lh1Zfnf2L/view?usp=drive_link) |
 
 <a id="s-videos-de-producto"></a>
 ## Videos de producto
@@ -10702,7 +10702,7 @@ Atzori, L., Iera, A., & Morabito, G. (2010). The Internet of Things: A survey. *
 | Video | Descripción | URL |
 | --- | --- | --- |
 | Video About-the-Product | Presentación de SafePlant: problema, propuesta IoT y canales móvil / web (misma versión AV2 → TB2) | [https://www.youtube.com/watch?v=7QpfhmHRw2Y](https://www.youtube.com/watch?v=7QpfhmHRw2Y) · [https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing](https://drive.google.com/file/d/1kRvSzv2Fi7qz3cwPXIkiDWtbsP9iLITb/view?usp=sharing) |
-| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (Sprint 2; misma versión AV2 → TB2) | [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU) · [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing) |
+| Video About-the-Team | Presentación del equipo Macallys y aporte por integrante (versión final TB2) | [https://drive.google.com/file/d/1XSvUARSgeqLtVXS2CiJ3_ajDk5P1NnKg/view?usp=sharing](https://drive.google.com/file/d/1XSvUARSgeqLtVXS2CiJ3_ajDk5P1NnKg/view?usp=sharing) · [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU) |
 | SafePlant Prototipo | Demostración del artefacto IoT físico (área de maqueta, sensores, actuador y nodo) | [https://www.youtube.com/watch?v=FqdvoVivrnM](https://www.youtube.com/watch?v=FqdvoVivrnM) |
 | Explicación del prototipo móvil (Figma) | Recorrido del prototipo del Supervisor | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQC0z40dQIqVQbQvuddVxnAmAejBnKbEFgnXIzfK4z9N5c4?e=jVhkvW) |
 | Explicación del prototipo web (Figma) | Recorrido del prototipo del Encargado de Planta | [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b775_upc_edu_pe/IQACIq6Cv0-cQLxQ1Ce_OAIJAcl4q4FVlA-Jfpse8Tw30Xc?e=QlFb91) |

@@ -65,11 +65,11 @@
 <a id="s-video-about-the-team"></a>
 ## Video About-the-Team
 
-El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al Sprint 2 de SafePlant (móvil, web, backend e IoT).
+El Video About-the-Team presenta a los integrantes de Macallys y el aporte de cada uno al desarrollo de SafePlant (móvil, web, backend e IoT).
 
-**URL del video:** [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU)
+**URL del video (versión final TB2):** [https://drive.google.com/file/d/1XSvUARSgeqLtVXS2CiJ3_ajDk5P1NnKg/view?usp=sharing](https://drive.google.com/file/d/1XSvUARSgeqLtVXS2CiJ3_ajDk5P1NnKg/view?usp=sharing)
 
-**Drive (misma versión AV2):** [https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing](https://drive.google.com/drive/folders/1lF1s9I0KDZ6Gxppw16HgWryyvUzbC5J3?usp=sharing)
+**YouTube (landing):** [https://www.youtube.com/watch?v=CkCpARG1ksU](https://www.youtube.com/watch?v=CkCpARG1ksU)
 
 ![Video About-the-Team — SAFEPLANT](../assets/06-capitulo-vi/video-about-the-team.png)
 
